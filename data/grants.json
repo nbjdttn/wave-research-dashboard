@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-11-28T14:12:28Z",
+ "generated_at": "2026-11-29T06:50:49Z",
  "counts": {
   "scanned": {
    "ukri_open": 136,
    "ukri_past": 530,
-   "eu": 112,
+   "eu": 114,
    "schemes": 38
   },
-  "screened": 498,
+  "screened": 500,
   "read": 83,
-  "selected": 32,
-  "filtered": 49,
+  "selected": 34,
+  "filtered": 47,
   "awaiting_review": 0,
   "by_bucket": {
-   "deadline": 7,
+   "deadline": 8,
    "rolling": 13,
-   "prepare": 12
+   "prepare": 13
   }
  },
  "opportunities": [
@@ -764,6 +764,141 @@
     "period": "Cluster 5, 2021–23",
     "basis": "Horizon Europe Cluster 5 (climate, energy, mobility) as a whole: 25% of eligible proposals funded, per an expert report published by the Commission; single topics vary",
     "source": "https://technopolis-group.com/wp-content/uploads/2024/09/horizon-europe-and-the-green-transition-KI0524589ENN.pdf"
+   }
+  },
+  {
+   "id": "scheme-daiwa-foundation-awards-small-grants",
+   "source": "scheme",
+   "title": "Daiwa Foundation Awards and Small Grants",
+   "funder": "Daiwa Anglo-Japanese Foundation",
+   "url": "https://dajf.org.uk/daiwa-foundation-small-grants-and-awards",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "open",
+   "bucket": "deadline",
+   "opens": null,
+   "closes": "2027-03-31",
+   "closes_note": null,
+   "award": {},
+   "eu": null,
+   "history": [],
+   "last_round": {
+    "opened": null,
+    "closed": "2026-09-30",
+    "label": "September 2026 round"
+   },
+   "analysis": {
+    "summary": "Small grants (£2k–£9k) and Awards (£9k–£18k) supporting UK–Japan collaboration in any field, mainly covering travel and living costs.",
+    "topic_fit": {
+     "verdict": "open_call",
+     "notes": "Open to all fields including engineering, so ocean-wave collaboration with Japanese groups qualifies."
+    },
+    "career_stage": {
+     "verdict": "suitable",
+     "notes": "No career-stage rules stated, so it is realistic for an early-career lead applicant."
+    },
+    "eligibility": {
+     "verdict": "likely",
+     "notes": "UK individuals and institutions can apply; Awards need a named Japanese partner institution."
+    },
+    "fit_score": 72,
+    "fit_label": "strong",
+    "why_fit": "It is the light, travel-focused international collaboration money you asked for, and Japan is strong in wave research.",
+    "concerns": "The sums are small contributions and exclude salaries and equipment; an Award needs an institutional Japanese partner.",
+    "recommend": true,
+    "recommend_reason": "The open topic, short form and travel focus match your wish for light international collaboration awards.",
+    "focus": "open",
+    "themes": [
+     "international",
+     "any-discipline",
+     "ocean"
+    ],
+    "opportunity_type": "travel_exchange",
+    "role": "lead",
+    "round": {
+     "status": "open",
+     "opens": null,
+     "closes": "2027-03-31",
+     "closes_time": null,
+     "stage": "Full application (online form)",
+     "other_dates": [
+      {
+       "label": "Decision announced",
+       "date": "2027-05-31"
+      }
+     ],
+     "notes": "The form is live now; no funded activity can start before late May or early June 2027."
+    },
+    "award_summary": {
+     "amount": "£2,000–£9,000 (Small Grant); £9,000–£18,000 (Award)",
+     "duration": null
+    },
+    "requirements": [
+     {
+      "item": "Read application notes PDF",
+      "detail": "Required before starting; sections and limits unconfirmed."
+     },
+     {
+      "item": "Register on Benefactor portal",
+      "detail": "Choose the correct UK Small Grant or Award form."
+     },
+     {
+      "item": "Project description",
+      "detail": "typical — confirm in the guidance"
+     },
+     {
+      "item": "Japanese partner details",
+      "detail": "Institutional partner essential for Awards; typical — confirm in the guidance."
+     },
+     {
+      "item": "Budget breakdown",
+      "detail": "Flights £1,200 each, £100 per person per day; no salaries."
+     },
+     {
+      "item": "Other funding sources",
+      "detail": "The grant is a contribution; typical — confirm in the guidance."
+     },
+     {
+      "item": "Partner support letter",
+      "detail": "typical — confirm in the guidance"
+     }
+    ],
+    "effort": {
+     "level": "light",
+     "prep_time": "1-2 weeks part-time",
+     "person_days": "3-5",
+     "drivers": [
+      "Agreeing visit plan with partner",
+      "Simple travel budget",
+      "Short online form"
+     ],
+     "start_by": "2027-03-10"
+    },
+    "recurrence": {
+     "cadence": "twice_yearly",
+     "typical_open_month": null,
+     "typical_close_month": 3,
+     "next_expected_open": null,
+     "next_expected_close": "2027-09",
+     "is_estimate": true,
+     "evidence": "The site states two standing deadlines a year, 31 March and 30 September."
+    },
+    "next_steps": [
+     "Contact a Japanese wave-research group to agree a joint visit plan.",
+     "Read the application notes PDF and FAQs for form sections and limits.",
+     "Email grants@dajf.org.uk to confirm the closing time."
+    ]
+   },
+   "analysed": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-29",
+    "seeded": false
+   },
+   "is_new": false,
+   "money": {
+    "headline": "£18k",
+    "label": "max per Daiwa Award",
+    "max_gbp": 18000
    }
   },
   {
@@ -1666,32 +1801,31 @@
     "label": null
    },
    "analysis": {
-    "summary": "US Navy funding for non-US scientists: research grants, short visits to US naval labs, and support for workshops of naval interest.",
+    "summary": "Rolling ONR Global seed grants, visiting-scientist travel and workshop funding for naval-relevant science, open to researchers worldwide.",
     "topic_fit": {
      "verdict": "strong",
-     "notes": "ONR backs ocean waves, extreme seas and ship–wave loading; fit depends on matching a naval programme."
+     "notes": "Ocean waves, extreme loads and wave forecasting are long-standing naval interests; you must make naval relevance explicit."
     },
     "career_stage": {
      "verdict": "suitable",
-     "notes": "No seniority rules; programme officers routinely fund early-career international PIs with modest grants."
+     "notes": "There are no seniority limits, and seed grants and travel awards suit an early-career PI."
     },
     "eligibility": {
-     "verdict": "likely",
-     "notes": "International scientists are explicitly targeted; your university needs SAM, NCAGE and Grants.gov registration."
+     "verdict": "eligible",
+     "notes": "Worldwide academia may apply; only foreign government entities are excluded."
     },
     "fit_score": 74,
     "fit_label": "strong",
-    "why_fit": "Naval interest in rogue waves, wave loads and ocean prediction matches your work and offers US collaboration.",
-    "concerns": "Grants need a programme officer's sponsorship; the current BAA closes 31 December 2026.",
+    "why_fit": "ONR funds ocean wave physics and forecasting, so your rogue-wave and spectral-modelling work is credible.",
+    "concerns": "The current BAA closes 31 December 2026; the successor's terms and award sizes are unconfirmed.",
     "recommend": true,
-    "recommend_reason": "A light route to US funding and travel, aligned with your ocean-wave expertise.",
+    "recommend_reason": "It is a light, Science-Director-led route to US seed or travel funding in your core area.",
     "focus": "domain",
     "themes": [
      "ocean",
      "fluids",
-     "offshore-energy",
-     "ai-for-science",
-     "international"
+     "international",
+     "digital-twin"
     ],
     "opportunity_type": "project_grant",
     "role": "lead",
@@ -1700,75 +1834,88 @@
      "opens": "2024-10-01",
      "closes": "2026-12-31",
      "closes_time": null,
-     "stage": "White paper or programme-officer contact, then full proposal",
-     "other_dates": [],
-     "notes": "BAA N0001425SB001 closes 11:59 PM EST, which is 04:59 UK time on 1 January 2027."
+     "stage": "Optional white paper, then full proposal via Grants.gov",
+     "other_dates": [
+      {
+       "label": "Previous BAA published",
+       "date": "2023-10-02"
+      }
+     ],
+     "notes": "Deadline is 23:59 EST, which is 04:59 UK on 1 January 2027; a successor BAA is likely."
     },
     "award_summary": {
-     "amount": null,
+     "amount": "Not stated; varies by topic",
      "duration": null
     },
     "requirements": [
      {
-      "item": "Contact ONR Global science director",
-      "detail": "Discuss fit before submitting; typical — confirm in the guidance"
+      "item": "Science Director pre-contact",
+      "detail": "Email the ocean sciences or UK/Europe director with your idea first"
+     },
+     {
+      "item": "SAM, UEI and CAGE registration",
+      "detail": "Institutional registration plus Grants.gov; can take weeks"
      },
      {
       "item": "White paper",
-      "detail": "Short technical concept; typical — confirm in the BAA"
+      "detail": "5 pages plus mandatory cover naming the Science Director; Times 12pt"
      },
      {
-      "item": "Institutional registrations",
-      "detail": "SAM, NCAGE code and Grants.gov account"
+      "item": "Naval relevance section",
+      "detail": "Technical concept, future naval relevance, rough cost estimate"
      },
      {
-      "item": "Technical proposal",
-      "detail": "Page limit set in the BAA; typical — confirm in the guidance"
-     },
-     {
-      "item": "Budget and justification",
-      "detail": "SF-424 forms; typical — confirm in the BAA"
+      "item": "Full proposal",
+      "detail": "Per BAA Appendix 1; typical — confirm in the guidance"
      },
      {
       "item": "Public abstract",
       "detail": "One page, written for a lay audience"
+     },
+     {
+      "item": "Statement of work",
+      "detail": "Must contain no confidential business information"
+     },
+     {
+      "item": "Current and pending support",
+      "detail": "Required; DoD may ask for it again during the award"
      }
     ],
     "effort": {
      "level": "moderate",
-     "prep_time": "3-4 weeks part-time",
-     "person_days": "6-12",
+     "prep_time": "2-3 weeks part-time",
+     "person_days": "8-12",
      "drivers": [
-      "US registrations (SAM, NCAGE)",
-      "Programme-officer engagement",
-      "Grants.gov forms and budget"
+      "US registrations (SAM, CAGE)",
+      "Framing naval relevance",
+      "Science Director dialogue first"
      ],
-     "start_by": "2026-12-03"
+     "start_by": "2026-12-08"
     },
     "recurrence": {
      "cadence": "rolling",
      "typical_open_month": 10,
      "typical_close_month": null,
-     "next_expected_open": null,
+     "next_expected_open": "2027-01",
      "next_expected_close": null,
      "is_estimate": true,
-     "evidence": "ONR issues successive long-range BAAs, so a successor is expected after December 2026."
+     "evidence": "Previous BAAs were published October 2023 and October 2024; no successor was listed on 22 November 2026."
     },
     "next_steps": [
-     "Email the ONR Global London science director with a one-page wave-extremes concept.",
-     "Ask your research office to start SAM, NCAGE and Grants.gov registration now.",
-     "Use the Visiting Scientists Program to visit US naval hydrodynamics labs."
+     "Email the ONR Global ocean sciences Science Director with a one-paragraph wave idea.",
+     "Ask your research office to start SAM, UEI and CAGE registration now.",
+     "Watch for the successor BAA before writing the full proposal."
     ]
    },
    "analysed": {
     "model": "claude-opus-5-5",
-    "at": "2026-11-22",
+    "at": "2026-11-29",
     "seeded": false
    },
    "is_new": false,
    "money": {
     "headline": "",
-    "label": "",
+    "label": "not stated, varies by topic",
     "max_gbp": 0
    }
   },
@@ -2837,6 +2984,147 @@
    }
   },
   {
+   "id": "scheme-royal-society-international-exchanges",
+   "source": "scheme",
+   "title": "International Exchanges",
+   "funder": "Royal Society",
+   "url": "https://royalsociety.org/grants/international-exchanges/",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "upcoming",
+   "bucket": "prepare",
+   "opens": null,
+   "closes": null,
+   "closes_note": null,
+   "award": {},
+   "eu": null,
+   "history": [],
+   "last_round": {
+    "opened": "2026-07-30",
+    "closed": "2026-09-24",
+    "label": "2026 Global Round 3 and Cost Share Round 3 (JSPS, NSTC)"
+   },
+   "analysis": {
+    "summary": "Seed funding (up to £12,000, plus partner match in Cost Share rounds) for UK scientists to start new overseas collaborations through visits.",
+    "topic_fit": {
+     "verdict": "open_call",
+     "notes": "Any natural-science or engineering topic, so ocean-wave and wave-structure work qualifies."
+    },
+    "career_stage": {
+     "verdict": "ideal",
+     "notes": "Open to any PhD holder on a contract; light awards suit an early-career PI."
+    },
+    "eligibility": {
+     "verdict": "eligible",
+     "notes": "Permanent UK university post and engineering remit; the collaborator must be new to you."
+    },
+    "fit_score": 78,
+    "fit_label": "strong",
+    "why_fit": "A light, travel-based collaboration grant you asked for, usable to seed international wave research partnerships.",
+    "concerns": "Success rate fell to 23.5%; former Oxford colleagues or co-authors are not eligible partners.",
+    "recommend": true,
+    "recommend_reason": "Low effort, open topic and well suited to building new international wave-modelling collaborations.",
+    "focus": "open",
+    "themes": [
+     "international",
+     "any-discipline",
+     "ocean"
+    ],
+    "opportunity_type": "travel_exchange",
+    "role": "lead",
+    "round": {
+     "status": "upcoming",
+     "opens": null,
+     "closes": null,
+     "closes_time": null,
+     "stage": "Full application via Flexi-Grant",
+     "other_dates": [],
+     "notes": "Global Round 1 for 2027 is listed without dates; 2026 Rounds 2 and 3 have closed."
+    },
+    "award_summary": {
+     "amount": "Up to £3,000 (one visit), £6,000 (one year) or £12,000 (two years)",
+     "duration": "Up to 3 months, 1 year or 2 years"
+    },
+    "requirements": [
+     {
+      "item": "Identify new overseas collaborator",
+      "detail": "Must not be a recent or existing collaborator"
+     },
+     {
+      "item": "Register on Flexi-Grant",
+      "detail": "Applicant and co-applicant accounts; typical — confirm in the guidance"
+     },
+     {
+      "item": "Project case and objectives",
+      "detail": "Single joint project; typical — confirm in the guidance"
+     },
+     {
+      "item": "Visit plan and itinerary",
+      "detail": "Visits only between the UK and the partner's country"
+     },
+     {
+      "item": "Budget breakdown",
+      "detail": "Travel, subsistence and research costs within the tier cap"
+     },
+     {
+      "item": "CVs and publication lists",
+      "detail": "Applicant and co-applicant; typical — confirm in the guidance"
+     },
+     {
+      "item": "Parallel overseas application",
+      "detail": "Cost Share rounds only: CNR, JSPS, NSFC or NSTC"
+     },
+     {
+      "item": "Institutional authorisation",
+      "detail": "Head of department or research office approval; typical — confirm in the guidance"
+     }
+    ],
+    "effort": {
+     "level": "light",
+     "prep_time": "3-5 days",
+     "person_days": "3-5",
+     "drivers": [
+      "Short online form",
+      "Coordinating with overseas partner",
+      "Cost Share parallel submission"
+     ],
+     "start_by": "2027-02-19"
+    },
+    "recurrence": {
+     "cadence": "irregular",
+     "typical_open_month": 1,
+     "typical_close_month": 3,
+     "next_expected_open": "2027-01",
+     "next_expected_close": "2027-03",
+     "is_estimate": true,
+     "evidence": "Three rounds yearly; 2026 Round 2 ran Apr–Jun, so Round 1 likely runs Jan–Mar."
+    },
+    "next_steps": [
+     "Pick a new overseas wave-modelling partner, e.g. in Japan or China.",
+     "Check the Royal Society key-dates page for Round 1 2027 dates.",
+     "Download the Global and Cost Share scheme notes for the form fields."
+    ]
+   },
+   "analysed": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-29",
+    "seeded": false
+   },
+   "is_new": false,
+   "money": {
+    "headline": "£12k",
+    "label": "max, two-year exchange",
+    "max_gbp": 12000
+   },
+   "odds": {
+    "rate": 23.5,
+    "text": "about 1 in 4",
+    "period": "2025/26",
+    "basis": "Royal Society International Exchanges, 274 offers of 1,164 eligible applications (2024/25: 320 of 923)",
+    "source": "https://royalsociety.org/grants/international-exchanges/"
+   }
+  },
+  {
    "id": "ukri-173818",
    "source": "ukri",
    "title": "Access to high performance computing facilities: autumn 2025",
@@ -3121,156 +3409,6 @@
     "period": "2026 prizes",
     "basis": "Philip Leverhulme Prizes: 30 prizes from over 400 nominations (a ceiling)",
     "source": "https://www.ox.ac.uk/news/2026-10-23-three-oxford-researchers-awarded-2026-philip-leverhulme-prizes"
-   }
-  },
-  {
-   "id": "scheme-royal-society-international-exchanges",
-   "source": "scheme",
-   "title": "International Exchanges",
-   "funder": "Royal Society",
-   "url": "https://royalsociety.org/grants/international-exchanges/",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "closed",
-   "bucket": "prepare",
-   "opens": null,
-   "closes": null,
-   "closes_note": null,
-   "award": {},
-   "eu": null,
-   "history": [],
-   "last_round": {
-    "opened": "2026-07-30",
-    "closed": "2026-09-24",
-    "label": "2026 Global Round 3 and Cost Share Round 3 (JSPS, NSTC)"
-   },
-   "analysis": {
-    "summary": "Travel, subsistence and small research-expense grants for UK-based scientists to start a NEW collaboration with an overseas research group through a one-off visit or bilateral visits; Cost Share rounds add matched funding from CNR (Italy), JSPS (Japan), NSFC (China) and NSTC (Taiwan).",
-    "fit_score": 78,
-    "fit_label": "strong",
-    "why_fit": "A low-cost way to open a new link with an overseas wave-tank, field-data or ocean-engineering group and gather preliminary results for a larger bid; you meet the PhD and permanent-contract rules.",
-    "concerns": "The partner must be a genuinely new collaborator (not a former colleague or supervisor, nor an existing or recent collaboration) and the award is small (up to £12,000); success rate fell to 23.5% in 2025/26.",
-    "focus": "open",
-    "themes": [
-     "international",
-     "any-discipline"
-    ],
-    "opportunity_type": "travel_exchange",
-    "role": "lead",
-    "eligibility": {
-     "verdict": "eligible",
-     "notes": "Requires a PhD (or equivalent experience) and a fixed-term or permanent contract at an eligible UK organisation for the project duration, with both applicants based in their own countries at the time of application. Travel is only between the UK and the collaborator's country. The scheme is for new collaborations only, and only one application per round is allowed."
-    },
-    "award_summary": {
-     "amount": "Global rounds: up to £3,000 (one-off visit of up to 3 months), £6,000 (multiple visits within 1 year) or £12,000 (multiple visits within 2 years). Cost Share rounds: up to £12,000 from the Royal Society plus up to £12,000-equivalent from the partner funder.",
-     "duration": "Up to 3 months, 1 year or 2 years depending on the option"
-    },
-    "requirements": [
-     {
-      "item": "Overseas co-applicant (new collaboration)",
-      "detail": "Co-applicant must hold a PhD and a contract covering the project and cannot be a former colleague or PhD student/supervisor. The UK applicant starts the application on behalf of both teams."
-     },
-     {
-      "item": "Abstract and lay summary",
-      "detail": "Scientific abstract max 400 words; lay summary max 250 words (the panel is not all specialists)."
-     },
-     {
-      "item": "Research proposal",
-      "detail": "Max 500 words, including methods and techniques."
-     },
-     {
-      "item": "Participants and benefits sections",
-      "detail": "Participants max 200 words; benefits to individuals/institutions, to the UK and to the overseas country max 200 words each."
-     },
-     {
-      "item": "Applicant and co-applicant career summaries",
-      "detail": "Completed by each lead in Flexi-Grant (field of specialisation max 20 words; current research max 200 words)."
-     },
-     {
-      "item": "Head of Department support (UK and overseas)",
-      "detail": "Both Heads of Department confirm support through Flexi-Grant, ideally at least 5 working days before the deadline."
-     },
-     {
-      "item": "Visit plan and budget",
-      "detail": "Travel, subsistence and research expenses within the cap for the chosen duration; multi-visit awards must be bilateral."
-     },
-     {
-      "item": "Data management and sharing plan",
-      "detail": "Max 200 words."
-     },
-     {
-      "item": "Host organisation approval",
-      "detail": "University approver must approve in Flexi-Grant by the deadline. For Cost Share rounds the overseas partner submits a parallel application to its own funder."
-     }
-    ],
-    "effort": {
-     "level": "light",
-     "prep_time": "3-4 weeks elapsed",
-     "person_days": "3-5",
-     "drivers": [
-      "Short form with tight word limits",
-      "Needs partner input and two Head of Department statements",
-      "University approval before the deadline",
-      "A few days of writing within the 3-4 weeks"
-     ],
-     "start_by": "2027-04-01"
-    },
-    "next_steps": [
-     "Pick one overseas group you have not worked with before and agree a single, specific joint project.",
-     "Check the Royal Society application-dates page from January 2027 for the first 2027 round and whether a Cost Share partner (JSPS, NSTC, CNR, NSFC) fits.",
-     "Line up your Head of Department and the partner's Head of Department early so their statements are in a week before the deadline."
-    ],
-    "career_stage": {
-     "verdict": "suitable",
-     "notes": "Open to any UK researcher with a PhD and a contract; a realistic first international seed grant for a new lecturer."
-    },
-    "recommend": true,
-    "recommend_reason": "Cheap to prepare, clearly eligible and a practical way to seed an overseas collaboration that can underpin larger bids.",
-    "topic_fit": {
-     "verdict": "open_call",
-     "notes": "A low-cost way to open a new link with an overseas wave-tank, field-data or ocean-engineering group and gather preliminary results for a larger bid; you meet the PhD and permanent-contract rules."
-    },
-    "round": {
-     "status": "closed",
-     "opens": null,
-     "closes": null,
-     "closes_time": null,
-     "stage": null,
-     "other_dates": [
-      {
-       "label": "2026 Global Round 3 decisions",
-       "date": "2027-03-31"
-      }
-     ],
-     "notes": "No 2027 round had been published on 22 November 2026. The 2026 rounds closed at 15:00 UK time; Heads of Department were advised to complete their statements at least 5 working days before the deadline, and the University approver must approve by the deadline."
-    },
-    "recurrence": {
-     "cadence": "twice_yearly",
-     "typical_open_month": 4,
-     "typical_close_month": 6,
-     "next_expected_open": "2027-04",
-     "next_expected_close": "2027-06",
-     "is_estimate": true,
-     "evidence": "Scheme page: 'There are multiple calls for applications open each year'. 2026 Global Round 2 opened 9 April and closed 4 June 2026; Round 3 opened 30 July and closed 24 September 2026. No 2027 International Exchanges dates were on the Royal Society application-dates page on 22 November 2026; the round numbering implies an earlier Round 1 each year whose dates were not shown, so a round could open before April."
-    }
-   },
-   "analysed": {
-    "model": "claude (build-time review)",
-    "at": "2026-11-22",
-    "seeded": true
-   },
-   "is_new": false,
-   "money": {
-    "headline": "£3k–£12k",
-    "label": "travel, by length of visits",
-    "max_gbp": 12000
-   },
-   "odds": {
-    "rate": 23.5,
-    "text": "about 1 in 4",
-    "period": "2025/26",
-    "basis": "Royal Society International Exchanges, 274 offers of 1,164 eligible applications (2024/25: 320 of 923)",
-    "source": "https://royalsociety.org/grants/international-exchanges/"
    }
   },
   {
@@ -3888,6 +4026,138 @@
     "period": "June 2022 round",
     "basis": "NERC Exploring the Frontiers, 100 funded of 345 lead proposals; the latest round with published decisions",
     "source": "https://www.ukri.org/wp-content/uploads/2024/02/NERC-060224-ExploringFrontiersFundingDecisionsJune2022.pdf"
+   }
+  },
+  {
+   "id": "scheme-raeng-green-future-fellowships",
+   "source": "scheme",
+   "title": "Green Future Fellowships",
+   "funder": "Royal Academy of Engineering",
+   "url": "https://raeng.org.uk/green-future-fellowships",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "closed",
+   "bucket": "prepare",
+   "opens": null,
+   "closes": null,
+   "closes_note": null,
+   "award": {},
+   "eu": null,
+   "history": [],
+   "last_round": {
+    "opened": null,
+    "closed": "2026-11-17",
+    "label": "2026/27 round - Expression of Interest stage"
+   },
+   "analysis": {
+    "summary": "Up to £3 million over ten years for UK academics or innovators scaling practical climate mitigation or adaptation technologies.",
+    "topic_fit": {
+     "verdict": "strong",
+     "notes": "Offshore wind loads or coastal-hazard forecasting fit, if framed as a scalable climate technology."
+    },
+    "career_stage": {
+     "verdict": "suitable",
+     "notes": "Open at any career stage; an ambitious ten-year vision is needed to compete."
+    },
+    "eligibility": {
+     "verdict": "eligible",
+     "notes": "UK university academics are explicitly eligible."
+    },
+    "fit_score": 72,
+    "fit_label": "strong",
+    "why_fit": "Long-term, large award where offshore wind and climate-resilience wave forecasting could anchor your group.",
+    "concerns": "Judged on deployable, commercially viable technology, not fundamental wave science.",
+    "recommend": true,
+    "recommend_reason": "Rare ten-year, £3m personal award open to you; worth preparing for the 2027 round.",
+    "focus": "domain",
+    "themes": [
+     "offshore-energy",
+     "coastal",
+     "climate-environment",
+     "digital-twin",
+     "industry"
+    ],
+    "opportunity_type": "fellowship",
+    "role": "lead",
+    "round": {
+     "status": "closed",
+     "opens": null,
+     "closes": null,
+     "closes_time": null,
+     "stage": "Expression of interest",
+     "other_dates": [],
+     "notes": "2026 expressions of interest closed mid-November; stage-1 outcome late March, assessment day October."
+    },
+    "award_summary": {
+     "amount": "Up to £3 million, up to 100% fEC",
+     "duration": "10 years"
+    },
+    "requirements": [
+     {
+      "item": "Eligibility check and webinar",
+      "detail": "Review full eligibility criteria and applicant webinar."
+     },
+     {
+      "item": "Expression of interest form",
+      "detail": "typical — confirm in the guidance"
+     },
+     {
+      "item": "Climate impact and scalability case",
+      "detail": "Emissions reduction or UK adaptation route; typical — confirm in the guidance"
+     },
+     {
+      "item": "Full stage-2 proposal",
+      "detail": "Ten-year plan and milestones; typical — confirm in the guidance"
+     },
+     {
+      "item": "Costings at fEC",
+      "detail": "Up to £3m; agree with research office early"
+     },
+     {
+      "item": "Host institution support letter",
+      "detail": "typical — confirm in the guidance"
+     },
+     {
+      "item": "Assessment day presentation",
+      "detail": "Held the October after stage 1"
+     }
+    ],
+    "effort": {
+     "level": "major",
+     "prep_time": "3 months for EOI framing",
+     "person_days": "25-40",
+     "drivers": [
+      "Multi-stage selection with assessment day",
+      "Commercialisation and scale-up narrative",
+      "Ten-year programme vision"
+     ],
+     "start_by": "2027-08-15"
+    },
+    "recurrence": {
+     "cadence": "annual",
+     "typical_open_month": 9,
+     "typical_close_month": 11,
+     "next_expected_open": "2027-09",
+     "next_expected_close": "2027-11",
+     "is_estimate": true,
+     "evidence": "Annual call with expressions of interest closing mid-November."
+    },
+    "next_steps": [
+     "Sign up to the RAEng funding newsletter for the 2027 opening.",
+     "Review past awardees to gauge the expected technology readiness.",
+     "Draft a scalable offshore wind or coastal-resilience concept by summer 2027."
+    ]
+   },
+   "analysed": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-29",
+    "seeded": false
+   },
+   "is_new": false,
+   "money": {
+    "headline": "£3m",
+    "label": "max per fellowship, 100% FEC",
+    "max_gbp": 3000000
    }
   },
   {
@@ -4606,18 +4876,6 @@
    "fit_score": 58
   },
   {
-   "id": "scheme-daiwa-foundation-awards-small-grants",
-   "source": "scheme",
-   "title": "Daiwa Foundation Awards and Small Grants",
-   "funder": "Daiwa Anglo-Japanese Foundation",
-   "url": "https://dajf.org.uk/daiwa-foundation-small-grants-and-awards",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "upcoming",
-   "reason": "Useful only once you have a specific Japanese collaborator; not a priority otherwise.",
-   "fit_score": 58
-  },
-  {
    "id": "ukri-193668",
    "source": "ukri",
    "title": "AIRR compute opportunity: AI open access",
@@ -4651,18 +4909,6 @@
    "first_seen": "2026-11-22",
    "status": "open",
    "reason": "Too little is known and the format is likely procurement; revisit only once conditions are published.",
-   "fit_score": 55
-  },
-  {
-   "id": "ukri-208228",
-   "source": "ukri",
-   "title": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
-   "funder": "UKRI",
-   "url": "https://www.ukri.org/opportunity/ukri-translation-proof-of-concept-2027/",
-   "published": "2026-11-26",
-   "first_seen": "2026-11-26",
-   "status": "upcoming",
-   "reason": "It is commercialisation rather than research funding, so it is only worth it with a clear spinout or licensing proposition.",
    "fit_score": 55
   },
   {
@@ -4726,6 +4972,18 @@
    "fit_score": 55
   },
   {
+   "id": "ukri-208228",
+   "source": "ukri",
+   "title": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
+   "funder": "UKRI",
+   "url": "https://www.ukri.org/opportunity/ukri-translation-proof-of-concept-2027/",
+   "published": "2026-11-26",
+   "first_seen": "2026-11-26",
+   "status": "upcoming",
+   "reason": "Worth applying only if you already have a licensable tool; otherwise it is not research funding.",
+   "fit_score": 52
+  },
+  {
    "id": "ukri-186855",
    "source": "ukri",
    "title": "UKRI Translation: EPSRC Prosperity Partnerships 2027",
@@ -4735,30 +4993,6 @@
    "first_seen": "2026-11-23",
    "status": "closed",
    "reason": "Closed, and the partnership and match-funding bar is high for a new lecturer.",
-   "fit_score": 50
-  },
-  {
-   "id": "scheme-raeng-green-future-fellowships",
-   "source": "scheme",
-   "title": "Green Future Fellowships",
-   "funder": "Royal Academy of Engineering",
-   "url": "https://raeng.org.uk/green-future-fellowships",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "closed",
-   "reason": "Worth it only if you have a concrete, scalable climate technology and a route to adoption; as a research-led academic it is a stretch.",
-   "fit_score": 50
-  },
-  {
-   "id": "scheme-lrf-grant-funding",
-   "source": "scheme",
-   "title": "Grant funding (invited applications and themed calls)",
-   "funder": "Lloyd's Register Foundation",
-   "url": "https://www.lrfoundation.org.uk/partnerships-and-funding/grant-funding",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "unknown",
-   "reason": "There is no actionable round; watch the Calls for Funding page for specific maritime or networking calls instead.",
    "fit_score": 50
   },
   {
@@ -4858,18 +5092,6 @@
    "fit_score": 45
   },
   {
-   "id": "scheme-lrf-small-grants",
-   "source": "scheme",
-   "title": "Small Grants Programme 2026",
-   "funder": "Lloyd's Register Foundation",
-   "url": "https://www.lrfoundation.org.uk/news/small-grants-programme-2026",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "open",
-   "reason": "A small award where UK universities are not the main target and one application per organisation is the norm; better treated as a later way in to the Foundation than a priority now.",
-   "fit_score": 45
-  },
-  {
    "id": "scheme-aria-forecasting-tipping-points-phase-2",
    "source": "scheme",
    "title": "Forecasting Tipping Points Phase 2: full proposals",
@@ -4880,18 +5102,6 @@
    "status": "open",
    "reason": "The wrong scale of ocean science for your core expertise, with only ten days to the deadline.",
    "fit_score": 45
-  },
-  {
-   "id": "scheme-british-council-ispf-early-career-fellowships",
-   "source": "scheme",
-   "title": "ISPF Early Career Fellowships 2026",
-   "funder": "British Council (International Science Partnerships Fund)",
-   "url": "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/ispf-early-career-fellowships-2026",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "open",
-   "reason": "Topic: AI strand targets public-sector policy tools; coastal or flood forecasting could fit, but this is not the core aim.",
-   "fit_score": 44
   },
   {
    "id": "ukri-144640",
@@ -4916,6 +5126,18 @@
    "status": "closed",
    "reason": "Closed on 21 December 2025 and followed by the broader AI open access call; its 200,000 GPU-hour minimum over six months is more than your group could justify, and ocean and fluids were not priority domains.",
    "fit_score": 42
+  },
+  {
+   "id": "scheme-lrf-grant-funding",
+   "source": "scheme",
+   "title": "Grant funding (invited applications and themed calls)",
+   "funder": "Lloyd's Register Foundation",
+   "url": "https://www.lrfoundation.org.uk/partnerships-and-funding/grant-funding",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "rolling",
+   "reason": "Topic: Safer maritime systems and infrastructure fit, but the open small grants target skills, heritage and safety evidence.",
+   "fit_score": 40
   },
   {
    "id": "ukri-207050",
@@ -4954,15 +5176,15 @@
    "fit_score": 38
   },
   {
-   "id": "scheme-aria-opportunity-seeds",
+   "id": "scheme-lrf-small-grants",
    "source": "scheme",
-   "title": "ARIA opportunity seeds",
-   "funder": "Advanced Research and Invention Agency (ARIA)",
-   "url": "https://www.aria.org.uk/funding-opportunities",
+   "title": "Small Grants Programme 2026",
+   "funder": "Lloyd's Register Foundation",
+   "url": "https://www.lrfoundation.org.uk/news/small-grants-programme-2026",
    "published": null,
    "first_seen": "2026-11-22",
-   "status": "closed",
-   "reason": "Topic: Seeds sit within ARIA opportunity spaces; none currently centres on ocean waves or offshore engineering.",
+   "status": "open",
+   "reason": "Topic: Safety and partnership focus; only an offshore-wind safety pilot would touch your research.",
    "fit_score": 38
   },
   {
@@ -5002,6 +5224,18 @@
    "fit_score": 35
   },
   {
+   "id": "scheme-british-council-ispf-early-career-fellowships",
+   "source": "scheme",
+   "title": "ISPF Early Career Fellowships 2026",
+   "funder": "British Council (International Science Partnerships Fund)",
+   "url": "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/ispf-early-career-fellowships-2026",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "open",
+   "reason": "Topic: AI strand targets public-sector policy forecasting; wave or coastal forecasting could fit only loosely.",
+   "fit_score": 32
+  },
+  {
    "id": "scheme-raeng-research-fellowships",
    "source": "scheme",
    "title": "Research Fellowships",
@@ -5024,6 +5258,18 @@
    "status": "upcoming",
    "reason": "Topic: Mainly port pollution, biodiversity and circularity; coastal resilience to extreme events is only a minor strand.",
    "fit_score": 28
+  },
+  {
+   "id": "scheme-aria-opportunity-seeds",
+   "source": "scheme",
+   "title": "ARIA opportunity seeds",
+   "funder": "Advanced Research and Invention Agency (ARIA)",
+   "url": "https://www.aria.org.uk/funding-opportunities",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "rolling",
+   "reason": "Topic: The current seed round targets human physiology; ocean or climate spaces only occasionally run seeds.",
+   "fit_score": 25
   },
   {
    "id": "eu-HORIZON-NATURE-2027-04-01",
@@ -5122,6 +5368,18 @@
    "fit_score": 10
   },
   {
+   "id": "scheme-royal-society-urf",
+   "source": "scheme",
+   "title": "University Research Fellowship",
+   "funder": "Royal Society",
+   "url": "https://royalsociety.org/grants/university-research/",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "closed",
+   "reason": "Career stage: Designed for pre-independence researchers; you already have a permanent post and lead a group.",
+   "fit_score": 10
+  },
+  {
    "id": "ukri-4643",
    "source": "ukri",
    "title": "UKRI-SBE lead agency opportunity",
@@ -5132,18 +5390,6 @@
    "status": "rolling",
    "reason": "Topic: Remit is AHRC, BBSRC, ESRC and NSF/SBE; ocean waves and engineering fall outside.",
    "fit_score": 5
-  },
-  {
-   "id": "scheme-royal-society-urf",
-   "source": "scheme",
-   "title": "University Research Fellowship",
-   "funder": "Royal Society",
-   "url": "https://royalsociety.org/grants/university-research/",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "upcoming",
-   "reason": "Career stage: Aimed at researchers who have not yet secured a permanent post or their own group; as a permanent lecturer with a New Investigator Award you are past this stage.",
-   "fit_score": 5
   }
  ],
  "unreviewed": [],
@@ -5151,43 +5397,43 @@
   "ukri": {
    "ok": true,
    "count": 136,
-   "checked": "2026-11-28T14:12:28Z",
-   "last_success": "2026-11-28T14:12:28Z"
+   "checked": "2026-11-29T06:50:49Z",
+   "last_success": "2026-11-29T06:50:49Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-11-28T14:12:28Z",
-   "last_success": "2026-11-28T14:12:28Z"
+   "checked": "2026-11-29T06:50:49Z",
+   "last_success": "2026-11-29T06:50:49Z"
   },
   "eu": {
    "ok": true,
-   "count": 112,
-   "checked": "2026-11-28T14:12:28Z",
-   "last_success": "2026-11-28T14:12:28Z"
+   "count": 114,
+   "checked": "2026-11-29T06:50:49Z",
+   "last_success": "2026-11-29T06:50:49Z"
   },
   "schemes": {
    "ok": true,
    "count": 38,
-   "checked": "2026-11-28T14:12:28Z"
+   "checked": "2026-11-29T06:50:49Z"
   }
  },
  "ai": {
   "enabled": true,
   "key_present": true,
   "model": "claude-opus-5-5",
-  "calls_this_run": 0,
-  "estimated_cost_usd": 0.0,
+  "calls_this_run": 12,
+  "estimated_cost_usd": 0.501,
   "usage": {
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "cache_creation_input_tokens": 0,
+   "input_tokens": 27267,
+   "output_tokens": 15406,
+   "cache_read_input_tokens": 50724,
+   "cache_creation_input_tokens": 12669,
    "web_searches": 0
   },
   "errors": [],
-  "last_ai_run": "2026-11-27T06:54:24Z",
-  "total_calls": 151,
-  "total_cost_usd": 11.97
+  "last_ai_run": "2026-11-29T06:50:49Z",
+  "total_calls": 163,
+  "total_cost_usd": 12.47
  }
 }

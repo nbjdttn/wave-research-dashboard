@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:ukri-206585-deadline@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Deadline 11:00 UK — Knowledge Transfer Partnership: 2026 to 202
@@ -41,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ukri-206585-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Start preparing — Knowledge Transfer Partnership: 2026 to 2027 
@@ -71,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-leverhulme-early-career-fellowships-deadline@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Deadline 16:00 UK — Early Career Fellowships (Leverhulme Trust)
@@ -102,7 +102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-leverhulme-early-career-fellowships-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Start preparing — Early Career Fellowships (Leverhulme Trust)
@@ -130,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-HORIZON-CL5-2027-01-D1-07-deadline@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Deadline — Advancing understanding\, modelling and prediction o
@@ -162,7 +162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-HORIZON-CL5-2027-01-D1-07-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Start preparing — Advancing understanding\, modelling and predi
@@ -192,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-research-grants-deadline@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Deadline — Research Grants (Royal Society)
@@ -228,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-research-grants-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Start preparing — Research Grants (Royal Society)
@@ -261,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-HORIZON-CL5-2027-02-D3-09-deadline@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline — Innovative technologies and solutions to improve wav
@@ -300,7 +300,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-HORIZON-CL5-2027-02-D3-09-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Start preparing — Innovative technologies and solutions to impr
@@ -333,8 +333,64 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:scheme-daiwa-foundation-awards-small-grants-deadline@wave-research
+DTSTAMP:20261129T065606Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline — Daiwa Foundation Awards and Small Grants (Daiwa Angl
+ o-Japanese Foundation)
+DESCRIPTION:Small grants (£2k–£9k) and Awards (£9k–£18k) supporti
+ ng UK–Japan collaboration in any field\, mainly covering travel and li
+ ving costs.\n\nEffort: light (1-2 weeks part-time).\n\nWhat you need:\n
+ • Read application notes PDF — Required before starting\; sections a
+ nd limits unconfirmed.\n• Register on Benefactor portal — Choose the
+  correct UK Small Grant or Award form.\n• Project description — typi
+ cal — confirm in the guidance\n• Japanese partner details — Instit
+ utional partner essential for Awards\; typical — confirm in the guidan
+ ce.\n• Budget breakdown — Flights £1\,200 each\, £100 per person p
+ er day\; no salaries.\n• Other funding sources — The grant is a cont
+ ribution\; typical — confirm in the guidance.\n• Partner support let
+ ter — typical — confirm in the guidance\n\nhttps://dajf.org.uk/daiwa
+ -foundation-small-grants-and-awards
+URL:https://dajf.org.uk/daiwa-foundation-small-grants-and-awards
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline — Daiwa Foundation Awards and Small Grants (Daiwa 
+ Anglo-Japanese Foundation)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:scheme-daiwa-foundation-awards-small-grants-start@wave-research
+DTSTAMP:20261129T065606Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Start preparing — Daiwa Foundation Awards and Small Grants (Dai
+ wa Anglo-Japanese Foundation)
+DESCRIPTION:Effort: light (1-2 weeks part-time).\n\nWhat you need:\n• R
+ ead application notes PDF — Required before starting\; sections and li
+ mits unconfirmed.\n• Register on Benefactor portal — Choose the corr
+ ect UK Small Grant or Award form.\n• Project description — typical 
+ — confirm in the guidance\n• Japanese partner details — Institutio
+ nal partner essential for Awards\; typical — confirm in the guidance.\
+ n• Budget breakdown — Flights £1\,200 each\, £100 per person per d
+ ay\; no salaries.\n• Other funding sources — The grant is a contribu
+ tion\; typical — confirm in the guidance.\n• Partner support letter 
+ — typical — confirm in the guidance\n\nhttps://dajf.org.uk/daiwa-fou
+ ndation-small-grants-and-awards
+URL:https://dajf.org.uk/daiwa-foundation-small-grants-and-awards
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Start preparing — Daiwa Foundation Awards and Small Grants 
+ (Daiwa Anglo-Japanese Foundation)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:scheme-royal-society-short-industry-fellowship-deadline@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Deadline — Short Industry Fellowship (Royal Society)
@@ -370,7 +426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-short-industry-fellowship-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Start preparing — Short Industry Fellowship (Royal Society)
@@ -403,7 +459,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-msca-postdoctoral-fellowships-deadline@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Deadline — Marie Sklodowska-Curie Postdoctoral Fellowships 2027
@@ -438,7 +494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-msca-postdoctoral-fellowships-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Start preparing — Marie Sklodowska-Curie Postdoctoral Fellowshi
@@ -469,8 +525,37 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:scheme-royal-society-international-exchanges-start@wave-research
+DTSTAMP:20261129T065606Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Start preparing (round expected\, dates not announced) — Intern
+ ational Exchanges (Royal Society)
+DESCRIPTION:Effort: light (3-5 days).\n\nWhat you need:\n• Identify new
+  overseas collaborator — Must not be a recent or existing collaborator
+ \n• Register on Flexi-Grant — Applicant and co-applicant accounts\; 
+ typical — confirm in the guidance\n• Project case and objectives —
+  Single joint project\; typical — confirm in the guidance\n• Visit p
+ lan and itinerary — Visits only between the UK and the partner's count
+ ry\n• Budget breakdown — Travel\, subsistence and research costs wit
+ hin the tier cap\n• CVs and publication lists — Applicant and co-app
+ licant\; typical — confirm in the guidance\n• Parallel overseas appl
+ ication — Cost Share rounds only: CNR\, JSPS\, NSFC or NSTC\n• Insti
+ tutional authorisation — Head of department or research office approva
+ l\; typical — confirm in the guidance\n\nhttps://royalsociety.org/gran
+ ts/international-exchanges/
+URL:https://royalsociety.org/grants/international-exchanges/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Start preparing (round expected\, dates not announced) — In
+ ternational Exchanges (Royal Society)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ukri-173818-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Start preparing (round expected\, dates not announced) — Access
@@ -507,7 +592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-leverhulme-philip-leverhulme-prizes-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Start preparing (round expected\, dates not announced) — Philip
@@ -532,45 +617,8 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scheme-royal-society-international-exchanges-start@wave-research
-DTSTAMP:20261128T141346Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
-SUMMARY:Start preparing (round expected\, dates not announced) — Intern
- ational Exchanges (Royal Society)
-DESCRIPTION:Effort: light (3-4 weeks elapsed).\n\nWhat you need:\n• Ove
- rseas co-applicant (new collaboration) — Co-applicant must hold a PhD 
- and a contract covering the project and cannot be a former colleague or 
- PhD student/supervisor. The UK applicant starts the application on behal
- f of both teams.\n• Abstract and lay summary — Scientific abstract m
- ax 400 words\; lay summary max 250 words (the panel is not all specialis
- ts).\n• Research proposal — Max 500 words\, including methods and te
- chniques.\n• Participants and benefits sections — Participants max 2
- 00 words\; benefits to individuals/institutions\, to the UK and to the o
- verseas country max 200 words each.\n• Applicant and co-applicant care
- er summaries — Completed by each lead in Flexi-Grant (field of special
- isation max 20 words\; current research max 200 words).\n• Head of Dep
- artment support (UK and overseas) — Both Heads of Department confirm s
- upport through Flexi-Grant\, ideally at least 5 working days before the 
- deadline.\n• Visit plan and budget — Travel\, subsistence and resear
- ch expenses within the cap for the chosen duration\; multi-visit awards 
- must be bilateral.\n• Data management and sharing plan — Max 200 wor
- ds.\n• Host organisation approval — University approver must approve
-  in Flexi-Grant by the deadline. For Cost Share rounds the overseas part
- ner submits a parallel application to its own funder.\n\nhttps://royalso
- ciety.org/grants/international-exchanges/
-URL:https://royalsociety.org/grants/international-exchanges/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Start preparing (round expected\, dates not announced) — In
- ternational Exchanges (Royal Society)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ukri-191210-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Start preparing (round expected\, dates not announced) — Enviro
@@ -610,7 +658,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ukri-193012-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Start preparing (round expected\, dates not announced) — Accele
@@ -638,7 +686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-erc-starting-grant-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Start preparing (round expected\, dates not announced) — ERC St
@@ -668,7 +716,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ukri-202899-start@wave-research
-DTSTAMP:20261128T141346Z
+DTSTAMP:20261129T065606Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Start preparing (round expected\, dates not announced) — Explor
@@ -705,6 +753,33 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Start preparing (round expected\, dates not announced) — Ex
  ploring the frontiers of environmental research 2026 (NERC)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:scheme-raeng-green-future-fellowships-start@wave-research
+DTSTAMP:20261129T065606Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Start preparing (round expected\, dates not announced) — Green 
+ Future Fellowships (Royal Academy of Engineering)
+DESCRIPTION:Effort: major (3 months for EOI framing).\n\nWhat you need:\n
+ • Eligibility check and webinar — Review full eligibility criteria a
+ nd applicant webinar.\n• Expression of interest form — typical — c
+ onfirm in the guidance\n• Climate impact and scalability case — Emis
+ sions reduction or UK adaptation route\; typical — confirm in the guid
+ ance\n• Full stage-2 proposal — Ten-year plan and milestones\; typic
+ al — confirm in the guidance\n• Costings at fEC — Up to £3m\; agr
+ ee with research office early\n• Host institution support letter — t
+ ypical — confirm in the guidance\n• Assessment day presentation — 
+ Held the October after stage 1\n\nhttps://raeng.org.uk/green-future-fell
+ owships
+URL:https://raeng.org.uk/green-future-fellowships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Start preparing (round expected\, dates not announced) — Gr
+ een Future Fellowships (Royal Academy of Engineering)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
