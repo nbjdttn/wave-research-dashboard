@@ -298,6 +298,20 @@
    "basis": "Innovate UK Business Connect: 'around 90% are successful'; no counts given, and the page dates from June 2018",
    "source": "https://iuk-business-connect.org.uk/news/improve-business-competitiveness-through-knowledge-transfer-partnerships",
    "checked": "2026-11-25"
+  },
+  {
+   "key": "daiwa-small-grants-awards",
+   "match": {
+    "ids": [
+     "scheme-daiwa-foundation-awards-small-grants"
+    ]
+   },
+   "rate": 14,
+   "text": "about 1 in 7",
+   "period": "March 2026 round",
+   "basis": "Daiwa Foundation: 'around 14% of all applications were successful in the March 2026 round'; Small Grants and Awards together, usually 14–25%",
+   "source": "https://dajf.org.uk/daiwa-foundation-small-grants-and-awards/faqs",
+   "checked": "2026-11-29"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:47:58Z",
+ "generated_at": "2026-11-29T06:56:23Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 289,
@@ -15,7 +15,7 @@
   "located": 271,
   "papers_covered": 55,
   "papers_with_doi": 55,
-  "scholar_citations": 635
+  "scholar_citations": 634
  },
  "by_month": [
   {
@@ -965,7 +965,7 @@
    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
    "year": 2025,
    "venue": "Physical Review Fluids",
-   "scholar": 39,
+   "scholar": 38,
    "found": 0,
    "recent": 0,
    "influential": 0

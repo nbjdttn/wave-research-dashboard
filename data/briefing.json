@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T07:00:00Z",
+ "generated_at": "2026-11-29T07:10:00Z",
  "by": "Claude (agent pass)",
- "headline": "UKRI deadline on Tuesday",
+ "headline": "UKRI deadline on Tuesday at 16:00",
  "items": [
-  {"kind": "deadline", "important": true, "title": "UKRI Enabling AI adoption closes Tue 1 Dec, 16:00", "text": "Three days left; you need an AI or domain co-lead and your research office's internal sign-off.", "url": "#funding/ukri-204237"},
-  {"kind": "funding", "title": "Horizon wave and tidal call opens 3 Dec", "text": "One €43m Innovation Action, closing 31 March; consortia are forming now.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
-  {"kind": "paper", "title": "Neural spectral wave model transfers zero-shot across ocean basins", "text": "Trained only on the South China Sea, it reaches about 96% of a numerical model's accuracy elsewhere, at a fraction of the cost.", "url": "https://doi.org/10.1126/sciadv.aei3813"},
-  {"kind": "paper", "title": "Telling plunging from spilling breakers by sound", "text": "Hydrophone tests show plungers give short, intense low-frequency bursts, distinct from spillers; total acoustic energy tracks dissipation poorly.", "url": "https://doi.org/10.1007/s42286-026-00156-7"}
+  {"kind": "deadline", "important": true, "title": "UKRI Enabling AI adoption closes Tue 1 Dec, 16:00", "text": "Two days left; up to £250k FEC, needing an AI or domain co-lead and your research office's sign-off.", "url": "#funding/ukri-204237"},
+  {"kind": "funding", "title": "Daiwa Foundation grants for UK–Japan work, by 31 March", "text": "Small Grants £2k–£9k and Awards £9k–£18k for travel and visits; about 1 in 7 succeeded in March 2026.", "url": "#funding/scheme-daiwa-foundation-awards-small-grants"},
+  {"kind": "funding", "title": "Horizon wave and tidal call opens Thursday", "text": "One €43m Innovation Action, closing 31 March; consortia are forming now.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
+  {"kind": "paper", "title": "Small breakwater models overstate peak wave force", "text": "Across six scales, the shoreward peak force coefficient at 1:35 ran 23% above prototype for a perforated semicircular breakwater.", "url": "https://doi.org/10.3389/fmars.2026.1971245"}
  ]
 }
