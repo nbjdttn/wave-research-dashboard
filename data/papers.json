@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T06:50:49Z",
+ "generated_at": "2026-11-29T06:59:36Z",
  "ai": {
-  "calls": 1,
-  "estimated_cost_usd": 0.023,
-  "added": 1,
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "added": 0,
   "with_bullets": 117
  },
  "window_days": 120,
@@ -12,27 +12,27 @@
   "semantic_scholar": {
    "ok": true,
    "added": 297,
-   "checked": "2026-11-29T06:48:02Z"
+   "checked": "2026-11-29T06:57:40Z"
   },
   "arxiv": {
    "ok": true,
    "added": 383,
-   "checked": "2026-11-29T06:50:05Z"
+   "checked": "2026-11-29T06:58:58Z"
   },
   "crossref": {
    "ok": true,
    "added": 446,
-   "checked": "2026-11-29T06:50:36Z"
+   "checked": "2026-11-29T06:59:27Z"
   },
   "openalex": {
    "ok": true,
    "added": 307,
-   "checked": "2026-11-29T06:50:40Z"
+   "checked": "2026-11-29T06:59:31Z"
   },
   "citing": {
    "ok": true,
    "added": 34,
-   "checked": "2026-11-29T06:50:40Z"
+   "checked": "2026-11-29T06:59:31Z"
   }
  },
  "counts": {
