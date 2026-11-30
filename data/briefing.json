@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-29T07:10:00Z",
+ "generated_at": "2026-11-30T07:05:00Z",
  "by": "Claude (agent pass)",
- "headline": "UKRI deadline on Tuesday at 16:00",
+ "headline": "UKRI deadline tomorrow at 16:00",
  "items": [
-  {"kind": "deadline", "important": true, "title": "UKRI Enabling AI adoption closes Tue 1 Dec, 16:00", "text": "Two days left; up to £250k FEC, needing an AI or domain co-lead and your research office's sign-off.", "url": "#funding/ukri-204237"},
-  {"kind": "funding", "title": "Daiwa Foundation grants for UK–Japan work, by 31 March", "text": "Small Grants £2k–£9k and Awards £9k–£18k for travel and visits; about 1 in 7 succeeded in March 2026.", "url": "#funding/scheme-daiwa-foundation-awards-small-grants"},
+  {"kind": "deadline", "important": true, "title": "UKRI Enabling AI adoption closes tomorrow, 16:00", "text": "Up to £250k FEC; submission needs an AI or domain co-lead and your research office's sign-off.", "url": "#funding/ukri-204237"},
   {"kind": "funding", "title": "Horizon wave and tidal call opens Thursday", "text": "One €43m Innovation Action, closing 31 March; consortia are forming now.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
-  {"kind": "paper", "title": "Small breakwater models overstate peak wave force", "text": "Across six scales, the shoreward peak force coefficient at 1:35 ran 23% above prototype for a perforated semicircular breakwater.", "url": "https://doi.org/10.3389/fmars.2026.1971245"}
+  {"kind": "paper", "title": "Generalised NLS models fit broadband wave-tank experiments", "text": "Van Liew, Henderson and Carter widen the frequency band in new tank tests; generalised NLS equations still model them accurately.", "url": "https://www.semanticscholar.org/paper/c203c536684f22c748cabb2c951a0db49fc31fe7"},
+  {"kind": "paper", "title": "Kinetic theory recovers the Garrett–Munk internal-wave spectrum", "text": "Shavit, Bühler and Shatah derive a turbulent spectrum matching Garrett–Munk at all frequencies, including near-inertial.", "url": "https://doi.org/10.1017/jfm.2026.12094"}
  ]
 }
