@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-11-29T14:16:01Z",
+ "generated_at": "2026-11-30T06:51:51Z",
  "counts": {
   "scanned": {
    "ukri_open": 136,
    "ukri_past": 530,
-   "eu": 112,
+   "eu": 114,
    "schemes": 38
   },
-  "screened": 498,
+  "screened": 500,
   "read": 83,
-  "selected": 34,
-  "filtered": 47,
+  "selected": 35,
+  "filtered": 46,
   "awaiting_review": 0,
   "by_bucket": {
    "deadline": 8,
    "rolling": 13,
-   "prepare": 13
+   "prepare": 14
   }
  },
  "opportunities": [
@@ -3722,6 +3722,161 @@
    "sector": "industry"
   },
   {
+   "id": "scheme-british-council-ispf-research-collaborations",
+   "source": "scheme",
+   "title": "ISPF Research Collaboration Grants",
+   "funder": "British Council (International Science Partnerships Fund)",
+   "url": "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/ispf-research-collaboration-grants-2025",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "closed",
+   "bucket": "prepare",
+   "opens": "2025-06-02",
+   "closes": "2025-08-04",
+   "closes_note": null,
+   "award": {},
+   "eu": null,
+   "history": [],
+   "last_round": {
+    "opened": "2025-06-02",
+    "closed": "2025-08-04",
+    "label": "ISPF Research Collaboration Grants 2025 (third call)"
+   },
+   "analysis": {
+    "summary": "British Council seed grants for UK institutions starting or growing bilateral research collaborations with partners in selected ISPF countries.",
+    "topic_fit": {
+     "verdict": "open_call",
+     "notes": "Any topic is allowed; coastal and ocean wave work suits Indonesia, Malaysia or Thailand partners."
+    },
+    "career_stage": {
+     "verdict": "suitable",
+     "notes": "Small-scale seed funding that an early-career PI can realistically lead."
+    },
+    "eligibility": {
+     "verdict": "check",
+     "notes": "Partner countries change each call, and project-leader criteria are in the guidelines."
+    },
+    "fit_score": 60,
+    "fit_label": "possible",
+    "why_fit": "It offers light international collaboration money, which you asked for, and fits coastal hazard partnerships in Southeast Asia.",
+    "concerns": "The third round closed in August 2025, and no further call has been announced.",
+    "recommend": true,
+    "recommend_reason": "It is a low-effort route to international partnerships that suits an early-career lead; watch for the next call.",
+    "focus": "open",
+    "themes": [
+     "international",
+     "coastal",
+     "ocean",
+     "any-discipline"
+    ],
+    "opportunity_type": "travel_exchange",
+    "role": "lead",
+    "round": {
+     "status": "closed",
+     "opens": "2025-06-02",
+     "closes": "2025-08-04",
+     "closes_time": null,
+     "stage": "Expression of interest, then invited full application",
+     "other_dates": [
+      {
+       "label": "Expression of interest deadline (12:00)",
+       "date": "2025-06-30"
+      },
+      {
+       "label": "Invitation to full application",
+       "date": "2025-07-04"
+      },
+      {
+       "label": "Outcome of selection",
+       "date": "2025-12-01"
+      },
+      {
+       "label": "Project start",
+       "date": "2026-01-01"
+      },
+      {
+       "label": "Project end",
+       "date": "2027-12-31"
+      }
+     ],
+     "notes": "The third call ran in June–August 2025; review panels met in October 2025."
+    },
+    "award_summary": {
+     "amount": "About £80k per project (£1.9m across up to 24 projects)",
+     "duration": "Up to 2 years"
+    },
+    "requirements": [
+     {
+      "item": "Partner institution in eligible country",
+      "detail": "Must be in one of the countries named in that call"
+     },
+     {
+      "item": "Expression of interest",
+      "detail": "Submitted via grants.britishcouncil.org; eligibility checked"
+     },
+     {
+      "item": "Full application form",
+      "detail": "By invitation only; no corrections allowed after the deadline"
+     },
+     {
+      "item": "Budget and justification",
+      "detail": "typical — confirm in the guidance"
+     },
+     {
+      "item": "Partner-country matched application",
+      "detail": "Follow in-country guidance for partner funding and dates"
+     },
+     {
+      "item": "Institutional approval",
+      "detail": "typical — confirm in the guidance"
+     }
+    ],
+    "effort": {
+     "level": "moderate",
+     "prep_time": "2-3 weeks part-time",
+     "person_days": "6-10",
+     "drivers": [
+      "Finding an eligible-country partner",
+      "Two-stage submission",
+      "Coordinating with in-country funder"
+     ],
+     "start_by": "2027-07-04"
+    },
+    "recurrence": {
+     "cadence": "irregular",
+     "typical_open_month": 6,
+     "typical_close_month": 8,
+     "next_expected_open": "2027-06",
+     "next_expected_close": "2027-08",
+     "is_estimate": true,
+     "evidence": "The 2025 call was the third, opening in June; future rounds depend on continued ISPF funding."
+    },
+    "next_steps": [
+     "Sign up for British Council ISPF opportunity alerts.",
+     "Identify coastal or ocean wave partners in Southeast Asian ISPF countries.",
+     "Ask your research office whether a 2026–27 call is planned."
+    ]
+   },
+   "analysed": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-30",
+    "seeded": false
+   },
+   "is_new": false,
+   "money": {
+    "headline": "£80k",
+    "label": "approx. per project, 2 years",
+    "max_gbp": 80000
+   },
+   "odds": {
+    "rate": 5.3,
+    "text": "about 1 in 19",
+    "period": "3rd call, 2025",
+    "basis": "British Council ISPF global research collaborations, 26 funded of 485 eligible applications (round 1: 45 of 263)",
+    "source": "https://opportunities-insight.britishcouncil.org/short-articles/news/over-ps28m-new-ispf-grants-awarded-33-uk-universities"
+   }
+  },
+  {
    "id": "scheme-erc-starting-grant",
    "source": "scheme",
    "title": "ERC Starting Grant",
@@ -4967,18 +5122,6 @@
    "fit_score": 55
   },
   {
-   "id": "scheme-british-council-ispf-research-collaborations",
-   "source": "scheme",
-   "title": "ISPF Research Collaboration Grants",
-   "funder": "British Council (International Science Partnerships Fund)",
-   "url": "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/ispf-research-collaboration-grants-2025",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "closed",
-   "reason": "No open or announced round; only worth revisiting if a new call appears.",
-   "fit_score": 55
-  },
-  {
    "id": "ukri-208228",
    "source": "ukri",
    "title": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
@@ -5404,43 +5547,43 @@
   "ukri": {
    "ok": true,
    "count": 136,
-   "checked": "2026-11-29T14:16:01Z",
-   "last_success": "2026-11-29T14:16:01Z"
+   "checked": "2026-11-30T06:51:51Z",
+   "last_success": "2026-11-30T06:51:51Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-11-29T14:16:01Z",
-   "last_success": "2026-11-29T14:16:01Z"
+   "checked": "2026-11-30T06:51:51Z",
+   "last_success": "2026-11-30T06:51:51Z"
   },
   "eu": {
    "ok": true,
-   "count": 112,
-   "checked": "2026-11-29T14:16:01Z",
-   "last_success": "2026-11-29T14:16:01Z"
+   "count": 114,
+   "checked": "2026-11-30T06:51:51Z",
+   "last_success": "2026-11-30T06:51:51Z"
   },
   "schemes": {
    "ok": true,
    "count": 38,
-   "checked": "2026-11-29T14:16:01Z"
+   "checked": "2026-11-30T06:51:51Z"
   }
  },
  "ai": {
   "enabled": true,
   "key_present": true,
   "model": "claude-opus-5-5",
-  "calls_this_run": 0,
-  "estimated_cost_usd": 0.0,
+  "calls_this_run": 2,
+  "estimated_cost_usd": 0.09,
   "usage": {
-   "input_tokens": 0,
-   "output_tokens": 0,
+   "input_tokens": 2108,
+   "output_tokens": 1774,
    "cache_read_input_tokens": 0,
-   "cache_creation_input_tokens": 0,
+   "cache_creation_input_tokens": 9165,
    "web_searches": 0
   },
   "errors": [],
-  "last_ai_run": "2026-11-29T06:50:49Z",
-  "total_calls": 163,
-  "total_cost_usd": 12.47
+  "last_ai_run": "2026-11-30T06:51:51Z",
+  "total_calls": 165,
+  "total_cost_usd": 12.56
  }
 }
