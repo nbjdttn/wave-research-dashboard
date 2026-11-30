@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T06:51:51Z",
+ "generated_at": "2026-11-30T16:54:59Z",
  "ai": {
-  "calls": 1,
-  "estimated_cost_usd": 0.047,
-  "added": 8,
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "added": 0,
   "with_bullets": 114
  },
  "window_days": 120,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-11-30T06:49:19Z"
+   "checked": "2026-11-30T16:52:40Z"
   },
   "arxiv": {
    "ok": true,
    "added": 383,
-   "checked": "2026-11-30T06:50:55Z"
+   "checked": "2026-11-30T16:54:13Z"
   },
   "crossref": {
    "ok": true,
-   "added": 437,
-   "checked": "2026-11-30T06:51:32Z"
+   "added": 438,
+   "checked": "2026-11-30T16:54:47Z"
   },
   "openalex": {
    "ok": true,
-   "added": 302,
-   "checked": "2026-11-30T06:51:36Z"
+   "added": 303,
+   "checked": "2026-11-30T16:54:52Z"
   },
   "citing": {
    "ok": true,
    "added": 29,
-   "checked": "2026-11-30T06:51:36Z"
+   "checked": "2026-11-30T16:54:52Z"
   }
  },
  "counts": {
-  "candidates": 1449,
+  "candidates": 1451,
   "kept": 183,
   "citing": 43,
-  "new": 31
+  "new": 30
  },
  "papers": [
   {
@@ -5222,6 +5222,54 @@
    "bullets": null
   },
   {
+   "id": "5b66584b2e83",
+   "title": "Statistical description of wave-induced inertial forces and mudline moments on a monopile in finite-depth, directionally-spread, irregular seas",
+   "authors": [
+    "Yanyan Zhai",
+    "Mathias Klahn",
+    "Erik Damgaard Christensen",
+    "David R. Fuhrman"
+   ],
+   "author_count": 4,
+   "venue": "Coastal Engineering",
+   "date": "2026-09-12",
+   "year": 2026,
+   "abstract": "We develop a theoretical stochastic framework for a monopile in irregular, directionally spread, finite-depth seas. This framework predicts the probability density functions of wave-induced, depth-integrated inertial forces and mudline moments. The formulation is based on linear wave theory coupled with the inertial component of the Morison equation and is applicable with arbitrary combinations of wave spectra and separable directional spreading functions. Apart from requiring numerical integration of their respective spectra to determine the force and moment variances, the framework is fully explicit. It is shown that, while their horizontal components are Gaussian, the resultant horizontal force and mudline moment follow a Hoyt distribution. This reduces to a Rayleigh distribution in the limit of uniform directional spreading and to a half-normal distribution in the unidirectional limit. The theory is validated against results from a fully-nonlinear wave model. A practical example demonstrates determination of design loads corresponding to a desired exceedance probability based directly on the stochastic description. The framework gives new theoretical insight into the statistical distribution of resultant loads in directionally-spread, finite-depth seas, and is well suited to determining preliminary design loads for monopiles in the inertia-dominated regime (low Keulegan–Car",
+   "url": "https://doi.org/10.1016/j.coastaleng.2026.105155",
+   "pdf_url": "https://doi.org/10.1016/j.coastaleng.2026.105155",
+   "doi": "10.1016/j.coastaleng.2026.105155",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 55,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+    "year": 2021
+   },
+   "matched": [
+    "nonlinear wave",
+    "monopile",
+    "directional spreading",
+    "finite depth",
+    "wave model",
+    "wave spectra"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-11-22",
+   "in_press": false,
+   "news_date": "2026-09-12",
+   "is_new": false,
+   "bullets": [
+    "Stochastic framework for monopile inertial forces in directionally spread seas",
+    "Resultant force and mudline moment follow a Hoyt distribution",
+    "Validated against fully nonlinear model; yields design loads directly"
+   ]
+  },
+  {
    "id": "55cc81aefb03",
    "title": "Hydroelastic interactions of water waves with a Spar platform in a finite ice floe",
    "authors": [
@@ -5526,55 +5574,6 @@
    "news_date": "2026-11-22",
    "is_new": true,
    "bullets": null
-  },
-  {
-   "id": "5b66584b2e83",
-   "title": "Statistical description of wave-induced inertial forces and mudline moments on a monopile in finite-depth, directionally-spread, irregular seas",
-   "authors": [
-    "Yanyan Zhai",
-    "Mathias Klahn",
-    "Erik Damgaard Christensen",
-    "David R. Fuhrman"
-   ],
-   "author_count": 4,
-   "venue": "Coastal Engineering",
-   "date": "2027-01",
-   "year": 2027,
-   "abstract": "We develop a theoretical stochastic framework for a monopile in irregular, directionally spread, finite-depth seas. This framework predicts the probability density functions of wave-induced, depth-integrated inertial forces and mudline moments. The formulation is based on linear wave theory coupled with the inertial component of the Morison equation and is applicable with arbitrary combinations of wave spectra and separable directional spreading functions. Apart from requiring numerical integration of their respective spectra to determine the force and moment variances, the framework is fully explicit. It is shown that, while their horizontal components are Gaussian, the resultant horizontal force and mudline moment follow a Hoyt distribution. This reduces to a Rayleigh distribution in the limit of uniform directional spreading and to a half-normal distribution in the unidirectional limit. The theory is validated against results from a fully-nonlinear wave model. A practical example demonstrates determination of design loads corresponding to a desired exceedance probability based directly on the stochastic description. The framework gives new theoretical insight into the statistical distribution of resultant loads in directionally-spread, finite-depth seas, and is well suited to determining preliminary design loads for monopiles in the inertia-dominated regime (low Keulegan–Car",
-   "url": "https://doi.org/10.1016/j.coastaleng.2026.105155",
-   "pdf_url": "https://doi.org/10.1016/j.coastaleng.2026.105155",
-   "doi": "10.1016/j.coastaleng.2026.105155",
-   "arxiv": null,
-   "sources": [
-    "Crossref",
-    "OpenAlex"
-   ],
-   "score": 55,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
-    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
-    "year": 2021
-   },
-   "matched": [
-    "nonlinear wave",
-    "monopile",
-    "directional spreading",
-    "finite depth",
-    "wave model",
-    "wave spectra"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": true,
-   "news_date": "2026-11-22",
-   "is_new": true,
-   "bullets": [
-    "Stochastic framework for monopile inertial forces in directionally spread seas",
-    "Resultant force and mudline moment follow a Hoyt distribution",
-    "Validated against fully nonlinear model; yields design loads directly"
-   ]
   },
   {
    "id": "cfff560b978e",
