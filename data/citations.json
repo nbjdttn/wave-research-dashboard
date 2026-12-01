@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-30T16:52:38Z",
+ "generated_at": "2026-12-01T06:49:39Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
-  "citing_papers": 289,
-  "links": 431,
+  "citing_papers": 290,
+  "links": 432,
   "self": 28,
   "collaborator": 78,
-  "independent": 183,
+  "independent": 184,
   "influential": 6,
   "last_12_months": 134,
-  "countries": 44,
-  "institutions": 348,
-  "venues": 92,
-  "located": 271,
+  "countries": 46,
+  "institutions": 351,
+  "venues": 93,
+  "located": 272,
   "papers_covered": 55,
   "papers_with_doi": 55,
   "scholar_citations": 634
@@ -116,7 +116,7 @@
   },
   {
    "month": "2023-01",
-   "count": 3
+   "count": 4
   },
   {
    "month": "2023-02",
@@ -300,7 +300,11 @@
   },
   {
    "month": "2026-11",
-   "count": 17
+   "count": 11
+  },
+  {
+   "month": "2026-12",
+   "count": 6
   }
  ],
  "by_year": [
@@ -332,7 +336,7 @@
    "year": 2023,
    "self": 4,
    "collaborator": 10,
-   "independent": 17
+   "independent": 18
   },
   {
    "year": 2024,
@@ -911,6 +915,16 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+   "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+   "year": 2021,
+   "venue": "Coastal Engineering",
+   "scholar": 19,
+   "found": 11,
+   "recent": 0,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:9yKSN-GCB0IC",
    "title": "Application of phase decomposition to the analysis of random time series from wave basin tests",
    "year": 2019,
@@ -919,16 +933,6 @@
    "found": 11,
    "recent": 0,
    "influential": 1
-  },
-  {
-   "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
-   "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
-   "year": 2021,
-   "venue": "Coastal Engineering",
-   "scholar": 19,
-   "found": 10,
-   "recent": 0,
-   "influential": 0
   },
   {
    "id": "dofRHEwAAAAJ:LkGwnXOMwfcC",
