@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T07:05:00Z",
+ "generated_at": "2026-12-01T07:15:00Z",
  "by": "Claude (agent pass)",
- "headline": "UKRI deadline tomorrow at 16:00",
+ "headline": "Correction: UKRI AI adoption call is out of scope",
  "items": [
-  {"kind": "deadline", "important": true, "title": "UKRI Enabling AI adoption closes tomorrow, 16:00", "text": "Up to £250k FEC; submission needs an AI or domain co-lead and your research office's sign-off.", "url": "#funding/ukri-204237"},
+  {"kind": "funding", "important": true, "title": "Correction: UKRI Enabling AI adoption excludes wave research", "text": "Only engineering biology, advanced materials, quantum, medical research and fusion qualify; earlier briefings were wrong, so don't submit.", "url": "https://www.ukri.org/opportunity/ukri-enabling-ai-adoption-across-science-and-engineering/"},
+  {"kind": "funding", "title": "Royal Society International Exchanges: 14 Jan – 11 Mar", "text": "2027 Global Round 1 dates are out; up to £3,000 for a visit of up to three months.", "url": "#funding/scheme-royal-society-international-exchanges"},
   {"kind": "funding", "title": "Horizon wave and tidal call opens Thursday", "text": "One €43m Innovation Action, closing 31 March; consortia are forming now.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
-  {"kind": "paper", "title": "Generalised NLS models fit broadband wave-tank experiments", "text": "Van Liew, Henderson and Carter widen the frequency band in new tank tests; generalised NLS equations still model them accurately.", "url": "https://www.semanticscholar.org/paper/c203c536684f22c748cabb2c951a0db49fc31fe7"},
-  {"kind": "paper", "title": "Kinetic theory recovers the Garrett–Munk internal-wave spectrum", "text": "Shavit, Bühler and Shatah derive a turbulent spectrum matching Garrett–Munk at all frequencies, including near-inertial.", "url": "https://doi.org/10.1017/jfm.2026.12094"}
+  {"kind": "paper", "title": "Physics-guided hindcasts of measured wave spectra", "text": "A recurrent model trained on Baltic buoys; adding a wind-sea relaxation constraint cuts wave-height error by 5%.", "url": "https://www.semanticscholar.org/paper/6e386ffaa385c4028e9d164486f6c197c627f402"}
  ]
 }
