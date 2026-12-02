@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T06:51:31Z",
- "checked_at": "2026-12-02T06:51:31Z",
+ "generated_at": "2026-12-02T06:54:36Z",
+ "checked_at": "2026-12-02T06:54:36Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -38,8 +38,8 @@
   }
  },
  "metrics": {
-  "citations": 634,
-  "citations_recent": 627,
+  "citations": 635,
+  "citations_recent": 628,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -49,7 +49,7 @@
   "journal_articles": 43,
   "conference_papers": 20,
   "preprints": 4,
-  "citations_this_year": 280,
+  "citations_this_year": 281,
   "citations_last_year": 157,
   "first_year": 2019,
   "active_years": 8,
@@ -62,8 +62,8 @@
   "open_access": 49,
   "with_doi": 55,
   "source": "Google Scholar",
-  "as_of": "2026-11-30",
-  "scholar_live": false,
+  "as_of": "2026-12-02",
+  "scholar_live": true,
   "openalex": {
    "works_count": 81,
    "cited_by_count": 592,
@@ -107,8 +107,8 @@
   }
  },
  "scholar_snapshot": {
-  "citations": 634,
-  "citations_recent": 627,
+  "citations": 635,
+  "citations_recent": 628,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -145,10 +145,10 @@
    },
    {
     "year": 2026,
-    "count": 280
+    "count": 281
    }
   ],
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "interests": [
    "Ocean Engineering",
    "Rogue wave",
@@ -202,7 +202,7 @@
   },
   {
    "year": 2026,
-   "count": 280
+   "count": 281
   }
  ],
  "publications_by_year": [
@@ -298,7 +298,7 @@
    "id": "physics",
    "label": "Nonlinear wave physics & breaking",
    "count": 22,
-   "citations": 138,
+   "citations": 139,
    "journal": 13
   },
   {
@@ -326,7 +326,7 @@
    "id": "ml",
    "label": "Scientific machine learning",
    "count": 28,
-   "citations": 199,
+   "citations": 200,
    "journal": 12
   }
  ],
@@ -504,7 +504,7 @@
   {
    "name": "Rui Cao",
    "count": 3,
-   "citations": 69,
+   "citations": 70,
    "first_year": 2024,
    "last_year": 2025
   },
@@ -560,7 +560,7 @@
   {
    "name": "Adrian Callaghan",
    "count": 2,
-   "citations": 66,
+   "citations": 67,
    "first_year": 2025,
    "last_year": 2025
   },
@@ -672,35 +672,35 @@
   {
    "name": "Enrique M. Padilla",
    "count": 1,
-   "citations": 38,
+   "citations": 39,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Merten Stender",
    "count": 1,
-   "citations": 38,
+   "citations": 39,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Norbert Hoffmann",
    "count": 1,
-   "citations": 38,
+   "citations": 39,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Svenja Ehlers",
    "count": 1,
-   "citations": 38,
+   "citations": 39,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Yuxin Fang",
    "count": 1,
-   "citations": 38,
+   "citations": 39,
    "first_year": 2025,
    "last_year": 2025
   },
@@ -785,7 +785,7 @@
   {
    "name": "Physical Review Fluids",
    "count": 3,
-   "citations": 55
+   "citations": 56
   },
   {
    "name": "Ocean Engineering",
@@ -1390,7 +1390,7 @@
    "date": "2025-09-02",
    "venue": "Physical Review Fluids",
    "venue_detail": "10 (9), 094901",
-   "citations": 38,
+   "citations": 39,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1103/ytyy-pvys",
@@ -3969,39 +3969,39 @@
   },
   {
    "date": "2026-12-02",
-   "citations": 634,
+   "citations": 635,
    "h_index": 16,
    "i10_index": 29,
    "outputs": 77,
-   "scholar": false,
+   "scholar": true,
    "oa_citations": 592,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
-   "ok": false,
-   "checked": "2026-12-02T06:51:31Z",
-   "note": "scholar.google.com: HTTP 429 for https://scholar.google.com/citations",
-   "last_success": "2026-11-30T06:54:19Z"
+   "ok": true,
+   "checked": "2026-12-02T06:54:36Z",
+   "note": "78 items",
+   "last_success": "2026-12-02T06:54:36Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2026-12-02T06:51:31Z",
+   "checked": "2026-12-02T06:54:36Z",
    "note": "45 works",
-   "last_success": "2026-12-02T06:51:31Z"
+   "last_success": "2026-12-02T06:54:36Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2026-12-02T06:51:31Z",
+   "checked": "2026-12-02T06:54:36Z",
    "note": "",
-   "last_success": "2026-12-02T06:51:31Z"
+   "last_success": "2026-12-02T06:54:36Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2026-12-02T06:51:31Z",
+   "checked": "2026-12-02T06:54:36Z",
    "note": "56 records cached",
-   "last_success": "2026-12-02T06:51:31Z"
+   "last_success": "2026-12-02T06:54:36Z"
   }
  }
 }

@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T07:15:00Z",
+ "generated_at": "2026-12-02T07:20:00Z",
  "by": "Claude (agent pass)",
- "headline": "Correction: UKRI AI adoption call is out of scope",
+ "headline": "Horizon wave and tidal call opens tomorrow",
  "items": [
-  {"kind": "funding", "important": true, "title": "Correction: UKRI Enabling AI adoption excludes wave research", "text": "Only engineering biology, advanced materials, quantum, medical research and fusion qualify; earlier briefings were wrong, so don't submit.", "url": "https://www.ukri.org/opportunity/ukri-enabling-ai-adoption-across-science-and-engineering/"},
-  {"kind": "funding", "title": "Royal Society International Exchanges: 14 Jan – 11 Mar", "text": "2027 Global Round 1 dates are out; up to £3,000 for a visit of up to three months.", "url": "#funding/scheme-royal-society-international-exchanges"},
-  {"kind": "funding", "title": "Horizon wave and tidal call opens Thursday", "text": "One €43m Innovation Action, closing 31 March; consortia are forming now.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
-  {"kind": "paper", "title": "Physics-guided hindcasts of measured wave spectra", "text": "A recurrent model trained on Baltic buoys; adding a wind-sea relaxation constraint cuts wave-height error by 5%.", "url": "https://www.semanticscholar.org/paper/6e386ffaa385c4028e9d164486f6c197c627f402"}
+  {"kind": "funding", "title": "Horizon wave and tidal call opens tomorrow", "text": "One €43m Innovation Action to TRL 6–7, closing 31 March; join a consortium as a partner.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
+  {"kind": "funding", "title": "Royal Society International Exchanges: 14 Jan – 11 Mar", "text": "2027 Global Round 1, decisions by 30 June; up to £3,000 for a visit of up to three months.", "url": "#funding/scheme-royal-society-international-exchanges"},
+  {"kind": "funding", "title": "Royal Society Industry Fellowship: 3 Feb – 31 Mar", "text": "Up to £168k salary for a secondment into industry; about 1 in 4 succeeded in 2025/26.", "url": "#funding/scheme-royal-society-industry-fellowship"},
+  {"kind": "paper", "title": "Shoaling waves raise wind drag, even after breaking", "text": "Port, Addona and Hara combine tank PIV and LES; enhanced background roughness drives the drag increase.", "url": "https://doi.org/10.1029/2026jc024563"}
  ]
 }
