@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T06:52:33Z",
+ "generated_at": "2026-12-02T06:56:25Z",
  "ai": {
-  "calls": 1,
-  "estimated_cost_usd": 0.047,
-  "added": 7,
+  "calls": 0,
+  "estimated_cost_usd": 0.0,
+  "added": 0,
   "with_bullets": 119
  },
  "window_days": 120,
@@ -12,27 +12,27 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-02T06:51:37Z"
+   "checked": "2026-12-02T06:55:40Z"
   },
   "arxiv": {
    "ok": false,
    "note": "export.arxiv.org: HTTP 403 for https://export.arxiv.org/api/query",
-   "checked": "2026-12-02T06:51:37Z"
+   "checked": "2026-12-02T06:55:40Z"
   },
   "crossref": {
    "ok": true,
    "added": 439,
-   "checked": "2026-12-02T06:52:16Z"
+   "checked": "2026-12-02T06:56:18Z"
   },
   "openalex": {
    "ok": true,
    "added": 311,
-   "checked": "2026-12-02T06:52:22Z"
+   "checked": "2026-12-02T06:56:21Z"
   },
   "citing": {
    "ok": true,
    "added": 30,
-   "checked": "2026-12-02T06:52:22Z"
+   "checked": "2026-12-02T06:56:21Z"
   }
  },
  "counts": {

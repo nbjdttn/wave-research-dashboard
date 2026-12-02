@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:ukri-206585-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Deadline 11:00 UK — Knowledge Transfer Partnership: 2026 to 202
@@ -41,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ukri-206585-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Start preparing — Knowledge Transfer Partnership: 2026 to 2027 
@@ -71,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-leverhulme-early-career-fellowships-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Deadline 16:00 UK — Early Career Fellowships (Leverhulme Trust)
@@ -102,7 +102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-HORIZON-CL5-2027-01-D1-07-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Deadline — Advancing understanding\, modelling and prediction o
@@ -134,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-HORIZON-CL5-2027-01-D1-07-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Start preparing — Advancing understanding\, modelling and predi
@@ -164,7 +164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-international-exchanges-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Deadline — International Exchanges (Royal Society)
@@ -193,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-international-exchanges-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Start preparing — International Exchanges (Royal Society)
@@ -220,7 +220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-research-grants-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Deadline — Research Grants (Royal Society)
@@ -256,7 +256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-research-grants-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Start preparing — Research Grants (Royal Society)
@@ -289,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-HORIZON-CL5-2027-02-D3-09-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline — Innovative technologies and solutions to improve wav
@@ -327,8 +327,62 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:scheme-royal-society-industry-fellowship-deadline@wave-research
+DTSTAMP:20261202T065714Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline — Industry Fellowship (Royal Society)
+DESCRIPTION:Royal Society funds UK permanent researchers' salary for up t
+ o two-year secondments into industry\, up to £168\,000\, to build new c
+ ollaborations.\n\nEffort: moderate (4-6 weeks part-time).\n\nWhat you ne
+ ed:\n• Agree industry host and project — Must be a new collaboration
+ \; typical — confirm in the guidance\n• Flexi-Grant registration and
+  application — Online form via Flexi-Grant\n• Project proposal and b
+ enefits case — State benefits to both organisations\; typical — conf
+ irm in the guidance\n• CV and publication record — Typical — confi
+ rm in the guidance\n• Costings: salary and expenses — Salary plus up
+  to £4\,000 per year in research expenses\n• Industry partner support
+  letter — Typical — confirm in the guidance\n• Head of department 
+ approval — Release from duties for the secondment\; typical — confir
+ m in the guidance\n• Referee nominations — Typical — confirm in th
+ e guidance\n\nhttps://royalsociety.org/grants/industry-fellowships/
+URL:https://royalsociety.org/grants/industry-fellowships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline — Industry Fellowship (Royal Society)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:scheme-royal-society-industry-fellowship-start@wave-research
+DTSTAMP:20261202T065714Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Start preparing — Industry Fellowship (Royal Society)
+DESCRIPTION:Effort: moderate (4-6 weeks part-time).\n\nWhat you need:\n
+ • Agree industry host and project — Must be a new collaboration\; ty
+ pical — confirm in the guidance\n• Flexi-Grant registration and appl
+ ication — Online form via Flexi-Grant\n• Project proposal and benefi
+ ts case — State benefits to both organisations\; typical — confirm i
+ n the guidance\n• CV and publication record — Typical — confirm in
+  the guidance\n• Costings: salary and expenses — Salary plus up to 
+ £4\,000 per year in research expenses\n• Industry partner support let
+ ter — Typical — confirm in the guidance\n• Head of department appr
+ oval — Release from duties for the secondment\; typical — confirm in
+  the guidance\n• Referee nominations — Typical — confirm in the gu
+ idance\n\nhttps://royalsociety.org/grants/industry-fellowships/
+URL:https://royalsociety.org/grants/industry-fellowships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Start preparing — Industry Fellowship (Royal Society)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:scheme-daiwa-foundation-awards-small-grants-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline — Daiwa Foundation Awards and Small Grants (Daiwa Angl
@@ -357,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-daiwa-foundation-awards-small-grants-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Start preparing — Daiwa Foundation Awards and Small Grants (Dai
@@ -384,7 +438,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-short-industry-fellowship-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Deadline — Short Industry Fellowship (Royal Society)
@@ -420,7 +474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-royal-society-short-industry-fellowship-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Start preparing — Short Industry Fellowship (Royal Society)
@@ -453,7 +507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-msca-postdoctoral-fellowships-deadline@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Deadline — Marie Sklodowska-Curie Postdoctoral Fellowships 2027
@@ -488,7 +542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-msca-postdoctoral-fellowships-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Start preparing — Marie Sklodowska-Curie Postdoctoral Fellowshi
@@ -519,36 +573,8 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scheme-royal-society-industry-fellowship-start@wave-research
-DTSTAMP:20261202T065423Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-SUMMARY:Start preparing (round expected\, dates not announced) — Indust
- ry Fellowship (Royal Society)
-DESCRIPTION:Effort: moderate (4-6 weeks part-time).\n\nWhat you need:\n
- • Agree industry host and project — Must be a new collaboration\; ty
- pical — confirm in the guidance\n• Flexi-Grant registration and appl
- ication — Online form via Flexi-Grant\n• Project proposal and benefi
- ts case — State benefits to both organisations\; typical — confirm i
- n the guidance\n• CV and publication record — Typical — confirm in
-  the guidance\n• Costings: salary and expenses — Salary plus up to 
- £4\,000 per year in research expenses\n• Industry partner support let
- ter — Typical — confirm in the guidance\n• Head of department appr
- oval — Release from duties for the secondment\; typical — confirm in
-  the guidance\n• Referee nominations — Typical — confirm in the gu
- idance\n\nhttps://royalsociety.org/grants/industry-fellowships/
-URL:https://royalsociety.org/grants/industry-fellowships/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Start preparing (round expected\, dates not announced) — In
- dustry Fellowship (Royal Society)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ukri-173818-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Start preparing (round expected\, dates not announced) — Access
@@ -585,7 +611,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-leverhulme-philip-leverhulme-prizes-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Start preparing (round expected\, dates not announced) — Philip
@@ -611,7 +637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ukri-191210-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Start preparing (round expected\, dates not announced) — Enviro
@@ -651,7 +677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ukri-193012-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Start preparing (round expected\, dates not announced) — Accele
@@ -680,7 +706,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scheme-british-council-ispf-research-collaborations-start@wave-resear
  ch
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:Start preparing (round expected\, dates not announced) — ISPF R
@@ -710,7 +736,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-erc-starting-grant-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Start preparing (round expected\, dates not announced) — ERC St
@@ -740,7 +766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ukri-202899-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Start preparing (round expected\, dates not announced) — Explor
@@ -782,7 +808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:scheme-raeng-green-future-fellowships-start@wave-research
-DTSTAMP:20261202T065423Z
+DTSTAMP:20261202T065714Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:Start preparing (round expected\, dates not announced) — Green 

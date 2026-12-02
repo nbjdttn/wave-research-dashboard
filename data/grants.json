@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-02T06:52:33Z",
+ "generated_at": "2026-12-02T06:56:26Z",
  "counts": {
   "scanned": {
    "ukri_open": 133,
    "ukri_past": 527,
-   "eu": 107,
+   "eu": 109,
    "schemes": 38
   },
-  "screened": 489,
+  "screened": 491,
   "read": 82,
   "selected": 36,
   "filtered": 44,
   "awaiting_review": 0,
   "by_bucket": {
-   "deadline": 9,
+   "deadline": 10,
    "rolling": 13,
-   "prepare": 14
+   "prepare": 13
   }
  },
  "opportunities": [
@@ -906,6 +906,148 @@
     "basis": "Horizon Europe Cluster 5 (climate, energy, mobility) as a whole: 25% of eligible proposals funded, per an expert report published by the Commission; single topics vary",
     "source": "https://technopolis-group.com/wp-content/uploads/2024/09/horizon-europe-and-the-green-transition-KI0524589ENN.pdf"
    }
+  },
+  {
+   "id": "scheme-royal-society-industry-fellowship",
+   "source": "scheme",
+   "title": "Industry Fellowship",
+   "funder": "Royal Society",
+   "url": "https://royalsociety.org/grants/industry-fellowships/",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "upcoming",
+   "bucket": "deadline",
+   "opens": "2027-02-03",
+   "closes": "2027-03-31",
+   "closes_note": null,
+   "award": {},
+   "eu": null,
+   "history": [],
+   "last_round": {
+    "opened": "2026-07-22",
+    "closed": "2026-09-16",
+    "label": "2027 Round 1"
+   },
+   "analysis": {
+    "summary": "Royal Society funds UK permanent researchers' salary for up to two-year secondments into industry, up to £168,000, to build new collaborations.",
+    "topic_fit": {
+     "verdict": "open_call",
+     "notes": "Open to any natural-science or engineering project, so an offshore wind or wave-forecasting secondment fits."
+    },
+    "career_stage": {
+     "verdict": "suitable",
+     "notes": "Open from early to senior career; permanent lecturers are eligible and realistic applicants."
+    },
+    "eligibility": {
+     "verdict": "eligible",
+     "notes": "You have a PhD and a permanent UK university post; the industry partner must be a new collaboration."
+    },
+    "fit_score": 72,
+    "fit_label": "strong",
+    "why_fit": "It buys out your salary to embed with an offshore wind or marine developer, directly building industry links.",
+    "concerns": "A minimum 50% secondment for up to four years may clash with teaching, your group and your New Investigator grant.",
+    "recommend": true,
+    "recommend_reason": "It is industry-linked funding you can lead, open topic, with roughly 25% success and modest application effort.",
+    "focus": "open",
+    "themes": [
+     "industry",
+     "offshore-energy",
+     "any-discipline"
+    ],
+    "opportunity_type": "fellowship",
+    "role": "lead",
+    "round": {
+     "status": "upcoming",
+     "opens": "2027-02-03",
+     "closes": "2027-03-31",
+     "closes_time": null,
+     "stage": "Full application",
+     "other_dates": [],
+     "notes": "2027 round: decision by 31 July 2027 (Royal Society application dates page)."
+    },
+    "award_summary": {
+     "amount": "Up to £168,000",
+     "duration": "2 years full-time or up to 4 years at 50%"
+    },
+    "requirements": [
+     {
+      "item": "Agree industry host and project",
+      "detail": "Must be a new collaboration; typical — confirm in the guidance"
+     },
+     {
+      "item": "Flexi-Grant registration and application",
+      "detail": "Online form via Flexi-Grant"
+     },
+     {
+      "item": "Project proposal and benefits case",
+      "detail": "State benefits to both organisations; typical — confirm in the guidance"
+     },
+     {
+      "item": "CV and publication record",
+      "detail": "Typical — confirm in the guidance"
+     },
+     {
+      "item": "Costings: salary and expenses",
+      "detail": "Salary plus up to £4,000 per year in research expenses"
+     },
+     {
+      "item": "Industry partner support letter",
+      "detail": "Typical — confirm in the guidance"
+     },
+     {
+      "item": "Head of department approval",
+      "detail": "Release from duties for the secondment; typical — confirm in the guidance"
+     },
+     {
+      "item": "Referee nominations",
+      "detail": "Typical — confirm in the guidance"
+     }
+    ],
+    "effort": {
+     "level": "moderate",
+     "prep_time": "4-6 weeks part-time",
+     "person_days": "8-15",
+     "drivers": [
+      "Securing a new industry host",
+      "Negotiating release from teaching duties",
+      "Joint project plan with partner"
+     ],
+     "start_by": "2027-02-15"
+    },
+    "recurrence": {
+     "cadence": "twice_yearly",
+     "typical_open_month": 2,
+     "typical_close_month": 3,
+     "next_expected_open": "2027-02",
+     "next_expected_close": "2027-03",
+     "is_estimate": false,
+     "evidence": "There are two rounds a year: February to late March/1 April, and late July to mid-September."
+    },
+    "next_steps": [
+     "Approach an offshore wind developer about hosting a part-time secondment.",
+     "Discuss teaching buyout and secondment timing with your head of department.",
+     "Download the 2027 Round 1 scheme notes and confirm the deadline."
+    ]
+   },
+   "analysed": {
+    "model": "claude-opus-5-5",
+    "at": "2026-12-02",
+    "seeded": false
+   },
+   "is_new": false,
+   "money": {
+    "headline": "£168k",
+    "label": "max per fellowship, up to 4 yrs",
+    "max_gbp": 168000
+   },
+   "odds": {
+    "rate": 24.3,
+    "text": "about 1 in 4",
+    "period": "2025/26",
+    "basis": "Royal Society Industry Fellowships, 9 offers of 37 eligible applications (2024/25: 8 of 32)",
+    "source": "https://royalsociety.org/grants/industry-fellowships/"
+   },
+   "sector": "industry"
   },
   {
    "id": "scheme-daiwa-foundation-awards-small-grants",
@@ -3130,148 +3272,6 @@
     "label": "per council responsive scheme",
     "max_gbp": 0
    }
-  },
-  {
-   "id": "scheme-royal-society-industry-fellowship",
-   "source": "scheme",
-   "title": "Industry Fellowship",
-   "funder": "Royal Society",
-   "url": "https://royalsociety.org/grants/industry-fellowships/",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "upcoming",
-   "bucket": "prepare",
-   "opens": null,
-   "closes": null,
-   "closes_note": null,
-   "award": {},
-   "eu": null,
-   "history": [],
-   "last_round": {
-    "opened": "2026-07-22",
-    "closed": "2026-09-16",
-    "label": "2027 Round 1"
-   },
-   "analysis": {
-    "summary": "Royal Society funds UK permanent researchers' salary for up to two-year secondments into industry, up to £168,000, to build new collaborations.",
-    "topic_fit": {
-     "verdict": "open_call",
-     "notes": "Open to any natural-science or engineering project, so an offshore wind or wave-forecasting secondment fits."
-    },
-    "career_stage": {
-     "verdict": "suitable",
-     "notes": "Open from early to senior career; permanent lecturers are eligible and realistic applicants."
-    },
-    "eligibility": {
-     "verdict": "eligible",
-     "notes": "You have a PhD and a permanent UK university post; the industry partner must be a new collaboration."
-    },
-    "fit_score": 72,
-    "fit_label": "strong",
-    "why_fit": "It buys out your salary to embed with an offshore wind or marine developer, directly building industry links.",
-    "concerns": "A minimum 50% secondment for up to four years may clash with teaching, your group and your New Investigator grant.",
-    "recommend": true,
-    "recommend_reason": "It is industry-linked funding you can lead, open topic, with roughly 25% success and modest application effort.",
-    "focus": "open",
-    "themes": [
-     "industry",
-     "offshore-energy",
-     "any-discipline"
-    ],
-    "opportunity_type": "fellowship",
-    "role": "lead",
-    "round": {
-     "status": "upcoming",
-     "opens": null,
-     "closes": null,
-     "closes_time": null,
-     "stage": "Full application",
-     "other_dates": [],
-     "notes": "2027 Round 1 is listed without dates; typically it opens early February and closes around 31 March."
-    },
-    "award_summary": {
-     "amount": "Up to £168,000",
-     "duration": "2 years full-time or up to 4 years at 50%"
-    },
-    "requirements": [
-     {
-      "item": "Agree industry host and project",
-      "detail": "Must be a new collaboration; typical — confirm in the guidance"
-     },
-     {
-      "item": "Flexi-Grant registration and application",
-      "detail": "Online form via Flexi-Grant"
-     },
-     {
-      "item": "Project proposal and benefits case",
-      "detail": "State benefits to both organisations; typical — confirm in the guidance"
-     },
-     {
-      "item": "CV and publication record",
-      "detail": "Typical — confirm in the guidance"
-     },
-     {
-      "item": "Costings: salary and expenses",
-      "detail": "Salary plus up to £4,000 per year in research expenses"
-     },
-     {
-      "item": "Industry partner support letter",
-      "detail": "Typical — confirm in the guidance"
-     },
-     {
-      "item": "Head of department approval",
-      "detail": "Release from duties for the secondment; typical — confirm in the guidance"
-     },
-     {
-      "item": "Referee nominations",
-      "detail": "Typical — confirm in the guidance"
-     }
-    ],
-    "effort": {
-     "level": "moderate",
-     "prep_time": "4-6 weeks part-time",
-     "person_days": "8-15",
-     "drivers": [
-      "Securing a new industry host",
-      "Negotiating release from teaching duties",
-      "Joint project plan with partner"
-     ],
-     "start_by": "2027-02-15"
-    },
-    "recurrence": {
-     "cadence": "twice_yearly",
-     "typical_open_month": 2,
-     "typical_close_month": 3,
-     "next_expected_open": "2027-02",
-     "next_expected_close": "2027-03",
-     "is_estimate": true,
-     "evidence": "There are two rounds a year: February to late March/1 April, and late July to mid-September."
-    },
-    "next_steps": [
-     "Approach an offshore wind developer about hosting a part-time secondment.",
-     "Discuss teaching buyout and secondment timing with your head of department.",
-     "Download the 2027 Round 1 scheme notes and confirm the deadline."
-    ]
-   },
-   "analysed": {
-    "model": "claude-opus-5-5",
-    "at": "2026-12-02",
-    "seeded": false
-   },
-   "is_new": false,
-   "money": {
-    "headline": "£168k",
-    "label": "max per fellowship, up to 4 yrs",
-    "max_gbp": 168000
-   },
-   "odds": {
-    "rate": 24.3,
-    "text": "about 1 in 4",
-    "period": "2025/26",
-    "basis": "Royal Society Industry Fellowships, 9 offers of 37 eligible applications (2024/25: 8 of 32)",
-    "source": "https://royalsociety.org/grants/industry-fellowships/"
-   },
-   "sector": "industry"
   },
   {
    "id": "ukri-173818",
@@ -5665,38 +5665,38 @@
   "ukri": {
    "ok": true,
    "count": 133,
-   "checked": "2026-12-02T06:52:33Z",
-   "last_success": "2026-12-02T06:52:33Z"
+   "checked": "2026-12-02T06:56:26Z",
+   "last_success": "2026-12-02T06:56:26Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-02T06:52:33Z",
-   "last_success": "2026-12-02T06:52:33Z"
+   "checked": "2026-12-02T06:56:26Z",
+   "last_success": "2026-12-02T06:56:26Z"
   },
   "eu": {
    "ok": true,
-   "count": 107,
-   "checked": "2026-12-02T06:52:33Z",
-   "last_success": "2026-12-02T06:52:33Z"
+   "count": 109,
+   "checked": "2026-12-02T06:56:26Z",
+   "last_success": "2026-12-02T06:56:26Z"
   },
   "schemes": {
    "ok": true,
    "count": 38,
-   "checked": "2026-12-02T06:52:33Z"
+   "checked": "2026-12-02T06:56:26Z"
   }
  },
  "ai": {
   "enabled": true,
   "key_present": true,
   "model": "claude-opus-5-5",
-  "calls_this_run": 2,
-  "estimated_cost_usd": 0.096,
+  "calls_this_run": 0,
+  "estimated_cost_usd": 0.0,
   "usage": {
-   "input_tokens": 4026,
-   "output_tokens": 1705,
+   "input_tokens": 0,
+   "output_tokens": 0,
    "cache_read_input_tokens": 0,
-   "cache_creation_input_tokens": 9165,
+   "cache_creation_input_tokens": 0,
    "web_searches": 0
   },
   "errors": [],
