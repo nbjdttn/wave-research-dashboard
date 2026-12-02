@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:50:05Z",
+ "generated_at": "2026-12-02T06:51:35Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 290,
@@ -8,7 +8,7 @@
   "collaborator": 78,
   "independent": 184,
   "influential": 6,
-  "last_12_months": 134,
+  "last_12_months": 128,
   "countries": 46,
   "institutions": 351,
   "venues": 93,
@@ -591,27 +591,7 @@
    "venue": "Coastal Engineering",
    "scholar": 22,
    "found": 21,
-   "recent": 15,
-   "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
-   "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
-   "year": 2025,
-   "venue": "Ocean Engineering",
-   "scholar": 19,
-   "found": 17,
-   "recent": 12,
-   "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
-   "title": "The influence of directional spreading on rogue waves triggered by abrupt depth transitions",
-   "year": 2023,
-   "venue": "Journal of Fluid Mechanics",
-   "scholar": 22,
-   "found": 17,
-   "recent": 12,
+   "recent": 13,
    "influential": 0
   },
   {
@@ -625,6 +605,26 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+   "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+   "year": 2025,
+   "venue": "Ocean Engineering",
+   "scholar": 19,
+   "found": 17,
+   "recent": 11,
+   "influential": 0
+  },
+  {
+   "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
+   "title": "The influence of directional spreading on rogue waves triggered by abrupt depth transitions",
+   "year": 2023,
+   "venue": "Journal of Fluid Mechanics",
+   "scholar": 22,
+   "found": 17,
+   "recent": 11,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
    "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
    "year": 2025,
@@ -635,34 +635,14 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:3fE2CSJIrl8C",
-   "title": "A hybrid model for online short-term tidal energy forecasting",
-   "year": 2023,
-   "venue": "Applied Ocean Research",
-   "scholar": 35,
-   "found": 27,
-   "recent": 9,
-   "influential": 0
-  },
-  {
    "id": "dofRHEwAAAAJ:d1gkVwhDpl0C",
    "title": "Field measurement of nonlinear changes to large gravity wave groups",
    "year": 2019,
    "venue": "Journal of Fluid Mechanics",
    "scholar": 23,
    "found": 20,
-   "recent": 9,
-   "influential": 1
-  },
-  {
-   "id": "dofRHEwAAAAJ:0EnyYjriUFMC",
-   "title": "Experimental study on the interactions between wave groups in double-wave-group focusing",
-   "year": 2023,
-   "venue": "Physics of Fluids",
-   "scholar": 28,
-   "found": 25,
    "recent": 8,
-   "influential": 0
+   "influential": 1
   },
   {
    "id": "dofRHEwAAAAJ:ZeXyd9-uunAC",
@@ -675,12 +655,22 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:qxL8FJ1GzNcC",
-   "title": "A new Gaussian process based model for non-linear wave loading on vertical cylinders",
-   "year": 2024,
-   "venue": "Coastal Engineering",
-   "scholar": 22,
-   "found": 17,
+   "id": "dofRHEwAAAAJ:3fE2CSJIrl8C",
+   "title": "A hybrid model for online short-term tidal energy forecasting",
+   "year": 2023,
+   "venue": "Applied Ocean Research",
+   "scholar": 35,
+   "found": 27,
+   "recent": 7,
+   "influential": 0
+  },
+  {
+   "id": "dofRHEwAAAAJ:0EnyYjriUFMC",
+   "title": "Experimental study on the interactions between wave groups in double-wave-group focusing",
+   "year": 2023,
+   "venue": "Physics of Fluids",
+   "scholar": 28,
+   "found": 25,
    "recent": 7,
    "influential": 0
   },
@@ -725,14 +715,14 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:RHpTSmoSYBkC",
-   "title": "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
-   "year": 2025,
-   "venue": "JGR: Oceans",
-   "scholar": 14,
-   "found": 12,
-   "recent": 5,
-   "influential": 1
+   "id": "dofRHEwAAAAJ:qxL8FJ1GzNcC",
+   "title": "A new Gaussian process based model for non-linear wave loading on vertical cylinders",
+   "year": 2024,
+   "venue": "Coastal Engineering",
+   "scholar": 22,
+   "found": 17,
+   "recent": 6,
+   "influential": 0
   },
   {
    "id": "dofRHEwAAAAJ:JV2RwH3_ST0C",
@@ -745,13 +735,33 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
+   "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
+   "year": 2023,
+   "venue": "Physics of Fluids",
+   "scholar": 13,
+   "found": 13,
+   "recent": 4,
+   "influential": 0
+  },
+  {
+   "id": "dofRHEwAAAAJ:RHpTSmoSYBkC",
+   "title": "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
+   "year": 2025,
+   "venue": "JGR: Oceans",
+   "scholar": 14,
+   "found": 12,
+   "recent": 4,
+   "influential": 1
+  },
+  {
    "id": "dofRHEwAAAAJ:M3NEmzRMIkIC",
    "title": "RTide: Automating the tidal response method",
    "year": 2025,
    "venue": "JGR: Machine Learning and Computation",
    "scholar": 13,
    "found": 7,
-   "recent": 5,
+   "recent": 4,
    "influential": 0
   },
   {
@@ -761,16 +771,6 @@
    "venue": "Proceedings of the Royal Society A",
    "scholar": 8,
    "found": 6,
-   "recent": 5,
-   "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
-   "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
-   "year": 2023,
-   "venue": "Physics of Fluids",
-   "scholar": 13,
-   "found": 13,
    "recent": 4,
    "influential": 0
   },
@@ -805,16 +805,6 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:L8Ckcad2t8MC",
-   "title": "Energy transfer in the spatial evolution of double-wave-group focusing",
-   "year": 2024,
-   "venue": "Physics of Fluids",
-   "scholar": 3,
-   "found": 3,
-   "recent": 3,
-   "influential": 0
-  },
-  {
    "id": "dofRHEwAAAAJ:Se3iqnhoufwC",
    "title": "The impact of removing the high-frequency spectral tail on rogue wave statistics",
    "year": 2022,
@@ -825,22 +815,22 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
-   "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
-   "year": 2023,
-   "venue": "Physical Review Fluids",
-   "scholar": 10,
-   "found": 5,
-   "recent": 2,
-   "influential": 0
-  },
-  {
    "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
    "title": "Laboratory study of wind impact on steep unidirectional waves in a long tank",
    "year": 2024,
    "venue": "Physical Review Fluids",
    "scholar": 7,
    "found": 4,
+   "recent": 2,
+   "influential": 0
+  },
+  {
+   "id": "dofRHEwAAAAJ:L8Ckcad2t8MC",
+   "title": "Energy transfer in the spatial evolution of double-wave-group focusing",
+   "year": 2024,
+   "venue": "Physics of Fluids",
+   "scholar": 3,
+   "found": 3,
    "recent": 2,
    "influential": 0
   },
@@ -933,6 +923,16 @@
    "found": 11,
    "recent": 0,
    "influential": 1
+  },
+  {
+   "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
+   "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
+   "year": 2023,
+   "venue": "Physical Review Fluids",
+   "scholar": 10,
+   "found": 5,
+   "recent": 0,
+   "influential": 0
   },
   {
    "id": "dofRHEwAAAAJ:LkGwnXOMwfcC",

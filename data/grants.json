@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-01T23:50:51Z",
+ "generated_at": "2026-12-02T06:52:33Z",
  "counts": {
   "scanned": {
    "ukri_open": 133,
    "ukri_past": 527,
-   "eu": 108,
+   "eu": 107,
    "schemes": 38
   },
-  "screened": 490,
+  "screened": 489,
   "read": 82,
-  "selected": 35,
-  "filtered": 45,
+  "selected": 36,
+  "filtered": 44,
   "awaiting_review": 0,
   "by_bucket": {
-   "deadline": 8,
+   "deadline": 9,
    "rolling": 13,
    "prepare": 14
   }
@@ -467,6 +467,147 @@
     "period": "Cluster 5, 2021–23",
     "basis": "Horizon Europe Cluster 5 (climate, energy, mobility) as a whole: 25% of eligible proposals funded, per an expert report published by the Commission; single topics vary",
     "source": "https://technopolis-group.com/wp-content/uploads/2024/09/horizon-europe-and-the-green-transition-KI0524589ENN.pdf"
+   }
+  },
+  {
+   "id": "scheme-royal-society-international-exchanges",
+   "source": "scheme",
+   "title": "International Exchanges",
+   "funder": "Royal Society",
+   "url": "https://royalsociety.org/grants/international-exchanges/",
+   "published": null,
+   "first_seen": "2026-11-22",
+   "status": "upcoming",
+   "bucket": "deadline",
+   "opens": "2027-01-14",
+   "closes": "2027-03-11",
+   "closes_note": null,
+   "award": {},
+   "eu": null,
+   "history": [],
+   "last_round": {
+    "opened": "2026-07-30",
+    "closed": "2026-09-24",
+    "label": "2026 Global Round 3 and Cost Share Round 3 (JSPS, NSTC)"
+   },
+   "analysis": {
+    "summary": "Seed funding (up to £12,000, plus partner match in Cost Share rounds) for UK scientists to start new overseas collaborations through visits.",
+    "topic_fit": {
+     "verdict": "open_call",
+     "notes": "Any natural-science or engineering topic, so ocean-wave and wave-structure work qualifies."
+    },
+    "career_stage": {
+     "verdict": "ideal",
+     "notes": "Open to any PhD holder on a contract; light awards suit an early-career PI."
+    },
+    "eligibility": {
+     "verdict": "eligible",
+     "notes": "Permanent UK university post and engineering remit; the collaborator must be new to you."
+    },
+    "fit_score": 78,
+    "fit_label": "strong",
+    "why_fit": "A light, travel-based collaboration grant you asked for, usable to seed international wave research partnerships.",
+    "concerns": "Success rate fell to 23.5%; former Oxford colleagues or co-authors are not eligible partners.",
+    "recommend": true,
+    "recommend_reason": "Low effort, open topic and well suited to building new international wave-modelling collaborations.",
+    "focus": "open",
+    "themes": [
+     "international",
+     "any-discipline",
+     "ocean"
+    ],
+    "opportunity_type": "travel_exchange",
+    "role": "lead",
+    "round": {
+     "status": "upcoming",
+     "opens": "2027-01-14",
+     "closes": "2027-03-11",
+     "closes_time": null,
+     "stage": "Full application via Flexi-Grant",
+     "other_dates": [],
+     "notes": "Global Round 1, 2027: decisions by 30 June 2027 (Royal Society application dates page)."
+    },
+    "award_summary": {
+     "amount": "Up to £3,000 (one visit), £6,000 (one year) or £12,000 (two years)",
+     "duration": "Up to 3 months, 1 year or 2 years"
+    },
+    "requirements": [
+     {
+      "item": "Identify new overseas collaborator",
+      "detail": "Must not be a recent or existing collaborator"
+     },
+     {
+      "item": "Register on Flexi-Grant",
+      "detail": "Applicant and co-applicant accounts; typical — confirm in the guidance"
+     },
+     {
+      "item": "Project case and objectives",
+      "detail": "Single joint project; typical — confirm in the guidance"
+     },
+     {
+      "item": "Visit plan and itinerary",
+      "detail": "Visits only between the UK and the partner's country"
+     },
+     {
+      "item": "Budget breakdown",
+      "detail": "Travel, subsistence and research costs within the tier cap"
+     },
+     {
+      "item": "CVs and publication lists",
+      "detail": "Applicant and co-applicant; typical — confirm in the guidance"
+     },
+     {
+      "item": "Parallel overseas application",
+      "detail": "Cost Share rounds only: CNR, JSPS, NSFC or NSTC"
+     },
+     {
+      "item": "Institutional authorisation",
+      "detail": "Head of department or research office approval; typical — confirm in the guidance"
+     }
+    ],
+    "effort": {
+     "level": "light",
+     "prep_time": "3-5 days",
+     "person_days": "3-5",
+     "drivers": [
+      "Short online form",
+      "Coordinating with overseas partner",
+      "Cost Share parallel submission"
+     ],
+     "start_by": "2027-02-19"
+    },
+    "recurrence": {
+     "cadence": "irregular",
+     "typical_open_month": 1,
+     "typical_close_month": 3,
+     "next_expected_open": "2027-01",
+     "next_expected_close": "2027-03",
+     "is_estimate": false,
+     "evidence": "Three rounds yearly; 2026 Round 2 ran Apr–Jun, so Round 1 likely runs Jan–Mar."
+    },
+    "next_steps": [
+     "Pick a new overseas wave-modelling partner, e.g. in Japan or China.",
+     "Check the Royal Society key-dates page for Round 1 2027 dates.",
+     "Download the Global and Cost Share scheme notes for the form fields."
+    ]
+   },
+   "analysed": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-29",
+    "seeded": false
+   },
+   "is_new": false,
+   "money": {
+    "headline": "£12k",
+    "label": "max, two-year exchange",
+    "max_gbp": 12000
+   },
+   "odds": {
+    "rate": 23.5,
+    "text": "about 1 in 4",
+    "period": "2025/26",
+    "basis": "Royal Society International Exchanges, 274 offers of 1,164 eligible applications (2024/25: 320 of 923)",
+    "source": "https://royalsociety.org/grants/international-exchanges/"
    }
   },
   {
@@ -2991,11 +3132,11 @@
    }
   },
   {
-   "id": "scheme-royal-society-international-exchanges",
+   "id": "scheme-royal-society-industry-fellowship",
    "source": "scheme",
-   "title": "International Exchanges",
+   "title": "Industry Fellowship",
    "funder": "Royal Society",
-   "url": "https://royalsociety.org/grants/international-exchanges/",
+   "url": "https://royalsociety.org/grants/industry-fellowships/",
    "published": null,
    "first_seen": "2026-11-22",
    "status": "upcoming",
@@ -3007,129 +3148,130 @@
    "eu": null,
    "history": [],
    "last_round": {
-    "opened": "2026-07-30",
-    "closed": "2026-09-24",
-    "label": "2026 Global Round 3 and Cost Share Round 3 (JSPS, NSTC)"
+    "opened": "2026-07-22",
+    "closed": "2026-09-16",
+    "label": "2027 Round 1"
    },
    "analysis": {
-    "summary": "Seed funding (up to £12,000, plus partner match in Cost Share rounds) for UK scientists to start new overseas collaborations through visits.",
+    "summary": "Royal Society funds UK permanent researchers' salary for up to two-year secondments into industry, up to £168,000, to build new collaborations.",
     "topic_fit": {
      "verdict": "open_call",
-     "notes": "Any natural-science or engineering topic, so ocean-wave and wave-structure work qualifies."
+     "notes": "Open to any natural-science or engineering project, so an offshore wind or wave-forecasting secondment fits."
     },
     "career_stage": {
-     "verdict": "ideal",
-     "notes": "Open to any PhD holder on a contract; light awards suit an early-career PI."
+     "verdict": "suitable",
+     "notes": "Open from early to senior career; permanent lecturers are eligible and realistic applicants."
     },
     "eligibility": {
      "verdict": "eligible",
-     "notes": "Permanent UK university post and engineering remit; the collaborator must be new to you."
+     "notes": "You have a PhD and a permanent UK university post; the industry partner must be a new collaboration."
     },
-    "fit_score": 78,
+    "fit_score": 72,
     "fit_label": "strong",
-    "why_fit": "A light, travel-based collaboration grant you asked for, usable to seed international wave research partnerships.",
-    "concerns": "Success rate fell to 23.5%; former Oxford colleagues or co-authors are not eligible partners.",
+    "why_fit": "It buys out your salary to embed with an offshore wind or marine developer, directly building industry links.",
+    "concerns": "A minimum 50% secondment for up to four years may clash with teaching, your group and your New Investigator grant.",
     "recommend": true,
-    "recommend_reason": "Low effort, open topic and well suited to building new international wave-modelling collaborations.",
+    "recommend_reason": "It is industry-linked funding you can lead, open topic, with roughly 25% success and modest application effort.",
     "focus": "open",
     "themes": [
-     "international",
-     "any-discipline",
-     "ocean"
+     "industry",
+     "offshore-energy",
+     "any-discipline"
     ],
-    "opportunity_type": "travel_exchange",
+    "opportunity_type": "fellowship",
     "role": "lead",
     "round": {
      "status": "upcoming",
      "opens": null,
      "closes": null,
      "closes_time": null,
-     "stage": "Full application via Flexi-Grant",
+     "stage": "Full application",
      "other_dates": [],
-     "notes": "Global Round 1 for 2027 is listed without dates; 2026 Rounds 2 and 3 have closed."
+     "notes": "2027 Round 1 is listed without dates; typically it opens early February and closes around 31 March."
     },
     "award_summary": {
-     "amount": "Up to £3,000 (one visit), £6,000 (one year) or £12,000 (two years)",
-     "duration": "Up to 3 months, 1 year or 2 years"
+     "amount": "Up to £168,000",
+     "duration": "2 years full-time or up to 4 years at 50%"
     },
     "requirements": [
      {
-      "item": "Identify new overseas collaborator",
-      "detail": "Must not be a recent or existing collaborator"
+      "item": "Agree industry host and project",
+      "detail": "Must be a new collaboration; typical — confirm in the guidance"
      },
      {
-      "item": "Register on Flexi-Grant",
-      "detail": "Applicant and co-applicant accounts; typical — confirm in the guidance"
+      "item": "Flexi-Grant registration and application",
+      "detail": "Online form via Flexi-Grant"
      },
      {
-      "item": "Project case and objectives",
-      "detail": "Single joint project; typical — confirm in the guidance"
+      "item": "Project proposal and benefits case",
+      "detail": "State benefits to both organisations; typical — confirm in the guidance"
      },
      {
-      "item": "Visit plan and itinerary",
-      "detail": "Visits only between the UK and the partner's country"
+      "item": "CV and publication record",
+      "detail": "Typical — confirm in the guidance"
      },
      {
-      "item": "Budget breakdown",
-      "detail": "Travel, subsistence and research costs within the tier cap"
+      "item": "Costings: salary and expenses",
+      "detail": "Salary plus up to £4,000 per year in research expenses"
      },
      {
-      "item": "CVs and publication lists",
-      "detail": "Applicant and co-applicant; typical — confirm in the guidance"
+      "item": "Industry partner support letter",
+      "detail": "Typical — confirm in the guidance"
      },
      {
-      "item": "Parallel overseas application",
-      "detail": "Cost Share rounds only: CNR, JSPS, NSFC or NSTC"
+      "item": "Head of department approval",
+      "detail": "Release from duties for the secondment; typical — confirm in the guidance"
      },
      {
-      "item": "Institutional authorisation",
-      "detail": "Head of department or research office approval; typical — confirm in the guidance"
+      "item": "Referee nominations",
+      "detail": "Typical — confirm in the guidance"
      }
     ],
     "effort": {
-     "level": "light",
-     "prep_time": "3-5 days",
-     "person_days": "3-5",
+     "level": "moderate",
+     "prep_time": "4-6 weeks part-time",
+     "person_days": "8-15",
      "drivers": [
-      "Short online form",
-      "Coordinating with overseas partner",
-      "Cost Share parallel submission"
+      "Securing a new industry host",
+      "Negotiating release from teaching duties",
+      "Joint project plan with partner"
      ],
-     "start_by": "2027-02-19"
+     "start_by": "2027-02-15"
     },
     "recurrence": {
-     "cadence": "irregular",
-     "typical_open_month": 1,
+     "cadence": "twice_yearly",
+     "typical_open_month": 2,
      "typical_close_month": 3,
-     "next_expected_open": "2027-01",
+     "next_expected_open": "2027-02",
      "next_expected_close": "2027-03",
      "is_estimate": true,
-     "evidence": "Three rounds yearly; 2026 Round 2 ran Apr–Jun, so Round 1 likely runs Jan–Mar."
+     "evidence": "There are two rounds a year: February to late March/1 April, and late July to mid-September."
     },
     "next_steps": [
-     "Pick a new overseas wave-modelling partner, e.g. in Japan or China.",
-     "Check the Royal Society key-dates page for Round 1 2027 dates.",
-     "Download the Global and Cost Share scheme notes for the form fields."
+     "Approach an offshore wind developer about hosting a part-time secondment.",
+     "Discuss teaching buyout and secondment timing with your head of department.",
+     "Download the 2027 Round 1 scheme notes and confirm the deadline."
     ]
    },
    "analysed": {
     "model": "claude-opus-5-5",
-    "at": "2026-11-29",
+    "at": "2026-12-02",
     "seeded": false
    },
    "is_new": false,
    "money": {
-    "headline": "£12k",
-    "label": "max, two-year exchange",
-    "max_gbp": 12000
+    "headline": "£168k",
+    "label": "max per fellowship, up to 4 yrs",
+    "max_gbp": 168000
    },
    "odds": {
-    "rate": 23.5,
+    "rate": 24.3,
     "text": "about 1 in 4",
     "period": "2025/26",
-    "basis": "Royal Society International Exchanges, 274 offers of 1,164 eligible applications (2024/25: 320 of 923)",
-    "source": "https://royalsociety.org/grants/international-exchanges/"
-   }
+    "basis": "Royal Society Industry Fellowships, 9 offers of 37 eligible applications (2024/25: 8 of 32)",
+    "source": "https://royalsociety.org/grants/industry-fellowships/"
+   },
+   "sector": "industry"
   },
   {
    "id": "ukri-173818",
@@ -5014,18 +5156,6 @@
    "fit_score": 62
   },
   {
-   "id": "scheme-royal-society-industry-fellowship",
-   "source": "scheme",
-   "title": "Industry Fellowship",
-   "funder": "Royal Society",
-   "url": "https://royalsociety.org/grants/industry-fellowships/",
-   "published": null,
-   "first_seen": "2026-11-22",
-   "status": "upcoming",
-   "reason": "A long secondment would pull you away from a group you are still building; the Short Industry Fellowship achieves the industry link with far less disruption.",
-   "fit_score": 60
-  },
-  {
    "id": "ukri-177574",
    "source": "ukri",
    "title": "Isambard-AI and Dawn AIRR supercomputers: Innovator route",
@@ -5381,7 +5511,7 @@
    "url": "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/ispf-early-career-fellowships-2026",
    "published": null,
    "first_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "reason": "Topic: AI strand targets public-sector policy forecasting; wave or coastal forecasting could fit only loosely.",
    "fit_score": 32
   },
@@ -5535,43 +5665,43 @@
   "ukri": {
    "ok": true,
    "count": 133,
-   "checked": "2026-12-01T23:50:51Z",
-   "last_success": "2026-12-01T23:50:51Z"
+   "checked": "2026-12-02T06:52:33Z",
+   "last_success": "2026-12-02T06:52:33Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-01T23:50:51Z",
-   "last_success": "2026-12-01T23:50:51Z"
+   "checked": "2026-12-02T06:52:33Z",
+   "last_success": "2026-12-02T06:52:33Z"
   },
   "eu": {
    "ok": true,
-   "count": 108,
-   "checked": "2026-12-01T23:50:51Z",
-   "last_success": "2026-12-01T23:50:51Z"
+   "count": 107,
+   "checked": "2026-12-02T06:52:33Z",
+   "last_success": "2026-12-02T06:52:33Z"
   },
   "schemes": {
    "ok": true,
    "count": 38,
-   "checked": "2026-12-01T23:50:51Z"
+   "checked": "2026-12-02T06:52:33Z"
   }
  },
  "ai": {
   "enabled": true,
   "key_present": true,
   "model": "claude-opus-5-5",
-  "calls_this_run": 1,
-  "estimated_cost_usd": 0.024,
+  "calls_this_run": 2,
+  "estimated_cost_usd": 0.096,
   "usage": {
-   "input_tokens": 719,
-   "output_tokens": 197,
+   "input_tokens": 4026,
+   "output_tokens": 1705,
    "cache_read_input_tokens": 0,
-   "cache_creation_input_tokens": 3504,
+   "cache_creation_input_tokens": 9165,
    "web_searches": 0
   },
   "errors": [],
-  "last_ai_run": "2026-12-01T23:50:51Z",
-  "total_calls": 167,
-  "total_cost_usd": 12.6
+  "last_ai_run": "2026-12-02T06:52:33Z",
+  "total_calls": 169,
+  "total_cost_usd": 12.7
  }
 }
