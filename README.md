@@ -112,7 +112,7 @@ Everything the pipeline knows about you is in **`config/researcher.toml`**:
 
 - **`[career]`** — the career stage Claude reasons about. `phd_award_year` matters: several
   fellowships hinge on years since the PhD. `priorities` and `not_wanted` are passed to Claude word for word.
-- **`[interests]`** — weighted phrases that rank papers (`core`, `methods`) and look-alike topics to push down (`avoid`).
+- **`[interests]`** — weighted phrases that rank papers (`core`, `methods`, `watch`) and look-alike topics to push down (`avoid`). Wave phrases count only for water waves: a paper needs a sign of water (`context`) or a water journal (`water_venues`), so atmospheric, plasma or optical "waves" do not score.
 - **`[papers]`** / **`[grants]`** — time windows, search phrases, thresholds.
 - **`[claude]`** — model, effort, spending guard, how often scheme pages are re-read, and
   `reassess_on_profile_change`: after you edit your profile, re-review only the calls whose eligibility

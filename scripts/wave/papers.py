@@ -188,8 +188,11 @@ def run(cfg: dict) -> dict:
     by_id = {p["id"]: p for p in profile["publications"]}
     tfidf = Tfidf.from_idf(sim["idf"])
     vectors = sim["vectors"]
-    core, methods, avoid = sim["core"], sim["methods"], sim.get("avoid", {})
-    watch = sim.get("watch", {})                 # topics the researcher is moving into
+    interests = cfg["interests"]                 # the profile is the authority; the model's copy is for the page
+    core, methods = interests.get("core") or sim["core"], interests.get("methods") or sim["methods"]
+    avoid, watch = interests.get("avoid") or sim.get("avoid", {}), interests.get("watch") or sim.get("watch", {})
+    context = interests.get("context") or {}      # signs that a paper is about water
+    water_venues = [v.lower() for v in interests.get("water_venues", [])]
     venues = [v.lower() for v in sim.get("venues", [])]
     since = (today() - dt.timedelta(days=int(pc["window_days"]))).isoformat()
 
@@ -214,9 +217,21 @@ def run(cfg: dict) -> dict:
         core_score, core_hits = phrase_hits(text, core)
         meth_score, meth_hits = phrase_hits(text, methods)
         avoid_score, _ = phrase_hits(text, avoid)
+        watch_score, watch_hits = phrase_hits(text, watch)
+        venue_l = (p.get("venue") or "").lower()
+        # The researcher's waves are water waves. With no sign of water in the text or the journal, the
+        # "waves" belong to another field (the atmosphere, a plasma, optics …): the wave phrases earn
+        # nothing, and finding them there marks the paper down.
+        water = not context or phrase_hits(text, context)[0] > 0 or any(v in venue_l for v in water_venues)
+        stray = 0.0
+        if not water:
+            gated = {k for k in core_hits + watch_hits if "wave" in k or k in watch}
+            stray = 0.15 if any("wave" in k for k in gated) else 0.0
+            core_hits = [k for k in core_hits if k not in gated]
+            core_score = sum(core[k] for k in core_hits)
+            watch_score, watch_hits = 0.0, []
         domain = min(1.0, core_score / 6.0)
         method = min(1.0, meth_score / 4.0)
-        venue_l = (p.get("venue") or "").lower()
         good_venue = any(v in venue_l for v in venues) if venue_l else False
         coauthor = next((collab[k] for k in keys if k in collab), None)
         score = 0.46 * closeness + (0.24 * domain + 0.08 * method if core_score >= 1.0 else 0.03 * method)
@@ -224,9 +239,8 @@ def run(cfg: dict) -> dict:
         score += 0.05 if good_venue else 0.0
         score += 0.05 if coauthor else 0.0
         score += 0.08 if p.get("cites") else 0.0
-        watch_score, watch_hits = phrase_hits(text, watch)
         score += min(0.22, 0.11 * watch_score)    # kept even when not yet close to past papers
-        score -= min(0.40, 0.13 * avoid_score)
+        score -= min(0.40, 0.13 * avoid_score) + stray
         score = max(0.0, min(1.0, score))
         if score < float(pc["min_score"]) and not p.get("cites"):
             continue

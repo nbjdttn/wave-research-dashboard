@@ -85,6 +85,11 @@ energy transfer between wave components — nonlinear wave–structure interacti
 hydrodynamics, and marine renewable energy. Methods span wave-tank experiments, field data analysis, \
 numerical simulation and scientific machine learning — physics-informed neural networks, symbolic \
 regression and equation discovery, Gaussian processes, neural operators and reduced-order modelling."""
+# Journals about water by definition (matched on part of the name). A paper in one of these, or one
+# whose text shows water ([interests.context]), is about water waves; any other paper's "waves" are
+# taken to be another field's (the atmosphere, a plasma, optics …) and the wave phrases earn nothing.
+water_venues = ["ocean", "coastal", "marine", "offshore", "maritime", "ship", "naval", "waterway",
+                "estuar", "oceanograph", "hydraulic", "harbour"]
 
 [interests.core]            # the physics / engineering domain
 "rogue wave"                 = 3.0
@@ -260,6 +265,125 @@ regression and equation discovery, Gaussian processes, neural operators and redu
 "acoustic"           = 0.8
 "electromagnetic"    = 1.2
 "quantum"            = 1.2
+# other fields' waves: the atmosphere above the weather, space and fusion plasmas, solids
+"stratosphere"       = 2.0
+"stratospheric"      = 2.0
+"mesosphere"         = 2.0
+"mesospheric"        = 2.0
+"thermosphere"       = 2.0
+"thermospheric"      = 2.0
+"ionosphere"         = 2.0
+"ionospheric"        = 2.0
+"magnetosphere"      = 2.0
+"magnetospheric"     = 2.0
+"plasmasphere"       = 2.0
+"plasmaspheric"      = 2.0
+"polar vortex"       = 2.0
+"quasi-biennial"     = 2.0
+"qbo"                = 2.0
+"holton"             = 2.0
+"isentropic"         = 1.5
+"potential vorticity" = 1.0
+"planetary wave"     = 1.5
+"rossby wave"        = 1.0
+"gravity wave drag"  = 1.5
+"tropopause"         = 1.5
+"ozone"              = 1.5
+"solar wind"         = 2.0
+"solar activity"     = 2.0
+"sunspot"            = 2.0
+"geomagnetic"        = 2.0
+"tokamak"            = 2.0
+"nuclear fusion"     = 2.0
+"ballooning mode"    = 2.0
+"gyrokinetic"        = 2.0
+"whistler"           = 2.0
+"hiss"               = 2.0
+"chorus"             = 1.5
+"metamaterial"       = 1.5
+"phononic"           = 1.5
+
+[interests.context]         # signs that a paper is about water: without one (or a water journal), wave phrases count for nothing
+"ocean"            = 1
+"oceanic"          = 1
+"oceanography"     = 1
+"sea"              = 1
+"seawater"         = 1
+"seabed"           = 1
+"seafloor"         = 1
+"coastal"          = 1
+"coast"            = 1
+"coastline"        = 1
+"shore"            = 1
+"nearshore"        = 1
+"shoreline"        = 1
+"offshore"         = 1
+"beach"            = 1
+"surf zone"        = 1
+"marine"           = 1
+"maritime"         = 1
+"ship"             = 1
+"vessel"           = 1
+"hull"             = 1
+"harbour"          = 1
+"harbor"           = 1
+"estuary"          = 1
+"estuarine"        = 1
+"tidal"            = 1
+"tide"             = 1
+"tsunami"          = 1
+"breakwater"       = 1
+"seawall"          = 1
+"water wave"       = 1
+"water surface"    = 1
+"water column"     = 1
+"water depth"      = 1
+"water level"      = 1
+"deep water"       = 1
+"shallow water"    = 1
+"intermediate water" = 1
+"open water"       = 1
+"surface gravity"  = 1
+"free surface"     = 1
+"wind wave"        = 1
+"wind sea"         = 1
+"swell"            = 1
+"wave tank"        = 1
+"wave basin"       = 1
+"flume"            = 1
+"metocean"         = 1
+"bathymetry"       = 1
+"finite depth"     = 1
+"monopile"         = 1
+"floating"         = 1
+"wave energy"      = 1
+"hydrodynamic"     = 1
+"hydrodynamics"    = 1
+"buoy"             = 1
+"altimeter"        = 1
+"altimetry"        = 1
+"swot"             = 1
+"storm surge"      = 1
+"rogue wave"       = 1
+"freak wave"       = 1
+"whitecap"         = 1
+"whitecapping"     = 1
+"wavewatch"        = 1
+"swan"             = 1
+"capillary wave"   = 1
+"capillary gravity" = 1
+"sea ice"          = 1
+"ice floe"         = 1
+"lake"             = 1
+"river"            = 1
+# the water-wave equations (their optics and plasma uses are caught by [interests.avoid])
+"nonlinear schrödinger" = 1
+"nls"              = 1
+"korteweg"         = 1
+"kdv"              = 1
+"boussinesq"       = 1
+"green naghdi"     = 1
+"serre"            = 1
 "gravitational wave" = 2.0
 "shock wave"         = 1.2
 "brain"              = 2.0

@@ -74,16 +74,30 @@ export function makeScorer(model) {
     const [best, bestId] = sims[0] || [0, null];
     const top3 = sims.slice(0, 3).reduce((a, [c]) => a + c, 0) / Math.max(1, Math.min(3, sims.length));
     const closeness = Math.min(1, (0.55 * best + 0.45 * top3) / 0.34);
-    const [core, coreHits] = phraseHits(text, model.core);
+    let [core, coreHits] = phraseHits(text, model.core);
     const [meth, methHits] = phraseHits(text, model.methods);
     const [avoid] = phraseHits(text, model.avoid);
-    const [watch, watchHits] = phraseHits(text, model.watch || {});     // topics being moved into
-    const domain = Math.min(1, core / 6), method = Math.min(1, meth / 4);
+    let [watch, watchHits] = phraseHits(text, model.watch || {});       // topics being moved into
     const venue = (paper.venue || '').toLowerCase();
+    // Water waves only: with no sign of water in the text or the journal, the wave phrases are another
+    // field's and earn nothing (the same test as the daily feed).
+    const context = model.context || {};
+    const water = !Object.keys(context).length || phraseHits(text, context)[0] > 0
+      || (model.water_venues || []).some((v) => venue.includes(v.toLowerCase()));
+    let stray = 0;
+    if (!water) {
+      const gated = new Set([...coreHits, ...watchHits].filter((k) => k.includes('wave') || k in (model.watch || {})));
+      stray = [...gated].some((k) => k.includes('wave')) ? 0.15 : 0;
+      coreHits = coreHits.filter((k) => !gated.has(k));
+      core = coreHits.reduce((a, k) => a + model.core[k], 0);
+      watch = 0;
+      watchHits = [];
+    }
+    const domain = Math.min(1, core / 6), method = Math.min(1, meth / 4);
     let score = 0.46 * closeness + (core >= 1 ? 0.24 * domain + 0.08 * method : 0.03 * method);
     if (venue && venues.some((v) => venue.includes(v))) score += 0.05;
     score += Math.min(0.22, 0.11 * watch);
-    score -= Math.min(0.4, 0.13 * avoid);
+    score -= Math.min(0.4, 0.13 * avoid) + stray;
     // live results have no recommender signal, so stretch the scale to match the feed's
     score = Math.max(0, Math.min(1, score / 0.83));
     return {

@@ -491,6 +491,8 @@ def build(cfg: dict) -> dict:
     similarity = {"idf": {t: round(v, 3) for t, v in tfidf.idf.items()}, "vectors": vectors,
                   "core": core, "methods": methods, "avoid": cfg["interests"].get("avoid", {}),
                   "watch": cfg["interests"].get("watch", {}),
+                  "context": cfg["interests"].get("context", {}),
+                  "water_venues": cfg["interests"].get("water_venues", []),
                   "venues": sorted({v for v in (p["venue"] for p in pubs if p["type"] == "journal") if v}
                                    | set(cfg["papers"].get("preferred_venues", [])))}
 
