@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T09:17:34Z",
+ "generated_at": "2026-12-03T13:16:31Z",
  "ai": {
-  "calls": 1,
+  "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 115
+  "with_bullets": 114
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-03T09:13:39Z"
+   "checked": "2026-12-03T13:13:46Z"
   },
   "arxiv": {
    "ok": true,
    "added": 385,
-   "checked": "2026-12-03T09:15:06Z"
+   "checked": "2026-12-03T13:15:33Z"
   },
   "crossref": {
    "ok": true,
-   "added": 434,
-   "checked": "2026-12-03T09:17:24Z"
+   "added": 433,
+   "checked": "2026-12-03T13:16:19Z"
   },
   "openalex": {
    "ok": true,
-   "added": 298,
-   "checked": "2026-12-03T09:17:28Z"
+   "added": 299,
+   "checked": "2026-12-03T13:16:25Z"
   },
   "citing": {
    "ok": true,
    "added": 28,
-   "checked": "2026-12-03T09:17:28Z"
+   "checked": "2026-12-03T13:16:25Z"
   }
  },
  "counts": {
   "candidates": 1443,
   "kept": 182,
   "citing": 42,
-  "new": 23
+  "new": 24
  },
  "papers": [
   {
@@ -5282,6 +5282,51 @@
    ]
   },
   {
+   "id": "d3b01657f206",
+   "title": "Cloaking protection of four-column platforms in water waves",
+   "authors": [
+    "Hangwei Zhang",
+    "Ting Cui",
+    "Guanghua He",
+    "Chuankai Zhao",
+    "Chaogang Liu",
+    "Zhengxiao Luan"
+   ],
+   "author_count": 6,
+   "venue": "Physics of Fluids",
+   "date": "2026-12-01",
+   "year": 2026,
+   "abstract": "As a key load-bearing structure for offshore wind turbines and oil production facilities, the safe operation of the four-column platform directly affects the operational reliability of the offshore equipment. Based on the scattering cancelation method, a cloaking device consisting of multiple outer cylinders is optimally designed to achieve wave cloaking protection for two platform layouts. All four outer-cylinder configurations with different cylinder numbers provide effective cloaking for both platform layouts. The difference in cloaking performance between the two platform layouts is analyzed. The cloaking mechanism originates from a sloshing resonance mode excited by scattered waves. This mode significantly reduces the scattered wave energy and wave drift forces of the entire cylinder array, while also reducing the wave drift force acting on the platform itself. The outer cylinder array is optimized at a single wave number and incident wave direction. Its influence on the cloaking performance of the platform is then further investigated under varying wave numbers and incident wave directions. This design method fully accounts for the complex wave–structure interactions and the hydrodynamic interference among cylinders, and can be extended to the cloaking protection of multi-column platforms, providing a theoretical reference for the cloaking of offshore platforms.",
+   "url": "https://doi.org/10.1063/5.0356212",
+   "pdf_url": null,
+   "doi": "10.1063/5.0356212",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 56,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "water wave",
+    "wave-structure interaction",
+    "offshore wind",
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-12-01",
+   "is_new": true,
+   "bullets": null
+  },
+  {
    "id": "ff5a5576889b",
    "title": "Performance enhancement of a direct-drive wave energy converter near a reflecting breakwater through wave focusing and power take-off control",
    "authors": [
@@ -6937,48 +6982,6 @@
    "news_date": "2026-09-01",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "f3f28db5343c",
-   "title": "Nonlinear resonance mechanisms and cross-order harmonic coupling of deep-water waves excited by a moving pressure field",
-   "authors": [
-    "Danshi Zhao",
-    "Shijun Liao"
-   ],
-   "author_count": 2,
-   "venue": "Physics of Fluids",
-   "date": "2026-09-01",
-   "year": 2026,
-   "abstract": "Within the framework of the homotopy analysis method, the method of directly defining inverse mapping is applied to investigate the strongly nonlinear resonance and cross-order harmonic coupling of deep-water waves excited by a moving pressure field. By directly defining new inverse operators, this analytical framework offers a practical way to handle the small-divisor difficulty encountered in traditional perturbation theories. It does not require the weak-nonlinearity assumption or the scale-separation procedure used in methods such as multiple scales. In the primary resonance region, the nonlinear dispersion of deep-water waves causes the forced-response branches to bend rightward and develop fold bifurcations. An empirical relation is obtained for the moderate-to-strong nonlinear regime to characterize cross-order coupling in the discrete spectrum. It suggests that the higher-order harmonics of the deviation velocity potential are strongly influenced by adjacent lower-order background-wave components, which act as an important source of parametric excitation through nonlinear steepening. This study elucidates the regularities of discrete spectra and the cross-order evolution mechanisms of deep-water forced waves under resonance modes.",
-   "url": "https://doi.org/10.1063/5.0340422",
-   "pdf_url": null,
-   "doi": "10.1063/5.0340422",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 52,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:mVmsd5A6BfQC",
-    "title": "An investigation of high-order harmonics in the pressure field around a vertical cylinder in steep wave conditions",
-    "year": 2024
-   },
-   "matched": [
-    "water wave",
-    "deep water"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-03",
-   "in_press": false,
-   "news_date": "2026-09-01",
-   "is_new": false,
-   "bullets": [
-    "Homotopy analysis studies resonant deep-water waves forced by moving pressure",
-    "Response branches bend rightward with fold bifurcations at primary resonance",
-    "Empirical relation links higher harmonics to adjacent lower-order components"
-   ]
   },
   {
    "id": "2bc8152f4575",
