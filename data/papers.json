@@ -4,7 +4,7 @@
   "calls": 1,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 114
+  "with_bullets": 115
  },
  "window_days": 120,
  "new_days": 10,
@@ -2994,7 +2994,10 @@
    "in_press": false,
    "news_date": "2026-11-01",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "FLOW-3D RANS simulations of waves over porous submerged breakwaters, five face slopes",
+    "Gentler slopes cut reflection and increase attenuation through deeper flow penetration"
+   ]
   },
   {
    "id": "1ae9b57e44fc",

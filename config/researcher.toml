@@ -544,6 +544,11 @@ eu_always = ["ERC-2027-STG", "ERC-2028-STG", "ERC-2027-COG", "HORIZON-MSCA-2027-
 #  The API key lives in the repository secret ANTHROPIC_API_KEY.
 # ─────────────────────────────────────────────────────────────────────────────
 [claude]
+# The owner asked for this work to be done by hand: the daily agent session reviews new funding calls,
+# writes the money figures and the paper summaries (scripts/seed_tools.py). With use_api = false the
+# morning job makes no paid API calls even though the ANTHROPIC_API_KEY secret exists; set it to true
+# to let the job do the reviews itself again.
+use_api            = false
 model              = "claude-opus-5-5"   # override without editing: repository variable CLAUDE_MODEL
 effort             = "medium"            # low | medium | high
 max_calls_per_run  = 40                  # spending guard: at most this many analyses per daily run

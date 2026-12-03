@@ -770,6 +770,8 @@ def run(cfg: dict) -> dict:
         "ai": {
             "enabled": claude.available,
             "key_present": bool(os.environ.get("ANTHROPIC_API_KEY", "").strip()),
+            # "api": the job reviews calls itself; "hand": the daily agent does it (use_api = false); "off": no key
+            "mode": "api" if claude.available else "hand" if cc.get("use_api", True) is False else "off",
             "model": claude.model,
             "calls_this_run": claude.calls,
             "estimated_cost_usd": claude.cost_estimate(),

@@ -163,6 +163,9 @@ function aiNotice(G) {
     return `<div class="notice warn" style="margin-top:14px">${icon('alert', 'sm')}<span><b>Claude review problem.</b> ${esc(splitSentence(ai.errors[0])[0])}</span></div>`;
   }
   const pending = G.counts?.awaiting_review || 0;
+  if (ai.mode === 'hand' && pending) {
+    return `<div class="notice" style="margin-top:14px">${icon('spark', 'sm')}<span><b>${num(pending)} new ${pending === 1 ? 'call awaits' : 'calls await'} review.</b> The daily agent reviews them by hand each morning.</span></div>`;
+  }
   if (!ai.key_present && pending) {
     return `<div class="notice" style="margin-top:14px">${icon('spark', 'sm')}<span><b>${num(pending)} new calls await review.</b> Add the <code>ANTHROPIC_API_KEY</code> secret to review them daily.</span></div>`;
   }

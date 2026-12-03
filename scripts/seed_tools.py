@@ -10,7 +10,14 @@ chat or Claude Code session) and imported, which is how the site's first data se
     python scripts/seed_tools.py export-analysis DIR     # one brief per shortlisted call
     python scripts/seed_tools.py validate-analysis DIR   # check DIR/<id>.json answers against the schema
     python scripts/seed_tools.py import-analysis DIR     # DIR/<id>.json answers → cache
-    python scripts/seed_tools.py import-schemes FILE     # recurring-scheme catalogue → watch-list
+    python scripts/seed_tools.py import-schemes FILE     # recurring-scheme catalogue → watch-list (merged by slug)
+    python scripts/seed_tools.py export-money FILE       # selected calls still needing a money figure
+    python scripts/seed_tools.py import-money FILE       # [{"id":…, "headline":"£250k", "label":…, "max_gbp":250000}, …]
+    python scripts/seed_tools.py export-bullets FILE     # papers in the feed still without a summary
+    python scripts/seed_tools.py import-bullets FILE     # [{"id":…, "bullets":["…", "…"]}, …]
+
+The money and bullet imports apply to data/grants.json and data/papers.json straight away, so the page
+shows them without waiting for the morning job.
 """
 from __future__ import annotations
 
@@ -22,10 +29,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from wave import funders as F  # noqa: E402
 from wave import grants as G  # noqa: E402
-from wave.claude import ANALYSIS_SCHEMA, PROMPT_VERSION, _tidy, fill_blanks, system_prompt  # noqa: E402
-from wave.util import CACHE, CONFIG, load_config, log, read_json, sha, today, write_json  # noqa: E402
+from wave.claude import ANALYSIS_SCHEMA, PROMPT_VERSION, RELEVANCE, _tidy, fill_blanks, system_prompt  # noqa: E402
+from wave.util import CACHE, CONFIG, DATA, load_config, log, read_json, sha, squash, today, write_json  # noqa: E402
 
 SEED_MODEL = "claude (build-time review)"
+HAND = "claude (by hand)"                     # what the daily agent's own reviews are marked with
 
 
 def validate(value, schema, path="$") -> list[str]:
@@ -89,7 +97,7 @@ def import_triage(cfg, src: Path) -> None:
         it = pool.get(d.get("id"))
         if it:
             cache["triage"][it["id"]] = {"hash": it["_th"], "keep": bool(d["keep"]),
-                                         "reason": str(d.get("reason", ""))[:140], "by": SEED_MODEL}
+                                         "reason": str(d.get("reason", ""))[:140], "by": HAND}
             n += 1
     G.save_cache(cache)
     log(f"{n} triage decisions stored ({sum(1 for t in cache['triage'].values() if t['keep'])} kept in total)")
@@ -138,7 +146,7 @@ def import_analysis(cfg, src: Path) -> None:
         prep = G.prepare(it, arch, cache, fetch_detail=False)
         cache["analysis"][it["id"]] = {
             "content": sha(prep["facts"], prep["body_hash"]), "profile": prompt_hash,
-            "at": today().isoformat(), "model": SEED_MODEL, "seeded": True, "data": _tidy(data)}
+            "at": today().isoformat(), "model": HAND, "seeded": True, "data": _tidy(data)}
         ok += 1
     G.save_cache(cache)
     log(f"{ok} analyses imported, {bad} rejected")
@@ -180,6 +188,8 @@ def import_schemes(cfg, src: Path) -> None:
             continue
         sc = {"slug": s["slug"], "title": s["title"], "funder": s["funder"], "url": s["url"],
               "note": s.get("typical_cycle") or None}
+        if s.get("sector"):
+            sc["sector"] = s["sector"]
         watch.append(sc)
         sid = f"scheme-{s['slug']}"
         cache["analysis"][sid] = {"hash": "seed", "at": doc.get("researched_on") or today().isoformat(),
@@ -187,12 +197,89 @@ def import_schemes(cfg, src: Path) -> None:
                                   "last_round": s.get("last_round"), "source_urls": s.get("source_urls") or [],
                                   "confidence": s.get("confidence")}
         ok += 1
-    write_json(CONFIG / "schemes.json", {
-        "_about": "Recurring funder schemes without a machine-readable feed. The daily job re-reads each page "
-                  "and asks Claude to refresh the round dates. Add or remove entries freely.",
-        "schemes": watch})
+    # Merge by slug: an imported scheme replaces its old entry (keeping fields the catalogue does not
+    # set, such as "sector"); every other scheme on the watch-list stays as it is.
+    current = read_json(CONFIG / "schemes.json", {}) or {}
+    by_slug = {sc["slug"]: sc for sc in current.get("schemes", [])}
+    for sc in watch:
+        by_slug[sc["slug"]] = {**by_slug.get(sc["slug"], {}), **{k: v for k, v in sc.items() if v is not None}}
+    current["schemes"] = list(by_slug.values())
+    write_json(CONFIG / "schemes.json", current)
     G.save_cache(cache)
-    log(f"{ok} schemes imported, {bad} rejected → config/schemes.json")
+    log(f"{ok} schemes imported, {bad} rejected → config/schemes.json ({len(by_slug)} on the watch-list)")
+
+
+def export_money(cfg, out: Path) -> None:
+    """Selected calls whose money figure has not been written for their current figures."""
+    cache = G.load_cache()
+    store = cache.get("money", {})
+    rows = []
+    for o in (read_json(DATA / "grants.json", {}) or {}).get("opportunities", []):
+        if (store.get(o["id"]) or {}).get("hash") == sha(o["title"], G.money_text(o)):
+            continue
+        rows.append({"id": o["id"], "title": o["title"], "funder": o["funder"], "money": G.money_text(o),
+                     "headline": "", "label": "", "max_gbp": 0})
+    write_json(out, rows)
+    log(f"{len(rows)} calls need a money figure → {out}\n"
+        "  headline: at most 14 characters, the most one award brings ('£250k', '£100k–£200k', 'Salary, 3 yrs',\n"
+        "  'No limit', 'Compute time'; a pot alone is 'Pot £10m'); label: at most 6 words on what it is;\n"
+        "  max_gbp: that most in pounds (euros × 0.85, dollars × 0.8), 0 when not a sum. Never guess a figure.")
+
+
+def import_money(cfg, src: Path) -> None:
+    cache = G.load_cache()
+    by_id = {o["id"]: o for o in (read_json(DATA / "grants.json", {}) or {}).get("opportunities", [])}
+    store = cache.setdefault("money", {})
+    ok = bad = 0
+    for r in read_json(src, []) or []:
+        o, head = by_id.get(r.get("id")), squash(str(r.get("headline") or ""))
+        if not o or not head or len(head) > 18:
+            log(f"  skip {r.get('id')}: unknown call or headline missing / too long")
+            bad += 1
+            continue
+        store[o["id"]] = {"hash": sha(o["title"], G.money_text(o)), "headline": head,
+                          "label": squash(str(r.get("label") or ""))[:60], "max_gbp": max(0, int(r.get("max_gbp") or 0)),
+                          "by": HAND, "at": today().isoformat()}
+        ok += 1
+    G.save_cache(cache)
+    G.refresh_published()
+    log(f"{ok} money figures stored and applied to data/grants.json, {bad} rejected")
+
+
+def export_bullets(cfg, out: Path) -> None:
+    """Papers in the feed without a summary yet (newest first; those without an abstract are left out)."""
+    cache = read_json(CACHE / "paper_bullets.json", {}) or {}
+    papers = (read_json(DATA / "papers.json", {}) or {}).get("papers", [])
+    rows = [{"id": p["id"], "title": p["title"], "abstract": p.get("abstract") or "", "bullets": []}
+            for p in sorted(papers, key=lambda x: x.get("news_date") or "", reverse=True)
+            if p["id"] not in cache and len(p.get("abstract") or "") > 200]
+    write_json(out, rows)
+    log(f"{len(rows)} papers need a summary → {out}\n"
+        "  two bullets (three when there is a second real result), at most 12 words each: first what was done,\n"
+        "  then what was found, with the number if the abstract gives one. Never why it is relevant.")
+
+
+def import_bullets(cfg, src: Path) -> None:
+    path = DATA / "papers.json"
+    feed = read_json(path, {}) or {}
+    by_id = {p["id"]: p for p in feed.get("papers", [])}
+    cache = read_json(CACHE / "paper_bullets.json", {}) or {}
+    ok = bad = 0
+    for r in read_json(src, []) or []:
+        p = by_id.get(r.get("id"))
+        points = [squash(b).rstrip(".") for b in r.get("bullets") or [] if squash(b) and not RELEVANCE.search(b)][:3]
+        if not p or not points:
+            log(f"  skip {r.get('id')}: unknown paper or no usable bullet")
+            bad += 1
+            continue
+        cache[p["id"]] = {"at": today().isoformat(), "b": points}
+        p["bullets"] = points
+        ok += 1
+    write_json(CACHE / "paper_bullets.json", cache, compact=True)
+    if isinstance(feed.get("ai"), dict):
+        feed["ai"]["with_bullets"] = sum(1 for x in feed.get("papers", []) if x.get("bullets"))
+    write_json(path, feed)
+    log(f"{ok} summaries stored and applied to data/papers.json, {bad} rejected")
 
 
 def validate_dir(cfg, src: Path) -> None:
@@ -215,4 +302,5 @@ if __name__ == "__main__":
     cmd, arg = sys.argv[1], Path(sys.argv[2])
     {"export-triage": export_triage, "import-triage": import_triage, "export-analysis": export_analysis,
      "import-analysis": import_analysis, "import-schemes": import_schemes,
-     "validate-analysis": validate_dir}[cmd](load_config(), arg)
+     "validate-analysis": validate_dir, "export-money": export_money, "import-money": import_money,
+     "export-bullets": export_bullets, "import-bullets": import_bullets}[cmd](load_config(), arg)

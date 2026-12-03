@@ -248,7 +248,7 @@ class Claude:
                       "cache_creation_input_tokens": 0, "web_searches": 0}
         self.errors: list[str] = []
         self.client = None
-        if anthropic is not None and os.environ.get("ANTHROPIC_API_KEY", "").strip():
+        if anthropic is not None and os.environ.get("ANTHROPIC_API_KEY", "").strip() and cc.get("use_api", True):
             self.client = anthropic.Anthropic(max_retries=2, timeout=600.0)
         self._system = [{"type": "text", "text": system_prompt(cfg), "cache_control": {"type": "ephemeral"}}]
 

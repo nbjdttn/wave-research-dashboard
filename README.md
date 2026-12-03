@@ -52,6 +52,11 @@ Repository → **Settings → Secrets and variables → Actions → New reposito
 The key stays inside GitHub's secret store. It is used only by the scheduled job and is never part of
 the web page. Then open **Actions → Update data → Run workflow** once, or simply wait for the next morning.
 
+**Reviews by hand (the current setting).** With `use_api = false` under `[claude]` in
+`config/researcher.toml`, the job makes no paid API calls. The daily agent session reviews new funding
+calls and writes the money figures and paper summaries by hand instead, using `scripts/seed_tools.py`.
+Set it to `true` to let the job do the reviews itself again.
+
 That is all. To install it like an app, open the site on your phone and choose *Add to Home Screen*.
 
 ### Optional settings
@@ -165,8 +170,10 @@ python scripts/update.py            # or: profile | citations | papers | grants
 python -m http.server 8000          # then open http://localhost:8000
 ```
 
-Set `ANTHROPIC_API_KEY` in your shell to include the Claude reviews. `scripts/seed_tools.py` can
-export the same briefs for review by hand and import the answers.
+Set `ANTHROPIC_API_KEY` in your shell (and `use_api = true`) to include the Claude reviews.
+`scripts/seed_tools.py` exports the same work for doing by hand and imports the answers: screening and
+reviewing funding calls, money figures (`export-money` / `import-money`) and paper summaries
+(`export-bullets` / `import-bullets`).
 
 ## Layout
 

@@ -264,7 +264,9 @@ function openSettings(focus) {
     ${repo ? `<p style="margin-top:10px"><a class="btn sm" href="${safeUrl(repo + '/actions/workflows/update.yml')}" target="_blank" rel="noopener">Run now ${icon('ext', 'xs')}</a></p>` : ''}
 
     <h3>Claude funding review</h3>
-    ${ai.key_present
+    ${ai.mode === 'hand'
+      ? `<p><b>By hand.</b> The daily agent reviews new calls and writes the money figures and paper summaries each morning; no paid API calls. API spend before the switch: $${Number(ai.total_cost_usd || 0).toFixed(2)}.</p>`
+      : ai.key_present
       ? `<p><b>On</b> · ${esc(ai.model || 'Claude')} · ${num(ai.total_calls || 0)} calls · $${Number(ai.total_cost_usd || 0).toFixed(2)} so far</p>`
       : `<p><b>Waiting for your key.</b> Add the repository secret <b>ANTHROPIC_API_KEY</b>${repo ? ` <a href="${safeUrl(repo + '/settings/secrets/actions')}" target="_blank" rel="noopener" style="text-decoration:underline">here</a>` : ''}.</p>`}
     ${ai.errors?.length ? `<div class="notice warn" style="margin-top:10px">${icon('alert', 'sm')}<span>${esc(ai.errors[0])}</span></div>` : ''}

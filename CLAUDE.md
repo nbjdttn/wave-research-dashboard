@@ -29,10 +29,10 @@ static site with no build step, published by GitHub Pages from the branch
 | `config/schemes.json` | Watch-list of recurring funder schemes that have no feed; `"sector": "industry"` marks industry money |
 | `config/success_rates.json` | Published success rates shown on the funding cards, each with its source |
 | `scripts/update.py`, `scripts/wave/` | The pipeline: `profile`, `citations`, `papers`, `grants`, `alerts` |
-| `scripts/seed_tools.py` | Review funding calls by hand (no API key) and import the answers |
+| `scripts/seed_tools.py` | The hand tools: screen and review funding calls, write money figures and paper summaries, add schemes (merged by slug) |
 | `data/*.json`, `data/cache/` | Generated data and the pipeline's memory |
 | `index.html`, `assets/`, `sw.js` | The interface (vanilla ES modules). Bump `CACHE` in `sw.js` when you change it |
-| `.github/workflows/update.yml` | The 05:17 UTC job; it holds the API key and reviews new funding calls with Claude |
+| `.github/workflows/update.yml` | The 05:17 UTC job: fetches and scores. With `[claude] use_api = false` (the owner's choice) it makes no API calls; new calls wait for the agent pass |
 
 Before pushing interface changes: `node --check` each file in `assets/js`, serve the folder
 (`python -m http.server`) and look at it 390–440 px wide, light and dark. The page must never scroll sideways.
@@ -40,14 +40,21 @@ Before pushing interface changes: `node --check` each file in `assets/js`, serve
 ## The daily agent pass
 
 A scheduled session runs this once a day, after the GitHub Action. The Action does the routine
-fetching; the agent does what a script cannot. Aim to finish in about twenty minutes; if a step
-fails, skip it and say so.
+fetching; the agent does what a script cannot, **and all the Claude work by hand**: the owner asked
+for reviews, money figures and paper summaries to be done in this session, not through the paid API
+(`[claude] use_api = false`). Aim to finish in about thirty minutes; if a step fails, skip it and say so.
 
 1. **Sync and check.** Check out the branch and pull. The scripted job should have run this morning:
    `generated_at` in `data/grants.json` and `data/papers.json` should be today, and `ai.errors` in
    `data/grants.json` empty. If not (and if GitHub tools are available, read the last "Update data"
    run's log), fix the cause when it is small, otherwise report it.
-2. **Funding — the main job.** Read `data/grants.json` and `config/schemes.json`, then search the web
+2. **Funding — the main job.** First review by hand whatever the job left waiting
+   (`counts.awaiting_review`, the `unreviewed` list), with `python scripts/seed_tools.py`:
+   `export-triage F` → keep or drop each call, with a reason of at most 12 words → `import-triage F`;
+   `export-analysis D` → write `D/<id>.json` for each brief, following `D/_system.md` and
+   `D/_schema.json` → `validate-analysis D` → `import-analysis D`; then `python scripts/update.py grants`;
+   then `export-money F` → write each figure → `import-money F`. Then read `data/grants.json` and
+   `config/schemes.json`, and search the web
    for opportunities the feeds miss or have out of date: funders without feeds (Royal Society,
    Leverhulme, Royal Academy of Engineering, ICE, Lloyd's Register Foundation, ONR Global, ARIA,
    Supergen ORE, ERC and MSCA work programmes, bilateral and travel schemes), NERC schemes and
@@ -71,8 +78,12 @@ fails, skip it and say so.
      selected call has no rate in `config/success_rates.json`, look for the funder's own published
      figures (applications against awards, with the period) and add an entry with its source. Never
      estimate one; without a published figure the card says so.
-3. **Papers.** From the new items in `data/papers.json`, pick at most two worth the owner's time
-   today; one line each on what the paper did and found.
+3. **Papers.** Summaries by hand: `python scripts/seed_tools.py export-bullets F` → two bullets per
+   paper (three when there is a second real result), at most 12 words each: what was done, then what
+   was found, never why it is relevant → `import-bullets F`. Look over the new papers: if one is not
+   about water waves or the owner's fields, find why it scored and fix the profile
+   (`[interests.avoid]`, `[interests.context]`) rather than hiding it. Then pick at most two worth the
+   owner's time today; one line each on what the paper did and found.
 4. **Record.** Run `python scripts/update.py profile citations`. Google Scholar often refuses
    GitHub's servers but may answer here, which refreshes the headline numbers.
 5. **Briefing.** Write `data/briefing.json` — it appears at the top of the Today screen for four days.
