@@ -19,6 +19,7 @@ on:
 permissions:
   contents: write
   issues: write                   # the "Funding alerts" issue: one comment when a call needs attention
+  pages: write                    # ask GitHub Pages to republish once fresh data is on the branch
 
 concurrency:
   group: update-data
@@ -94,3 +95,11 @@ jobs:
             git commit --quiet -m "Daily data refresh ($(date -u +%F))"
           done
           echo "::warning::This refresh could not be published because the branch kept changing; the next run will publish."
+
+      # A push made with this job's own token does not start a GitHub Pages build, so the fresh data
+      # would wait for the next push by a person. Ask for the build directly.
+      - name: Republish the site
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent && echo "GitHub Pages build requested."
