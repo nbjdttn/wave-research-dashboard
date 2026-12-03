@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T05:01:57Z",
+ "generated_at": "2026-12-03T09:17:34Z",
  "ai": {
   "calls": 1,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 116
+  "with_bullets": 114
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-03T04:59:35Z"
+   "checked": "2026-12-03T09:13:39Z"
   },
   "arxiv": {
    "ok": true,
    "added": 385,
-   "checked": "2026-12-03T05:01:12Z"
+   "checked": "2026-12-03T09:15:06Z"
   },
   "crossref": {
    "ok": true,
    "added": 434,
-   "checked": "2026-12-03T05:01:47Z"
+   "checked": "2026-12-03T09:17:24Z"
   },
   "openalex": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-03T05:01:53Z"
+   "checked": "2026-12-03T09:17:28Z"
   },
   "citing": {
    "ok": true,
    "added": 28,
-   "checked": "2026-12-03T05:01:53Z"
+   "checked": "2026-12-03T09:17:28Z"
   }
  },
  "counts": {
   "candidates": 1443,
   "kept": 182,
   "citing": 42,
-  "new": 24
+  "new": 23
  },
  "papers": [
   {
@@ -574,51 +574,6 @@
    ]
   },
   {
-   "id": "346b0e7072c0",
-   "title": "Unravelling seasonal evolution of the Holton–Tan effect through the lens of potential vorticity",
-   "authors": [
-    "Hua Lu",
-    "T. Phillips",
-    "L. Gray",
-    "S. Osprey"
-   ],
-   "author_count": 4,
-   "venue": "Quarterly Journal of the Royal Meteorological Society",
-   "date": "2026-11-24",
-   "year": 2026,
-   "abstract": "This study investigates the dynamical evolution of the Holton–Tan Effect (HTE), which links the lower‐stratospheric quasi‐biennial oscillation (QBO) to variability in the stratospheric polar vortex during boreal winter. Using a time‐resolved, isentropic diagnostic framework, we examine how wave–mean‐flow interactions shape the seasonal development of the HTE. Under easterly QBO conditions, wave–mean‐flow interactions follow a three‐stage evolution that drives vortex weakening, disruption, and recovery. Early winter is characterised by enhanced upward propagation of planetary‐scale Rossby waves that initiate vortex weakening. This is followed by increased wave–wave interactions and in situ growth of eastward‐propagating transients, with PV filaments wrapping anticyclonically from the vortex into lower latitudes and back into high latitudes. During this period, wave–mean‐flow interaction becomes more confined to the vortex edge, with reduced wave absorption in the subtropics. In late winter, large‐scale distortions of the stratospheric waveguide suppress upward propagation, especially of westward phase speeds, allowing rapid vortex recovery. Under westerly QBO conditions, the vortex instead experiences gradual poleward confinement and strengthening in early to midwinter, followed by rapid vortex erosion in late winter. The associated wave–mean‐flow interaction exhibits signatures",
-   "url": "https://doi.org/10.1002/qj.70359",
-   "pdf_url": "https://doi.org/10.1002/qj.70359",
-   "doi": "10.1002/qj.70359",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 77,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:7PzlFSSx8tAC",
-    "title": "A framework for early-stage coastal and estuarine tidal and mean sea surface correction from the Surface Water Ocean Topography mission",
-    "year": 2024
-   },
-   "matched": [
-    "wave-wave interaction",
-    "wave breaking",
-    "nonlinear wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-27",
-   "in_press": false,
-   "news_date": "2026-11-24",
-   "is_new": true,
-   "bullets": [
-    "Isentropic PV diagnostics trace seasonal Holton–Tan effect wave–mean-flow interactions",
-    "Easterly QBO: three-stage vortex weakening, disruption, then rapid late-winter recovery",
-    "Westerly QBO: early-winter vortex strengthening, then rapid late-winter erosion"
-   ]
-  },
-  {
    "id": "79eff9a90b80",
    "title": "Nonlinear free-surface evolution and focusing behavior of directionally spread waves",
    "authors": [
@@ -836,50 +791,6 @@
    "bullets": [
     "Ship-motion inverse method jointly estimates heading and component wave frequencies",
     "Extended from regular to irregular waves, with encouraging results"
-   ]
-  },
-  {
-   "id": "d579af94b20b",
-   "title": "Impacts of energetic ion on the unstable spectra of kinetic ballooning modes and zonal flow generation",
-   "authors": [
-    "Wen-Jie Sun",
-    "J. Bao",
-    "Li-Zhe Guo",
-    "Xin-Ran Xu",
-    "Ze-Kun Wang",
-    "Chao Dong",
-    "Wen-Lu Zhang",
-    "Jin-Tao Cao"
-   ],
-   "author_count": 11,
-   "venue": "Nuclear Fusion",
-   "date": "2026-11-17",
-   "year": 2026,
-   "abstract": "Global gyrokinetic particle simulations are employed to investigate the interaction between energetic ions (EIs) and kinetic ballooning modes (KBMs) across different toroidal mode number ( n) regimes, encompassing linear dispersion relations, nonlinear wave-particle interactions, and wave–wave interactions. The results demonstrate that EIs exert non-perturbative destabilizing effects on low- n KBMs, while stabilizing high- n KBMs through thermal ion dilution. These opposing EI effects arise from the different strengths of finite Larmor radius (FLR) and finite orbit width (FOW) effects in low- and high- n regimes. Single- n and multi- n nonlinear simulations reveal strong wave-particle interactions between EIs and low- n KBMs, resulting in higher KBM saturation levels and enhanced EI transport. Additionally, although low-density EIs have little direct influence on zonal flow (ZF), they can indirectly increase the spatial scale of ZF in multi- n simulations. Since ZF is generated via the beat-driven process and its structure is determined by the pump wave, the EI effects lead to the dominance of low- n KBM components, thereby increasing the spatial scale of the ZF.",
-   "url": "https://doi.org/10.1088/1741-4326/aec30d",
-   "pdf_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec30d/pdf",
-   "doi": "10.1088/1741-4326/aec30d",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 75,
-   "similar_to": null,
-   "matched": [
-    "wave-wave interaction",
-    "nonlinear wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-27",
-   "in_press": false,
-   "news_date": "2026-11-17",
-   "is_new": false,
-   "bullets": [
-    "Gyrokinetic simulations of energetic ions interacting with kinetic ballooning modes",
-    "Energetic ions destabilise low-n modes, stabilise high-n via dilution",
-    "Indirectly enlarge zonal flow spatial scale through low-n dominance"
    ]
   },
   {
@@ -1105,50 +1016,6 @@
    "bullets": [
     "Added depth-induced breaking onset and dissipation to pseudo-spectral potential-flow model",
     "Validated against regular and irregular waves over 2D and 3D bathymetries"
-   ]
-  },
-  {
-   "id": "84c56276f4ab",
-   "title": "Quasi‐6‐Day Wave (Q6DW) Structure in the Thermosphere and Possible Evidence for Wave‐Wave Interactions",
-   "authors": [
-    "J. Forbes",
-    "Xiao-Li Zhang",
-    "B. Harding",
-    "C. Englert",
-    "T. Immel"
-   ],
-   "author_count": 5,
-   "venue": "Journal of Geophysical Research - Space Physics",
-   "date": "2026-11-01",
-   "year": 2026,
-   "abstract": "Winds measured by the NASA Ionospheric CONnections (ICON) Explorer during 2020–2022 are analyzed to systematically delineate the structure of the quasi‐6‐day wave (Q6DW) between 94 and 200 km altitude and 9 ° ${}^{\\circ}$ S‐36 ° ${}^{\\circ}$ N latitude for the first time. Amplitudes of Q6DWs with zonal wavenumber s=1 $s=1$ (Q6DW1) possess a secondary peak within the height range 125 ± $\\pm $ 11 km (above the major peak around 94–100 km), exceeding reference amplitudes based on dissipation alone by a factor of 2.3 on average. A Q6DW0 (s=0) $(s=0)$ component of the Q6DW is discovered with sufficiently large amplitudes within the 100–150 km dynamo region compared to Q6DW1 to suggest its importance in atmosphere‐ionosphere (A‐I) coupling. These results provide new constraints to validate the performance of A‐I coupling models. Based on previous modeling, the reported vertical structure of Q6DW1 and the existence of Q6DW0 suggest these to be manifestations of wave‐wave interactions.",
-   "url": "https://doi.org/10.1029/2026ja035591",
-   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JA035591",
-   "doi": "10.1029/2026ja035591",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 74,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ZeXyd9-uunAC",
-    "title": "An experimental study of a quasi-impulsive backwards wave force associated with the secondary load cycle on a vertical cylinder",
-    "year": 2024
-   },
-   "matched": [
-    "wave-wave interaction"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-02",
-   "in_press": false,
-   "news_date": "2026-11-01",
-   "is_new": false,
-   "bullets": [
-    "ICON satellite winds 2020–2022 used to map quasi-6-day wave, 94–200 km",
-    "Secondary s=1 peak near 125 km, 2.3 times dissipation-only amplitude",
-    "New s=0 component found, suggesting wave-wave interactions"
    ]
   },
   {
@@ -2775,47 +2642,6 @@
    ]
   },
   {
-   "id": "a4c4d973f200",
-   "title": "Petrov–Galerkin variational physics-informed neural network framework for two-dimensional singularly perturbed problems",
-   "authors": [
-    "Vijay Kumar",
-    "Gautam Singh"
-   ],
-   "author_count": 2,
-   "venue": "Physics of Fluids",
-   "date": "2026-11-01",
-   "year": 2026,
-   "abstract": "This study proposes a Petrov–Galerkin-based variational physics-informed neural network (VPINN) for efficiently solving two-dimensional singularly perturbed problems (SPPs) with one and two small perturbation parameters. The approach employs neural networks to construct the trial solution space, while tensor-product hat functions are adopted as test functions to enforce the variational form. To accurately resolve sharp boundary layers, the variational form is implemented using a Petrov–Galerkin formulation. Dirichlet boundary conditions are imposed directly, while the source terms are computed at the collocation points. Computational experiments on standard two-dimensional problems demonstrate that the proposed method achieves accuracy in both the maximum and L2 norms. These results indicate that the Petrov–Galerkin VPINN approach can effectively capture the multiscale features of two-dimensional SPPs.",
-   "url": "https://doi.org/10.1063/5.0357845",
-   "pdf_url": null,
-   "doi": "10.1063/5.0357845",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 65,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "source term",
-    "physics-informed"
-   ],
-   "focus": "domain_ai",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-30",
-   "in_press": false,
-   "news_date": "2026-11-01",
-   "is_new": false,
-   "bullets": [
-    "Petrov–Galerkin variational PINN with hat test functions for 2D singularly perturbed problems",
-    "Resolves sharp boundary layers accurately in maximum and L2 norms"
-   ]
-  },
-  {
    "id": "dd62a8310ebe",
    "title": "The impact of wind–wave interaction regimes on rogue wave statistics: Insights from field measurements",
    "authors": [
@@ -3348,51 +3174,6 @@
    "bullets": null
   },
   {
-   "id": "de7df2efadab",
-   "title": "Energy cascade spectrum in wave turbulence of a two-dimensional quantum fluid",
-   "authors": [
-    "Ying-Gu Zhu",
-    "J. Laurie",
-    "G. Krstulovic",
-    "S. Nazarenko"
-   ],
-   "author_count": 4,
-   "venue": null,
-   "date": "2026-11-25",
-   "year": 2026,
-   "abstract": "In the two-dimensional (2D) Gross-Pitaevskii model for a Bose gas, the naive dimensional non-equilibrium wave-turbulence power-law prediction for the direct energy cascade coincides with thermal equilibrium and therefore carries no energy flux. We resolve this degeneracy by deriving a logarithmically corrected spectrum that supports a positive, constant energy flux toward small scales. A systematic asymptotic expansion of the wave-kinetic collision integral determines the logarithmic exponent to be 1/3, while the small-scale dissipation scale sets the upper cutoff in the logarithmic correction. Regularization of a marginal infrared divergence at the forcing scale yields an estimate of the spectral prefactor for asymptotically well-separated forcing and dissipation scales. Simulations of the Gross-Pitaevskii and wave-kinetic equations support the predicted spectral shape. Over finite spectral ranges, the correction produces apparent power laws steeper than the dimensional prediction, offering a possible explanation for the steep spectra observed in 2D Bose gas experiments. Our approach provides a systematic framework for constructing wave turbulent cascade spectra when the power-law prediction is degenerate with thermodynamic equilibrium.",
-   "url": "https://www.semanticscholar.org/paper/4a67cc6f9f3d2079b74a0ed486a40d2d49aefe6d",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2611.33944",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 63,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:_FxGoFyzp5QC",
-    "title": "A machine learning model for wave prediction based on support vector machine",
-    "year": 2022
-   },
-   "matched": [
-    "kinetic equation",
-    "wave turbulence",
-    "turbulence"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-27",
-   "in_press": false,
-   "news_date": "2026-11-25",
-   "is_new": true,
-   "bullets": [
-    "Derived log-corrected direct energy cascade spectrum for 2D Gross-Pitaevskii wave turbulence",
-    "Logarithmic correction exponent is 1/3; simulations support predicted spectral shape",
-    "Correction mimics steeper power laws, possibly explaining steep Bose gas spectra"
-   ]
-  },
-  {
    "id": "6eeb4bc57b5e",
    "title": "Phase-resolved modeling of vegetation-induced wave attenuation with NH-PINN: A physics-informed neural network constrained by non-hydrostatic wave equations",
    "authors": [
@@ -3600,47 +3381,6 @@
    "news_date": "2026-09-24",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "83038b7d9fd4",
-   "title": "Local Generation of Plasmaspheric Plume Hiss",
-   "authors": [
-    "Y. Omura"
-   ],
-   "author_count": 1,
-   "venue": "Geophysical Research Letters",
-   "date": "2026-10-12",
-   "year": 2026,
-   "abstract": "The statistical analysis of hiss waves observed in the plasmaspheric plume (Wu et al., 2026, https://doi.org/10.1029/2026gl121667) is significant for identifying nonlinear wave growth processes in the equatorial region. Because nonlinear growth rates greatly exceed linear growth rates, they enable the local generation of new wave packets in the equatorial region. These nonlinear growth rates are governed by the background magnetic field gradient and the frequency sweep rates of the growing waves. The spatial extent of the nonlinear generation zone responsible for the local generation of hiss is derived theoretically under an assumption that the increasing gradient of the dipole magnetic field gives a limitation of nonlinear wave growth. The resulting theoretical predictions show reasonable agreement with the statistical distributions of hiss‐wave propagation directions observed in the plasmaspheric plume.",
-   "url": "https://doi.org/10.1029/2026gl125292",
-   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL125292",
-   "doi": "10.1029/2026gl125292",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 61,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ufrVoPGSRksC",
-    "title": "A reduced order model for space–time wave statistics using probabilistic decomposition–synthesis method",
-    "year": 2022
-   },
-   "matched": [
-    "nonlinear wave",
-    "wave propagation",
-    "wave growth"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-10-12",
-   "is_new": false,
-   "bullets": [
-    "Theory for local nonlinear generation of hiss in plasmaspheric plume",
-    "Predicted generation zone agrees with observed propagation directions"
-   ]
   },
   {
    "id": "dbf09c725436",
@@ -4557,44 +4297,6 @@
    ]
   },
   {
-   "id": "49f2564985ac",
-   "title": "Physics-informed sampled neural networks (PISaNN) for modelling nonlinear waves",
-   "authors": [
-    "Vikrant Pratap",
-    "Bharat B. Tripathi"
-   ],
-   "author_count": 2,
-   "venue": "Engineering with Computers",
-   "date": "2026-08-18",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1007/s00366-026-02410-5",
-   "pdf_url": null,
-   "doi": "10.1007/s00366-026-02410-5",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 58,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "nonlinear wave",
-    "physics-informed"
-   ],
-   "focus": "domain_ai",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-08-18",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "3c37571681bb",
    "title": "Experimental study of the hydrodynamic characteristics of an inclined OWC wave energy converter integrated with a fore-reef slope",
    "authors": [
@@ -4720,51 +4422,6 @@
     "Built PINN with 2D shallow-water equations as MIKE 21 river surrogate",
     "Order-of-magnitude faster than MIKE 21 from sparse data",
     "More accurate, better short-term extrapolation than a plain MLP"
-   ]
-  },
-  {
-   "id": "6ba9ec9735a7",
-   "title": "A Nonlinear Three-Mode Model of Solar Activity Based on Coupled Oscillators and Nonlinear Energy Transfer",
-   "authors": [
-    "V. Kapytin",
-    "A. Andreyev",
-    "B. Zhumabayev",
-    "A. Yanina",
-    "Yekaterina Chsherbulova",
-    "Stanislav Utebayev"
-   ],
-   "author_count": 6,
-   "venue": "Entropy",
-   "date": "2026-10-01",
-   "year": 2026,
-   "abstract": "Solar activity exhibits a dominant decadal timescale embedded in nonlinear multiscale dynamics. We present a minimal autonomous three-mode hybrid model to investigate whether such a timescale can arise from internal nonlinear energy exchange rather than external periodic forcing or direct inheritance of a prescribed modal period. The model couples a slow internal reservoir, a tachocline-associated transfer mode, and a nonlinear magnetic subsystem described by Duffing and Van der Pol–Duffing dynamics. Magnetic-energy release is implemented through a threshold-triggered reset, while a D-index-based structural energy-exchange index characterizes relative magnetic-energy changes. The system develops a persistent bounded hybrid regime with a dominant period of approximately 10 yr. Initial-condition ensembles and variations in the intrinsic modal periods demonstrate that this timescale does not simply track the prescribed 11 yr tachocline period. Parameter studies identify the release depth and magnetic recovery rate as stronger controls, supporting an accumulation–release mechanism of timescale selection. Release events exhibit organized recurrence and significant tachocline-phase preference, with localized event skipping separating spectral and release timescales. Saltation-based Lyapunov analysis reveals no robust positive largest exponent for the baseline regime over the investig",
-   "url": "https://doi.org/10.3390/e28101114",
-   "pdf_url": "https://doi.org/10.3390/e28101114",
-   "doi": "10.3390/e28101114",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 58,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:L8Ckcad2t8MC",
-    "title": "Energy transfer in the spatial evolution of double-wave-group focusing",
-    "year": 2024
-   },
-   "matched": [
-    "nonlinear energy transfer"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-10-01",
-   "is_new": false,
-   "bullets": [
-    "Built three-mode coupled oscillator model of solar activity with threshold release",
-    "Model produces dominant ~10-year period independent of prescribed 11-year mode",
-    "Release depth and magnetic recovery rate control timescale selection"
    ]
   },
   {
@@ -5068,44 +4725,6 @@
    "bullets": null
   },
   {
-   "id": "25f4629f221f",
-   "title": "Doubly nonlinear waves in mechanical metamaterials",
-   "authors": [
-    "Weijian Jiao",
-    "Jingfan Zhang",
-    "Siyu Chen"
-   ],
-   "author_count": 3,
-   "venue": "Wave Motion",
-   "date": "2027-01",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.wavemoti.2026.103843",
-   "pdf_url": null,
-   "doi": "10.1016/j.wavemoti.2026.103843",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 58,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:qxL8FJ1GzNcC",
-    "title": "A new Gaussian process based model for non-linear wave loading on vertical cylinders",
-    "year": 2024
-   },
-   "matched": [
-    "nonlinear wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": true,
-   "news_date": "2026-11-22",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "866317ee4394",
    "title": "Local PTO response-based framework for a nearshore oscillating-arm wave energy converter",
    "authors": [
@@ -5175,42 +4794,6 @@
    "matched": [
     "freak wave",
     "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-10-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "08c0aa9b9799",
-   "title": "Fold catastrophe in breaking waves",
-   "authors": [
-    "Francesco Fedele"
-   ],
-   "author_count": 1,
-   "venue": "Communications in Nonlinear Science and Numerical Simulation",
-   "date": "2026-10",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.cnsns.2026.110030",
-   "pdf_url": null,
-   "doi": "10.1016/j.cnsns.2026.110030",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 57,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
-    "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
-    "year": 2023
-   },
-   "matched": [
-    "breaking wave"
    ],
    "focus": "domain",
    "cites": [],
@@ -6876,6 +6459,314 @@
    "bullets": null
   },
   {
+   "id": "e489d32c5fd0",
+   "title": "Applications of a moving surface drag model: From Stokes waves to offshore wind farms",
+   "authors": [
+    "Manuel Ayala",
+    "Zein Sadek",
+    "Raul. B Cal",
+    "Dennice. F Gayme",
+    "Charles Meneveau"
+   ],
+   "author_count": 5,
+   "venue": "arXiv",
+   "date": "2026-09-18",
+   "year": 2026,
+   "abstract": "Offshore wind farms operate within the marine atmospheric boundary layer, where ocean waves can modify air-sea momentum transfer, turbine inflow, and wake recovery. Wave-resolved simulations can capture phase-dependent wind--wave interactions, but their computational cost and implementation complexity limit their use in large atmospheric and wind-farm domains. This study describes applications and tests of the recently proposed moving surface drag (MOSD) model, a flat-bottom wall-stress formulation for horizontally resolved moving waves, to a sequence of increasingly complex wind--wave and offshore wind-energy applications. The model is first evaluated for turbulent flow over Stokes-like waves using laboratory measurements, where it reproduces mean velocity profiles and captures the qualitative structure of wave-induced motions, although their amplitude is underpredicted. MOSD is then applied to broadband wave spectra fields and offshore wind-farm boundary layers, showing good agreement with mean velocity profiles from wave-resolved simulations across different wave ages, grid resolutions, and turbine spacings. Finally, exploratory offshore wind-farm simulations using MOSD under conventionally neutral conditions demonstrate its application at wind-farm scale. Large-scale waves leave detectable signatures in near-surface velocity spectra, but these signatures decay with height a",
+   "url": "https://arxiv.org/abs/2609.22448",
+   "pdf_url": "https://arxiv.org/pdf/2609.22448v1",
+   "doi": null,
+   "arxiv": "2609.22448",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "ocean wave",
+    "offshore wind",
+    "wind wave",
+    "wave spectra",
+    "air-sea"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-09-18",
+   "is_new": false,
+   "bullets": [
+    "Moving surface drag model tested from Stokes waves to offshore wind farms",
+    "Matches wave-resolved mean velocity profiles; underpredicts wave-induced motion amplitude",
+    "Large-wave signatures in near-surface velocity spectra decay with height"
+   ]
+  },
+  {
+   "id": "0be00c870195",
+   "title": "Uncovering a highly multistable modular wave energy converter for marine energy harvesting",
+   "authors": [
+    "Richard Rodriguez-Feliciano",
+    "Devavrath Raghunath",
+    "K.W. Wang"
+   ],
+   "author_count": 3,
+   "venue": "Ocean Engineering",
+   "date": "2026-10",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.128013",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.128013",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "marine energy"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-10-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "140a55cdb311",
+   "title": "Monsoon‐Driven Wave–Current Interactions in the Arabian Sea Great Whirl: Wave Footprints Observed by SWOT/CFOSAT and Simulated by SWAN",
+   "authors": [
+    "Jin Wang",
+    "Wenjin Sun",
+    "Yindi Wang",
+    "Changming Dong"
+   ],
+   "author_count": 4,
+   "venue": "Journal of Geophysical Research: Oceans",
+   "date": "2026-10",
+   "year": 2026,
+   "abstract": "The Arabian Sea Great Whirl (GW) is a large, quasi‐stationary anticyclonic eddy that develops under the southwest monsoon, combining strong surface‐current shear with an energetic and seasonally organized wavefield. This setting provides a distinctive natural laboratory for examining wave–current interactions beyond the transient mid‐latitude regimes emphasized in previous work. Here we ask whether the GW produces a coherent and observable significant‐wave‐height (SWH) footprint, how the relative orientation of waves and currents controls its asymmetry, and how monsoon wind forcing regulates the relative importance of wind‐driven wave growth and current‐induced modulation. We combine multi‐satellite observations with SWAN (Simulating Waves Nearshore) numerical simulations to address these questions. The GW exhibits an asymmetric SWH pattern, with lower SWH where waves and currents align and higher SWH where they oppose, consistent with current‐induced refraction and wave‐energy redistribution. Wave–current modulation strengthens when eddy‐current gradients dominate the background wavefield, while stronger wind‐wave growth diminishes the current signature. Multiscale spectral analysis reveals scale‐dependent redistribution of SWH variability over the resolvable mesoscale range. Surface Water and Ocean Topography (SWOT) and Surface Waves Investigation and Monitoring onboard the C",
+   "url": "https://doi.org/10.1029/2026jc024636",
+   "pdf_url": null,
+   "doi": "10.1029/2026jc024636",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:blknAaTinKkC",
+    "title": "Experimental design and analysis of the evolution of unidirectional wind wave interaction",
+    "year": 2025
+   },
+   "matched": [
+    "wave energy",
+    "wind wave",
+    "wave height",
+    "wave modeling",
+    "wave growth",
+    "wave-current interaction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinghua Wang",
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-10-01",
+   "is_new": false,
+   "bullets": [
+    "Combined SWOT/CFOSAT observations with SWAN simulations of Arabian Sea Great Whirl",
+    "Lower wave height where waves follow currents, higher where opposing",
+    "Stronger wind-wave growth weakens the current signature on wave height"
+   ]
+  },
+  {
+   "id": "2d479edbdb98",
+   "title": "A novel dual-bent-duct floating pneumatic wave energy converter for broadband energy conversion and wave attenuation",
+   "authors": [
+    "Yikuan He",
+    "Yongliang Zhang"
+   ],
+   "author_count": 2,
+   "venue": "Renewable Energy",
+   "date": "2026-11",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.renene.2026.126274",
+   "pdf_url": null,
+   "doi": "10.1016/j.renene.2026.126274",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-11-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "44fd3730c5e0",
+   "title": "High-Resolution Nearshore Wave Direction Retrievals from X-Band Radar Using an Adapted Slope-Array Method",
+   "authors": [
+    "K. C. Mudd",
+    "W. O'Reilly",
+    "Sean Celona",
+    "M. Haller",
+    "P. Smit",
+    "S. Merrifield"
+   ],
+   "author_count": 6,
+   "venue": "Journal of Atmospheric and Oceanic Technology",
+   "date": "2026-11-02",
+   "year": 2026,
+   "abstract": "Coastal observing platforms typically lack the spatial resolution needed to monitor the transformation of surface gravity waves, which impact nearshore circulation patterns, wave-driven runup, and sediment transport. Previous studies have demonstrated the effectiveness of deriving surface wave information from X-band radar by applying three-dimensional Fast Fourier Transforms (3D FFTs) to backscatter images in the open ocean. Near the coast, however, X-band retrievals are more challenging to interpret since wave fields are spatially inhomogeneous due to bathymetrically driven shoaling and refraction. Here, the classical four-point slope array method, traditionally applied to pressure sensors, is adapted to radar backscatter imagery for estimating wave direction at meter-scale resolution. Using data collected at a planar beach near Point Sal, CA, slope-array-derived wave statistics are compared with in situ Spotter buoys, a spectral refraction model, and the 3D FFT retrieval method. Additionally, a signal-to-noise-based quality control approach is proposed for coastal radar wave measurements to identify sampling conditions that degrade observations and the optimal wave and meteorological conditions for radar-based wave retrievals at this site are characterized. Quality controlled slope array and 3D FFT-based wave retrievals yield RMSE values of 13° and 11° relative to an in situ",
+   "url": "https://doi.org/10.1175/jtech-d-26-0004.1",
+   "pdf_url": null,
+   "doi": "10.1175/jtech-d-26-0004.1",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar",
+    "Crossref"
+   ],
+   "score": 53,
+   "similar_to": null,
+   "matched": [
+    "wave statistics",
+    "surface gravity wave",
+    "wave field"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-11-02",
+   "is_new": false,
+   "bullets": [
+    "Four-point slope-array method adapted to X-band radar for nearshore wave direction",
+    "Tested at Point Sal beach against Spotter buoys, refraction model, 3D FFT",
+    "Quality-controlled slope-array and 3D FFT RMSE: 13° and 11°"
+   ]
+  },
+  {
+   "id": "5e0a6d8243e2",
+   "title": "Multi-fidelity Hydrodynamic Analysis of a Floating Offshore Wind Turbine",
+   "authors": [
+    "Dimitrios Konispoliatis",
+    "Georgios Papadakis",
+    "Panagiotis Delizisis",
+    "Spyridon Mavrakos",
+    "Ioannis Chatjigeorgiou"
+   ],
+   "author_count": 5,
+   "venue": "Water Waves",
+   "date": "2026-11-10",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1007/s42286-026-00155-8",
+   "pdf_url": null,
+   "doi": "10.1007/s42286-026-00155-8",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:4DMP91E08xMC",
+    "title": "Experimental investigation of nonlinear forces on a monopile offshore wind turbine foundation under directionally spread waves",
+    "year": 2025
+   },
+   "matched": [
+    "offshore wind",
+    "hydrodynamics",
+    "floating offshore wind"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-11-10",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "bec115650f3d",
+   "title": "High‐Resolution Ensemble Projections of Extreme Ocean Wave Events for the Chinese Marginal Seas Under Different Global Warming Levels",
+   "authors": [
+    "Hao Liu",
+    "Delei Li",
+    "Jianlong Feng",
+    "Ga‐Yeong Seo",
+    "Seung‐Ki Min",
+    "Yuchao Zhu",
+    "Jifeng Qi",
+    "Baoshu Yin"
+   ],
+   "author_count": 8,
+   "venue": "Journal of Geophysical Research Oceans",
+   "date": "2026-11-26",
+   "year": 2026,
+   "abstract": "High‐resolution projections of extreme ocean waves are critical for understanding future coastal vulnerability, informing resilient infrastructure design, and mitigating the escalating risks posed by climate change to coastal communities and ecosystems. In this study, we investigated the high‐resolution projections of extreme ocean waves over the Bohai Sea, Yellow Sea and East China Sea (BYE) region under 1.5°C, 2°C, 3°C and 4°C global warming levels. The wave data were generated using the WAM wave model with a resolution of 0.1° driven by high‐resolution wind field data from six regional climate model simulations. A multivariate bias‐adjustment method based on the N‐dimensional probability density function transform is used to correct the raw simulated significant wave height and mean wave period. Results show that the mean intensity of extreme wave events in the BYE region will experience a significant increasing trend under future high warming levels, especially in the East China Sea, featuring high consistency among models. In contrast, the frequency of extreme wave events shows a decreasing trend with low agreement among models. Uncertainty of the extreme wave projections in the BYE is dominated by internal variability uncertainty (20%–90% of the total), with secondary contributions from model uncertainty; emission scenario uncertainty has the smallest influence.",
+   "url": "https://doi.org/10.1029/2026jc024108",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024108",
+   "doi": "10.1029/2026jc024108",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:7PzlFSSx8tAC",
+    "title": "A framework for early-stage coastal and estuarine tidal and mean sea surface correction from the Surface Water Ocean Topography mission",
+    "year": 2024
+   },
+   "matched": [
+    "extreme wave",
+    "ocean wave",
+    "wave height",
+    "wave model"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-11-26",
+   "is_new": true,
+   "bullets": [
+    "WAM at 0.1° driven by six regional climate models, Chinese marginal seas",
+    "Extreme wave intensity rises under high warming, especially East China Sea",
+    "Internal variability dominates uncertainty, 20%–90% of total; frequency trends disagree"
+   ]
+  },
+  {
    "id": "aad4dba3fefd",
    "title": "See, Hypothesize, Validate: Multimodal Agentic Framework for Discovering Governing PDEs",
    "authors": [
@@ -6962,6 +6853,129 @@
    "news_date": "2026-11-22",
    "is_new": false,
    "bullets": null
+  },
+  {
+   "id": "a3add3d48c1b",
+   "title": "Hydrodynamic and geometrical evaluation of the innovative wave line magnet wave energy converter",
+   "authors": [
+    "Hamed Chakaneh Mozaf",
+    "Mahmoud Ghiasi",
+    "Parviz Ghadimi"
+   ],
+   "author_count": 3,
+   "venue": "Energy",
+   "date": "2026-09",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.energy.2026.141671",
+   "pdf_url": null,
+   "doi": "10.1016/j.energy.2026.141671",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-09-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "7072ecb0fd97",
+   "title": "Long-period wave energy conversion of a Helmholtz resonance breakwater-wave energy converter hybrid system",
+   "authors": [
+    "Fukai Song",
+    "Yong Cheng",
+    "Deshuang Yu",
+    "Saishuai Dai",
+    "Zhiming Yuan",
+    "Atilla Incecik",
+    "Gang Wang"
+   ],
+   "author_count": 7,
+   "venue": "Ocean Engineering",
+   "date": "2026-09",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.127266",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.127266",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Saishuai Dai",
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-09-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "f3f28db5343c",
+   "title": "Nonlinear resonance mechanisms and cross-order harmonic coupling of deep-water waves excited by a moving pressure field",
+   "authors": [
+    "Danshi Zhao",
+    "Shijun Liao"
+   ],
+   "author_count": 2,
+   "venue": "Physics of Fluids",
+   "date": "2026-09-01",
+   "year": 2026,
+   "abstract": "Within the framework of the homotopy analysis method, the method of directly defining inverse mapping is applied to investigate the strongly nonlinear resonance and cross-order harmonic coupling of deep-water waves excited by a moving pressure field. By directly defining new inverse operators, this analytical framework offers a practical way to handle the small-divisor difficulty encountered in traditional perturbation theories. It does not require the weak-nonlinearity assumption or the scale-separation procedure used in methods such as multiple scales. In the primary resonance region, the nonlinear dispersion of deep-water waves causes the forced-response branches to bend rightward and develop fold bifurcations. An empirical relation is obtained for the moderate-to-strong nonlinear regime to characterize cross-order coupling in the discrete spectrum. It suggests that the higher-order harmonics of the deviation velocity potential are strongly influenced by adjacent lower-order background-wave components, which act as an important source of parametric excitation through nonlinear steepening. This study elucidates the regularities of discrete spectra and the cross-order evolution mechanisms of deep-water forced waves under resonance modes.",
+   "url": "https://doi.org/10.1063/5.0340422",
+   "pdf_url": null,
+   "doi": "10.1063/5.0340422",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:mVmsd5A6BfQC",
+    "title": "An investigation of high-order harmonics in the pressure field around a vertical cylinder in steep wave conditions",
+    "year": 2024
+   },
+   "matched": [
+    "water wave",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-03",
+   "in_press": false,
+   "news_date": "2026-09-01",
+   "is_new": false,
+   "bullets": [
+    "Homotopy analysis studies resonant deep-water waves forced by moving pressure",
+    "Response branches bend rightward with fold bifurcations at primary resonance",
+    "Empirical relation links higher harmonics to adjacent lower-order components"
+   ]
   },
   {
    "id": "2bc8152f4575",
@@ -7227,44 +7241,6 @@
     "First-harmonic radiation forces and waves per unit amplitude fall as motion grows",
     "Simple volume-flow-corrected potential model matches measured radiated waves well"
    ]
-  },
-  {
-   "id": "1c8697b9f985",
-   "title": "Data-Driven Identification of Empirical Solar Wind–Magnetosphere Coupling Equations via Sparse Identification of Nonlinear Dynamics",
-   "authors": [
-    "Jake W. Liu"
-   ],
-   "author_count": 1,
-   "venue": "Advances in Space Research",
-   "date": "2026-10-01",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.asr.2026.10.036",
-   "pdf_url": null,
-   "doi": "10.1016/j.asr.2026.10.036",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 49,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
-    "title": "Data driven analysis on the extreme wave statistics over an area",
-    "year": 2021
-   },
-   "matched": [
-    "data-driven"
-   ],
-   "focus": "ai_only",
-   "cites": [
-    "dofRHEwAAAAJ:isC4tDSrTZIC"
-   ],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-10-01",
-   "is_new": false,
-   "bullets": null
   },
   {
    "id": "dc0ca861e1ed",
@@ -8004,6 +7980,44 @@
     "Shorelines resolve beach-scale tidal constituent variability across the Pacific Rim",
     "Results compared against in situ data, models and wide-swath altimetry"
    ]
+  },
+  {
+   "id": "1c8697b9f985",
+   "title": "Data-Driven Identification of Empirical Solar Wind–Magnetosphere Coupling Equations via Sparse Identification of Nonlinear Dynamics",
+   "authors": [
+    "Jake W. Liu"
+   ],
+   "author_count": 1,
+   "venue": "Advances in Space Research",
+   "date": "2026-10-01",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.asr.2026.10.036",
+   "pdf_url": null,
+   "doi": "10.1016/j.asr.2026.10.036",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 9,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
+    "title": "Data driven analysis on the extreme wave statistics over an area",
+    "year": 2021
+   },
+   "matched": [
+    "data-driven"
+   ],
+   "focus": "ai_only",
+   "cites": [
+    "dofRHEwAAAAJ:isC4tDSrTZIC"
+   ],
+   "coauthor": null,
+   "first_seen": "2026-11-22",
+   "in_press": false,
+   "news_date": "2026-10-01",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "f783b7e557bb",
