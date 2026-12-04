@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:57:13Z",
+ "generated_at": "2026-12-04T06:50:07Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 291,
@@ -15,7 +15,7 @@
   "located": 273,
   "papers_covered": 55,
   "papers_with_doi": 55,
-  "scholar_citations": 635
+  "scholar_citations": 638
  },
  "by_month": [
   {
@@ -659,7 +659,7 @@
    "title": "A hybrid model for online short-term tidal energy forecasting",
    "year": 2023,
    "venue": "Applied Ocean Research",
-   "scholar": 35,
+   "scholar": 36,
    "found": 28,
    "recent": 7,
    "influential": 0
@@ -799,7 +799,7 @@
    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
    "year": 2026,
    "venue": "Energy",
-   "scholar": 2,
+   "scholar": 3,
    "found": 3,
    "recent": 3,
    "influential": 0
@@ -929,7 +929,7 @@
    "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
    "year": 2023,
    "venue": "Physical Review Fluids",
-   "scholar": 10,
+   "scholar": 11,
    "found": 5,
    "recent": 0,
    "influential": 0

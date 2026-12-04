@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T05:55:51Z",
- "checked_at": "2026-12-04T05:55:51Z",
+ "generated_at": "2026-12-04T06:50:05Z",
+ "checked_at": "2026-12-04T06:50:05Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -38,8 +38,8 @@
   }
  },
  "metrics": {
-  "citations": 635,
-  "citations_recent": 628,
+  "citations": 638,
+  "citations_recent": 631,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -49,12 +49,12 @@
   "journal_articles": 43,
   "conference_papers": 20,
   "preprints": 4,
-  "citations_this_year": 281,
+  "citations_this_year": 282,
   "citations_last_year": 157,
   "first_year": 2019,
   "active_years": 8,
   "m_index": 2.0,
-  "citations_per_output": 8.2,
+  "citations_per_output": 8.3,
   "first_author": 19,
   "senior_author": 8,
   "coauthors": 87,
@@ -62,8 +62,8 @@
   "open_access": 49,
   "with_doi": 55,
   "source": "Google Scholar",
-  "as_of": "2026-12-03",
-  "scholar_live": false,
+  "as_of": "2026-12-04",
+  "scholar_live": true,
   "openalex": {
    "works_count": 81,
    "cited_by_count": 592,
@@ -107,8 +107,8 @@
   }
  },
  "scholar_snapshot": {
-  "citations": 635,
-  "citations_recent": 628,
+  "citations": 638,
+  "citations_recent": 631,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -137,7 +137,7 @@
    },
    {
     "year": 2024,
-    "count": 90
+    "count": 91
    },
    {
     "year": 2025,
@@ -145,10 +145,10 @@
    },
    {
     "year": 2026,
-    "count": 281
+    "count": 282
    }
   ],
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "interests": [
    "Ocean Engineering",
    "Rogue wave",
@@ -159,8 +159,8 @@
    "Thomas Adcock",
    "Thomas Monahan",
    "Jun Zang",
-   "Haoyu Ding",
    "Ton van den Bremer",
+   "Haoyu Ding",
    "Stephen Roberts",
    "Harry B. Bingham",
    "Adrian Callaghan",
@@ -194,7 +194,7 @@
   },
   {
    "year": 2024,
-   "count": 90
+   "count": 91
   },
   {
    "year": 2025,
@@ -202,7 +202,7 @@
   },
   {
    "year": 2026,
-   "count": 281
+   "count": 282
   }
  ],
  "publications_by_year": [
@@ -298,7 +298,7 @@
    "id": "physics",
    "label": "Nonlinear wave physics & breaking",
    "count": 22,
-   "citations": 139,
+   "citations": 140,
    "journal": 13
   },
   {
@@ -312,21 +312,21 @@
    "id": "tides",
    "label": "Tides, sea level & coastal",
    "count": 18,
-   "citations": 86,
+   "citations": 87,
    "journal": 5
   },
   {
    "id": "energy",
    "label": "Marine renewable energy",
    "count": 6,
-   "citations": 67,
+   "citations": 69,
    "journal": 4
   },
   {
    "id": "ml",
    "label": "Scientific machine learning",
    "count": 28,
-   "citations": 200,
+   "citations": 201,
    "journal": 12
   }
  ],
@@ -343,7 +343,7 @@
   {
    "name": "Thomas Adcock",
    "count": 56,
-   "citations": 452,
+   "citations": 454,
    "first_year": 2019,
    "last_year": 2026
   },
@@ -357,7 +357,7 @@
   {
    "name": "Thomas Monahan",
    "count": 18,
-   "citations": 86,
+   "citations": 87,
    "first_year": 2023,
    "last_year": 2025
   },
@@ -378,7 +378,7 @@
   {
    "name": "Yan Li",
    "count": 12,
-   "citations": 136,
+   "citations": 137,
    "first_year": 2019,
    "last_year": 2025
   },
@@ -399,14 +399,14 @@
   {
    "name": "Ton van den Bremer",
    "count": 9,
-   "citations": 147,
+   "citations": 148,
    "first_year": 2019,
    "last_year": 2024
   },
   {
    "name": "Binzhen Zhou",
    "count": 6,
-   "citations": 74,
+   "citations": 75,
    "first_year": 2023,
    "last_year": 2026
   },
@@ -455,7 +455,7 @@
   {
    "name": "Dylan Barratt",
    "count": 4,
-   "citations": 73,
+   "citations": 74,
    "first_year": 2020,
    "last_year": 2023
   },
@@ -525,7 +525,7 @@
   {
    "name": "Peng Jin",
    "count": 3,
-   "citations": 43,
+   "citations": 44,
    "first_year": 2023,
    "last_year": 2026
   },
@@ -775,7 +775,7 @@
   {
    "name": "Applied Ocean Research",
    "count": 4,
-   "citations": 68
+   "citations": 69
   },
   {
    "name": "Physics of Fluids",
@@ -785,7 +785,7 @@
   {
    "name": "Physical Review Fluids",
    "count": 3,
-   "citations": 56
+   "citations": 57
   },
   {
    "name": "Ocean Engineering",
@@ -825,7 +825,7 @@
   {
    "name": "Energy",
    "count": 1,
-   "citations": 2
+   "citations": 3
   },
   {
    "name": "Journal of Offshore Mechanics and Arctic Engineering",
@@ -1064,7 +1064,7 @@
    "date": "2026-03",
    "venue": "Energy",
    "venue_detail": "140337",
-   "citations": 2,
+   "citations": 3,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1016/j.energy.2026.140337",
@@ -2804,7 +2804,7 @@
    "date": "2023-08",
    "venue": "Applied Ocean Research",
    "venue_detail": "137, 103596",
-   "citations": 35,
+   "citations": 36,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1016/j.apor.2023.103596",
@@ -3056,7 +3056,7 @@
    "date": "2023-05-15",
    "venue": "Physical Review Fluids",
    "venue_detail": "8 (5), 054803",
-   "citations": 10,
+   "citations": 11,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1103/physrevfluids.8.054803",
@@ -3989,39 +3989,39 @@
   },
   {
    "date": "2026-12-04",
-   "citations": 635,
+   "citations": 638,
    "h_index": 16,
    "i10_index": 29,
    "outputs": 77,
-   "scholar": false,
+   "scholar": true,
    "oa_citations": 592,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
-   "ok": false,
-   "checked": "2026-12-04T05:55:51Z",
-   "note": "scholar.google.com: HTTP 429 for https://scholar.google.com/citations",
-   "last_success": "2026-12-03T06:49:58Z"
+   "ok": true,
+   "checked": "2026-12-04T06:50:05Z",
+   "note": "78 items",
+   "last_success": "2026-12-04T06:50:05Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2026-12-04T05:55:51Z",
+   "checked": "2026-12-04T06:50:05Z",
    "note": "45 works",
-   "last_success": "2026-12-04T05:55:51Z"
+   "last_success": "2026-12-04T06:50:05Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2026-12-04T05:55:51Z",
+   "checked": "2026-12-04T06:50:05Z",
    "note": "",
-   "last_success": "2026-12-04T05:55:51Z"
+   "last_success": "2026-12-04T06:50:05Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2026-12-04T05:55:51Z",
+   "checked": "2026-12-04T06:50:05Z",
    "note": "56 records cached",
-   "last_success": "2026-12-04T05:55:51Z"
+   "last_success": "2026-12-04T06:50:05Z"
   }
  }
 }

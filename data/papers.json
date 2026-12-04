@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 115
+  "with_bullets": 116
  },
  "window_days": 120,
  "new_days": 10,
@@ -5283,7 +5283,11 @@
    "in_press": false,
    "news_date": "2026-12-01",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Outer cylinder arrays designed by scattering cancellation around four-column platforms",
+    "All configurations cloaked both layouts, cutting scattered energy and drift forces",
+    "A sloshing resonance mode excited by scattered waves drives the cloaking"
+   ]
   },
   {
    "id": "ff5a5576889b",
