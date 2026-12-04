@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T13:16:31Z",
+ "generated_at": "2026-12-04T06:00:20Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 114
+  "with_bullets": 115
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-03T13:13:46Z"
+   "checked": "2026-12-04T05:57:16Z"
   },
   "arxiv": {
    "ok": true,
    "added": 385,
-   "checked": "2026-12-03T13:15:33Z"
+   "checked": "2026-12-04T05:58:43Z"
   },
   "crossref": {
    "ok": true,
-   "added": 433,
-   "checked": "2026-12-03T13:16:19Z"
+   "added": 432,
+   "checked": "2026-12-04T06:00:09Z"
   },
   "openalex": {
    "ok": true,
-   "added": 299,
-   "checked": "2026-12-03T13:16:25Z"
+   "added": 300,
+   "checked": "2026-12-04T06:00:12Z"
   },
   "citing": {
    "ok": true,
-   "added": 28,
-   "checked": "2026-12-03T13:16:25Z"
+   "added": 29,
+   "checked": "2026-12-04T06:00:12Z"
   }
  },
  "counts": {
-  "candidates": 1443,
-  "kept": 182,
-  "citing": 42,
-  "new": 24
+  "candidates": 1444,
+  "kept": 183,
+  "citing": 43,
+  "new": 23
  },
  "papers": [
   {
@@ -111,7 +111,7 @@
     "Semantic Scholar",
     "Crossref"
    ],
-   "score": 94,
+   "score": 95,
    "similar_to": {
     "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
     "title": "Data driven analysis on the extreme wave statistics over an area",
@@ -131,7 +131,7 @@
    "first_seen": "2026-11-24",
    "in_press": false,
    "news_date": "2026-11-23",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Reviews AI phase-averaged wave modelling via the wave action balance equation",
     "Proposes taxonomy of four paradigms by propagation and source-term treatment"
@@ -838,10 +838,10 @@
    "id": "89e60d6e508e",
    "title": "Stochastic Transport and Wave Interactions for Multiscale Surface Gravity Waves: Part II: Kinetic Theory and Ocean-Wave Applications",
    "authors": [
-    "E. Mémin",
-    "B. Chapron",
-    "A. Debussche",
-    "L Marié"
+    "Étienne Mémin",
+    "Bertrand Chapron",
+    "Arnaud Debussche",
+    "Louis Marié"
    ],
    "author_count": 4,
    "venue": "arXiv",
@@ -849,11 +849,10 @@
    "year": 2026,
    "abstract": "Building on the stochastic variational framework established in the companion paper, we investigate here the linearized stochastic water-wave system, consisting of a large-scale stochastic wave dynamics coupled to transport dynamics for the small-scale correlation modes. Within this framework, we develop, in the deep-water regime, a kinetic theory for surface gravity waves interacting with unresolved stochastic velocity fields. An energy analysis yields a wave-action kinetic equation exhibiting two distinct regimes: a diffusive scattering regime and a quartic interaction regime with structural similarities to Hasselmann--Zakharov theory. In the present framework, these effective quartic interactions arise through stochastic transport of unresolved fluctuations by the large-scale flow rather than through classical intrinsic resonant nonlinearity. Scaling laws are derived for the diffusion tensor and the effective growth rate, revealing a Miles-type production--dissipation mechanism. Using JONSWAP spectra, we then compare the strength of stochastic transport and classical Hasselmann interactions. For realistic oceanic values of unresolved velocity variance ($σ_u \\approx 0.1\\,\\mathrm{m\\,s^{-1}}$) and decorrelation time ($τ_c \\approx 10\\,\\mathrm{s}$), stochastic transport is found to compete with, and often exceed, classical four-wave interaction rates over broad spectral ranges. T",
    "url": "https://doi.org/10.48550/arxiv.2608.27105",
-   "pdf_url": "https://arxiv.org/pdf/2608.27105v1",
+   "pdf_url": "https://arxiv.org/pdf/2608.27105",
    "doi": "10.48550/arxiv.2608.27105",
-   "arxiv": "2608.27105",
+   "arxiv": null,
    "sources": [
-    "arXiv",
     "OpenAlex"
    ],
    "score": 74,
@@ -3001,7 +3000,7 @@
   },
   {
    "id": "1ae9b57e44fc",
-   "title": "Experimental and numerical simulations of near resonant 2D soliton interaction in shallow water",
+   "title": "Experimental and Numerical Simulations of Near Resonant 2D Soliton Interaction in Shallow Water",
    "authors": [
     "Thibault Leduque",
     "F. Couderc",
@@ -3016,7 +3015,7 @@
    "year": 2026,
    "abstract": "Experiments were carried out in {a} large wave basin ($27\\times 30$\\,m$^2$) to study the interactions of non-linear waves in shallow water (0.35\\,m deep). A stereoscopic technique was used to measure the waves accurately over a vast area ($180$\\,m$^2$). The numerical code {Tolosa-lct}, designed for simulating wave propagation in shallow water, reproduces the observations and extends the analysis for larger domains. The diffraction of oblique solitons is discussed. Mach interaction of two solitons occurs for some given incidence and amplitudes, producing a third soliton. A focus is made on the near resonant interaction of a soliton with a vertical wall. An example of a regular Mach interaction is shown, where a steady solution is achieved experimentally, with a maximum amplitude amplification of 3.2 at the wall.",
    "url": "https://doi.org/10.1007/s42286-026-00158-5",
-   "pdf_url": null,
+   "pdf_url": "https://www.researchsquare.com/article/rs-9741745/latest.pdf",
    "doi": "10.1007/s42286-026-00158-5",
    "arxiv": "2611.16520",
    "sources": [
@@ -3605,7 +3604,7 @@
    "first_seen": "2026-11-25",
    "in_press": false,
    "news_date": "2026-11-23",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Coupled wind–wave–current loading on monopile, Morison model, nine load cases",
     "Linear superposition underestimates stress amplitude by 7.6–23.1%, overestimates fatigue life ~19%",
@@ -4511,46 +4510,6 @@
     "Theory of capillary-gravity-acoustic triad resonance in laboratory basins",
     "Colliding wavepackets give bottom pressure of tens of Pascals"
    ]
-  },
-  {
-   "id": "1bb7f5dfd292",
-   "title": "Excitation regulation of ring-structured freak wave and two-bright-one-dark soliton compounds with partially nonlocal property",
-   "authors": [
-    "Rumeng Zhao",
-    "Lingwei Hu",
-    "Jinkun Wang",
-    "Jing Yang",
-    "Jitao Li"
-   ],
-   "author_count": 5,
-   "venue": "Chaos, Solitons & Fractals",
-   "date": "2026-11",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.chaos.2026.119083",
-   "pdf_url": null,
-   "doi": "10.1016/j.chaos.2026.119083",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 58,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
-    "title": "Preliminary investigation on statistical properties of extreme waves under unsteady wind",
-    "year": 2021
-   },
-   "matched": [
-    "freak wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Jinghua Wang",
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-11-01",
-   "is_new": false,
-   "bullets": null
   },
   {
    "id": "57928031734e",
@@ -6984,6 +6943,48 @@
    "bullets": null
   },
   {
+   "id": "f3f28db5343c",
+   "title": "Nonlinear resonance mechanisms and cross-order harmonic coupling of deep-water waves excited by a moving pressure field",
+   "authors": [
+    "Danshi Zhao",
+    "Shijun Liao"
+   ],
+   "author_count": 2,
+   "venue": "Physics of Fluids",
+   "date": "2026-09-01",
+   "year": 2026,
+   "abstract": "Within the framework of the homotopy analysis method, the method of directly defining inverse mapping is applied to investigate the strongly nonlinear resonance and cross-order harmonic coupling of deep-water waves excited by a moving pressure field. By directly defining new inverse operators, this analytical framework offers a practical way to handle the small-divisor difficulty encountered in traditional perturbation theories. It does not require the weak-nonlinearity assumption or the scale-separation procedure used in methods such as multiple scales. In the primary resonance region, the nonlinear dispersion of deep-water waves causes the forced-response branches to bend rightward and develop fold bifurcations. An empirical relation is obtained for the moderate-to-strong nonlinear regime to characterize cross-order coupling in the discrete spectrum. It suggests that the higher-order harmonics of the deviation velocity potential are strongly influenced by adjacent lower-order background-wave components, which act as an important source of parametric excitation through nonlinear steepening. This study elucidates the regularities of discrete spectra and the cross-order evolution mechanisms of deep-water forced waves under resonance modes.",
+   "url": "https://doi.org/10.1063/5.0340422",
+   "pdf_url": null,
+   "doi": "10.1063/5.0340422",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:mVmsd5A6BfQC",
+    "title": "An investigation of high-order harmonics in the pressure field around a vertical cylinder in steep wave conditions",
+    "year": 2024
+   },
+   "matched": [
+    "water wave",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-04",
+   "in_press": false,
+   "news_date": "2026-09-01",
+   "is_new": false,
+   "bullets": [
+    "Homotopy analysis studies resonant deep-water waves forced by moving pressure",
+    "Response branches bend rightward with fold bifurcations at primary resonance",
+    "Empirical relation links higher harmonics to adjacent lower-order components"
+   ]
+  },
+  {
    "id": "2bc8152f4575",
    "title": "UNIDE: Cross-PDE Learning for Noise-Robust Discovery of Governing Equations",
    "authors": [
@@ -7588,15 +7589,58 @@
    ]
   },
   {
+   "id": "a7ece8ca6872",
+   "title": "Directional wave energy capture by parabolic reflector assisted leeward inlet OWC breakwaters: A review-informed experimental and numerical assessment",
+   "authors": [
+    "Chen Peng",
+    "D. Ning",
+    "Han-Bao Chen",
+    "Yue-Hao He",
+    "Ming-Yan Wang",
+    "Kun Qian"
+   ],
+   "author_count": 6,
+   "venue": "Renewable & Sustainable Energy Reviews",
+   "date": "2027-02-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.rser.2026.117776",
+   "pdf_url": null,
+   "doi": "10.1016/j.rser.2026.117776",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 40,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy"
+   ],
+   "focus": "domain",
+   "cites": [
+    "dofRHEwAAAAJ:ns9cj8rnVeAC"
+   ],
+   "coauthor": null,
+   "first_seen": "2026-12-04",
+   "in_press": true,
+   "news_date": "2026-12-04",
+   "is_new": true,
+   "bullets": null
+  },
+  {
    "id": "b5d5b0f41d8c",
    "title": "Hypothesize, Evaluate, Refine: A Scientific Agent for PDE Discovery with Unknown Spatial Coefficient Fields",
    "authors": [
     "Yu-Jie Huang",
-    "Wenwu He",
+    "Wen-Wu He",
     "Zhuoxiao Lin",
     "Congcong Liu",
     "Dong Liang",
-    "Zhuo-xu Cui"
+    "Zhuo-Xu Cui"
    ],
    "author_count": 6,
    "venue": "arXiv.org",
