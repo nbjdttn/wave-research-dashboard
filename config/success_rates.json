@@ -312,6 +312,20 @@
    "basis": "Daiwa Foundation: 'around 14% of all applications were successful in the March 2026 round'; Small Grants and Awards together, usually 14–25%",
    "source": "https://dajf.org.uk/daiwa-foundation-small-grants-and-awards/faqs",
    "checked": "2026-11-29"
+  },
+  {
+   "key": "risenergy-ta",
+   "match": {
+    "ids": [
+     "scheme-risenergy-transnational-access"
+    ]
+   },
+   "rate": 68.4,
+   "text": "about 2 in 3",
+   "period": "call 4, 2026",
+   "basis": "RISEnergy transnational access: 26 projects selected from 38 proposals in call 4 (budget €1m)",
+   "source": "https://risenergy-project.eu/2026/07/23/risenergy-selects-33-transnational-research-projects-2-3-2/",
+   "checked": "2026-12-05"
   }
  ]
 }
