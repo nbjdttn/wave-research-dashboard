@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:55:44Z",
+ "generated_at": "2026-12-05T06:59:24Z",
  "counts": {
   "scanned": {
    "ukri_open": 126,
@@ -170,14 +170,14 @@
     "label": "typical per partnership",
     "max_gbp": 250000
    },
-   "sector": "industry",
    "odds": {
     "rate": 90,
     "text": "about 9 in 10",
     "period": "Innovate UK's figure, 2018",
     "basis": "Innovate UK Business Connect: 'around 90% are successful'; no counts given, and the page dates from June 2018",
     "source": "https://iuk-business-connect.org.uk/news/improve-business-competitiveness-through-knowledge-transfer-partnerships"
-   }
+   },
+   "sector": "industry"
   },
   {
    "id": "scheme-leverhulme-early-career-fellowships",
@@ -1039,14 +1039,14 @@
     "label": "max per fellowship, up to 4 yrs",
     "max_gbp": 168000
    },
-   "sector": "industry",
    "odds": {
     "rate": 24.3,
     "text": "about 1 in 4",
     "period": "2025/26",
     "basis": "Royal Society Industry Fellowships, 9 offers of 37 eligible applications (2024/25: 8 of 32)",
     "source": "https://royalsociety.org/grants/industry-fellowships/"
-   }
+   },
+   "sector": "industry"
   },
   {
    "id": "scheme-daiwa-foundation-awards-small-grants",
@@ -1337,14 +1337,14 @@
     "label": "your pay while seconded",
     "max_gbp": 0
    },
-   "sector": "industry",
    "odds": {
     "rate": 14.0,
     "text": "about 1 in 7",
     "period": "2025/26",
     "basis": "Royal Society Short Industry Fellowships, 7 offers of 50 eligible applications (2024/25: 9 of 34)",
     "source": "https://royalsociety.org/grants/short-industry-fellowships/"
-   }
+   },
+   "sector": "industry"
   },
   {
    "id": "scheme-msca-postdoctoral-fellowships",
@@ -3977,14 +3977,14 @@
     "max_gbp": 35000,
     "pot": "£2.5m"
    },
-   "sector": "industry",
    "odds": {
     "rate": 90,
     "text": "about 9 in 10",
     "period": "Innovate UK's figure, 2018",
     "basis": "Innovate UK Business Connect: 'around 90% are successful'; no counts given, and the page dates from June 2018",
     "source": "https://iuk-business-connect.org.uk/news/improve-business-competitiveness-through-knowledge-transfer-partnerships"
-   }
+   },
+   "sector": "industry"
   },
   {
    "id": "scheme-british-council-ispf-research-collaborations",
@@ -5788,30 +5788,30 @@
   "ukri": {
    "ok": true,
    "count": 126,
-   "checked": "2026-12-05T06:55:44Z",
-   "last_success": "2026-12-05T06:55:44Z"
+   "checked": "2026-12-05T06:59:24Z",
+   "last_success": "2026-12-05T06:59:24Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-05T06:55:44Z",
-   "last_success": "2026-12-05T06:55:44Z"
+   "checked": "2026-12-05T06:59:24Z",
+   "last_success": "2026-12-05T06:59:24Z"
   },
   "eu": {
    "ok": true,
    "count": 108,
-   "checked": "2026-12-05T06:55:44Z",
-   "last_success": "2026-12-05T06:55:44Z"
+   "checked": "2026-12-05T06:59:24Z",
+   "last_success": "2026-12-05T06:59:24Z"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-05T06:55:44Z"
+   "checked": "2026-12-05T06:59:24Z"
   }
  },
  "ai": {
   "enabled": false,
-  "key_present": false,
+  "key_present": true,
   "mode": "hand",
   "model": "claude-opus-5-5",
   "calls_this_run": 0,
