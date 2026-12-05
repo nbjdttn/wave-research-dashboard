@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-04T06:00:20Z",
+ "generated_at": "2026-12-05T06:50:18Z",
  "counts": {
   "scanned": {
-   "ukri_open": 124,
+   "ukri_open": 126,
    "ukri_past": 539,
    "eu": 108,
    "schemes": 38
   },
-  "screened": 490,
-  "read": 81,
-  "selected": 35,
+  "screened": 492,
+  "read": 82,
+  "selected": 36,
   "filtered": 44,
   "awaiting_review": 0,
   "by_bucket": {
    "deadline": 10,
-   "rolling": 12,
+   "rolling": 13,
    "prepare": 13
   }
  },
@@ -794,25 +794,25 @@
    "history": [],
    "last_round": null,
    "analysis": {
-    "summary": "A single Horizon Europe Innovation Action of about €43 million to develop, validate and demonstrate wave and tidal energy technology, covering survival in harsh seas, moorings, foundations, condition monitoring and the use of AI. It opens on 3 December 2026 and closes on 31 March 2027; you would join as a partner rather than lead.",
+    "summary": "One €43m Horizon Innovation Action to develop and demonstrate survivable wave and tidal energy systems, run by a single consortium.",
     "topic_fit": {
      "verdict": "core",
-     "notes": "Squarely your field: wave and tidal energy systems that survive a harsh ocean environment, with moorings, foundations, test-tank validation and AI in technology development all named in scope."
+     "notes": "Wave and tidal energy survival, moorings, foundations and testing are squarely your field."
     },
     "career_stage": {
      "verdict": "not_applicable",
-     "notes": "A €43 million multi-country demonstration programme needs an established coordinator, so you could not lead it. The realistic role is partner, contributing wave-loading and survivability modelling, tank testing or machine-learning methods."
+     "notes": "Needs an established coordinator; your realistic role is a funded partner."
     },
     "eligibility": {
      "verdict": "likely",
-     "notes": "The brief sets no restriction beyond the standard Horizon Europe country rules, under which UK universities can take part and be funded because the UK is an associated country. Confirm in General Annex B and with Manchester's research office."
+     "notes": "UK universities take part as an associated country; confirm with your research office."
     },
     "fit_score": 72,
     "fit_label": "strong",
-    "why_fit": "The topic is your own field, and partner roles in consortia that need ocean and fluids expertise are something you asked for. If you miss the consortium, the winning project must run its own funding calls for third parties, including universities, with up to €800,000 per third party for projects of about 12-18 months.",
-    "concerns": "Only one grant is expected, so everything depends on being in the winning consortium, and bids of this size are usually assembled well before the call opens. The core consortium must deliver at least three distinct demonstration activities up to TRL 7, each with a convincing route to permits and financial close, so partners are chosen for what they add to those.",
+    "why_fit": "Core topic, and partner roles needing ocean and fluids expertise are what you asked for.",
+    "concerns": "Only one grant, so everything depends on joining the consortium likely to win.",
     "recommend": true,
-    "recommend_reason": "Core topic and a partner role you want, with a fall-back through the project's later third-party calls; worth a few weeks of effort if you can get into a credible consortium quickly.",
+    "recommend_reason": "Core topic and a wanted partner role; worth a few weeks if a credible consortium has room.",
     "focus": "domain",
     "themes": [
      "ocean",
@@ -823,55 +823,54 @@
     "opportunity_type": "innovation",
     "role": "partner",
     "round": {
-     "status": "upcoming",
+     "status": "open",
      "opens": "2026-12-03",
      "closes": "2027-03-31",
      "closes_time": null,
      "stage": "Full proposal (single stage)",
      "other_dates": [],
-     "notes": "Horizon Europe Innovation Action in the Cluster 5 'Batteries and Energy' call; one grant is expected. The brief gives no closing time, so check the Funding and Tenders Portal."
+     "notes": "Opened 3 December; closing time not given in the listing, so check the Funding and Tenders Portal."
     },
     "award_summary": {
-     "amount": "About €43 million EU contribution for the single consortium; grants it passes on to third parties are capped at €800,000 per third party",
+     "amount": "About €43m EU contribution for one consortium",
      "duration": null
     },
     "requirements": [
      {
       "item": "A place in a consortium",
-      "detail": "Only one grant is expected; find out who is coordinating a bid and offer a defined contribution before partner lists close"
+      "detail": "One grant expected; approach coordinators before partner lists close"
      },
      {
-      "item": "One-page statement of what you bring",
-      "detail": "For example survivability and wave-loading modelling, tank testing or AI methods, mapped to the breakthrough, validation or demonstration challenge"
+      "item": "One-page offer of contribution",
+      "detail": "Wave loading, survivability modelling, tank testing or AI methods"
      },
      {
       "item": "Your tasks in the work plan",
-      "detail": "Text for the coordinator on your tasks, deliverables and effort; the whole proposal is limited to 60 pages for this topic"
+      "detail": "Tasks, deliverables and effort for the coordinator's proposal"
      },
      {
       "item": "Partner profile and key staff",
-      "detail": "Organisation description, relevant projects and facilities for the application form; typical — confirm in the guidance"
+      "detail": "Typical — confirm in the guidance"
      },
      {
-      "item": "Budget for Manchester's share",
-      "detail": "Staff effort and costs agreed with the coordinator and your research office; typical — confirm in the guidance"
+      "item": "Budget for your share",
+      "detail": "Agreed with coordinator and research office; typical — confirm in the guidance"
      },
      {
-      "item": "Institutional registration and sign-off",
-      "detail": "Manchester's research office approves participation and costs; typical — confirm in the guidance"
+      "item": "Institutional sign-off",
+      "detail": "Research office approval; typical — confirm in the guidance"
      }
     ],
     "effort": {
      "level": "moderate",
-     "prep_time": "2-3 weeks of your time",
+     "prep_time": "2-3 weeks part-time",
      "person_days": "6-10",
      "drivers": [
-      "2-3 weeks of your time, spread over the 4 months to the deadline",
-      "Getting into the one consortium likely to win",
-      "Agreeing your tasks and budget with the coordinator",
-      "Fitting the coordinator's schedule for a 60-page proposal"
+      "Finding a consortium with room",
+      "Agreeing tasks and budget",
+      "Coordinator's proposal schedule"
      ],
-     "start_by": "2026-12-01"
+     "start_by": "2027-02-15"
     },
     "recurrence": {
      "cadence": "one_off",
@@ -880,23 +879,23 @@
      "next_expected_open": null,
      "next_expected_close": null,
      "is_estimate": false,
-     "evidence": "A single topic in the Horizon Europe 2026-2027 work programme with one deadline. The funded project is required to run its own later calls for third parties, but their dates are not given."
+     "evidence": "A single topic in the 2026-27 work programme with one deadline."
     },
     "next_steps": [
-     "Ask this week who is building a bid: senior colleagues at Manchester working on offshore renewables, your European collaborators and the university's EU funding team.",
-     "Send likely coordinators a one-page offer of what your group would contribute.",
-     "If no consortium has room, keep the topic on file and watch for the winning project's third-party funding calls."
+     "Ask colleagues and EU contacts this week who is coordinating a bid.",
+     "Send likely coordinators a one-page offer of your contribution.",
+     "If no consortium has room, watch for the winner's third-party calls."
     ]
    },
    "analysed": {
-    "model": "claude (build-time review)",
-    "at": "2026-11-22",
+    "model": "claude (by hand)",
+    "at": "2026-12-04",
     "seeded": true
    },
    "is_new": false,
    "money": {
     "headline": "€43m",
-    "label": "one consortium, total",
+    "label": "",
     "max_gbp": 36550000
    },
    "odds": {
@@ -2206,6 +2205,143 @@
    "money": {
     "headline": "",
     "label": "not stated, varies by topic",
+    "max_gbp": 0
+   }
+  },
+  {
+   "id": "ukri-122216",
+   "source": "ukri",
+   "title": "EPSRC network grant: Nov 2023: responsive mode",
+   "funder": "EPSRC",
+   "url": "https://www.ukri.org/opportunity/epsrc-network-grant-nov-2023-responsive-mode/",
+   "published": "2023-11-13",
+   "first_seen": "2026-11-22",
+   "status": "rolling",
+   "bucket": "rolling",
+   "opens": "2023-11-13T09:00:00",
+   "closes": null,
+   "closes_note": "Open - no closing date",
+   "award": {},
+   "eu": null,
+   "history": [],
+   "last_round": null,
+   "analysis": {
+    "summary": "EPSRC responsive-mode grant covering costs to build a new interdisciplinary research network (no research costs), at 80% FEC, up to three years.",
+    "topic_fit": {
+     "verdict": "open_call",
+     "notes": "Any EPSRC-remit topic; a network on wave extremes, offshore wind loads or scientific ML fits."
+    },
+    "career_stage": {
+     "verdict": "suitable",
+     "notes": "Open to any eligible PI; early-career academics can credibly lead a focused, new network."
+    },
+    "eligibility": {
+     "verdict": "eligible",
+     "notes": "Permanent lecturer at an eligible UK university meets standard EPSRC rules."
+    },
+    "fit_score": 72,
+    "fit_label": "strong",
+    "why_fit": "Lets you convene a UK wave/offshore-energy/ML community with industry, seeding future consortium bids.",
+    "concerns": "The opportunity dates from Nov 2023 and may be superseded; it funds no research.",
+    "recommend": true,
+    "recommend_reason": "Open topic, realistic for you, no deadline, and builds the leadership profile for larger bids.",
+    "focus": "open",
+    "themes": [
+     "ocean",
+     "offshore-energy",
+     "ai-for-science",
+     "industry",
+     "any-discipline"
+    ],
+    "opportunity_type": "network",
+    "role": "lead",
+    "round": {
+     "status": "rolling",
+     "opens": "2023-11-13",
+     "closes": null,
+     "closes_time": null,
+     "stage": "Full application",
+     "other_dates": [],
+     "notes": "Applications are batched for roughly quarterly panels; check that this Nov 2023 listing is still current."
+    },
+    "award_summary": {
+     "amount": "No limit; 80% FEC",
+     "duration": "Up to 3 years"
+    },
+    "requirements": [
+     {
+      "item": "Funding Service account and core team",
+      "detail": "Normally no more than one project co-lead"
+     },
+     {
+      "item": "Plain-English summary",
+      "detail": "Maximum 550 words"
+     },
+     {
+      "item": "Thematic area alignment",
+      "detail": "One letter selected from themes A–J"
+     },
+     {
+      "item": "Vision and approach document",
+      "detail": "Six A4 sides, 11pt Arial, 2cm margins"
+     },
+     {
+      "item": "Applicant and team capability",
+      "detail": "Maximum 1,500 words"
+     },
+     {
+      "item": "Added value statement",
+      "detail": "Maximum 500 words"
+     },
+     {
+      "item": "Partner contributions and letters",
+      "detail": "Single PDF of letters or emails of support"
+     },
+     {
+      "item": "Resources and cost justification",
+      "detail": "Maximum 1,000 words plus costs table"
+     },
+     {
+      "item": "Research office check and submission",
+      "detail": "Submitted by the research office; allow internal lead time"
+     }
+    ],
+    "effort": {
+     "level": "heavy",
+     "prep_time": "4-6 weeks part-time",
+     "person_days": "15-25",
+     "drivers": [
+      "Recruiting network members and partners",
+      "Six-page vision and approach",
+      "Industry letters of support",
+      "Full costing via research office"
+     ],
+     "start_by": null
+    },
+    "recurrence": {
+     "cadence": "rolling",
+     "typical_open_month": null,
+     "typical_close_month": null,
+     "next_expected_open": null,
+     "next_expected_close": null,
+     "is_estimate": false,
+     "evidence": "Responsive mode has no closing dates; applications are batched for quarterly panels."
+    },
+    "next_steps": [
+     "Email EPSRC to confirm this network opportunity is still the live route.",
+     "Sketch a network theme, such as ML for extreme waves and offshore loads.",
+     "Line up 3-5 industry and SME partners for letters of support."
+    ]
+   },
+   "analysed": {
+    "model": "claude-opus-5-5",
+    "at": "2026-11-25",
+    "seeded": false
+   },
+   "is_new": false,
+   "money": {
+    "headline": "No limit",
+    "label": "no cap, 80% FEC",
     "max_gbp": 0
    }
   },
@@ -5527,26 +5663,26 @@
  "sources": {
   "ukri": {
    "ok": true,
-   "count": 124,
-   "checked": "2026-12-04T06:00:20Z",
-   "last_success": "2026-12-04T06:00:20Z"
+   "count": 126,
+   "checked": "2026-12-05T06:50:18Z",
+   "last_success": "2026-12-05T06:50:18Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-04T06:00:20Z",
-   "last_success": "2026-12-04T06:00:20Z"
+   "checked": "2026-12-05T06:50:18Z",
+   "last_success": "2026-12-05T06:50:18Z"
   },
   "eu": {
    "ok": true,
    "count": 108,
-   "checked": "2026-12-04T06:00:20Z",
-   "last_success": "2026-12-04T06:00:20Z"
+   "checked": "2026-12-05T06:50:18Z",
+   "last_success": "2026-12-05T06:50:18Z"
   },
   "schemes": {
    "ok": true,
    "count": 38,
-   "checked": "2026-12-04T06:00:20Z"
+   "checked": "2026-12-05T06:50:18Z"
   }
  },
  "ai": {
