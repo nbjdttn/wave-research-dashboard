@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T06:59:24Z",
+ "generated_at": "2026-12-05T14:22:49Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 116
+  "with_bullets": 114
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-05T06:57:22Z"
+   "checked": "2026-12-05T14:19:57Z"
   },
   "arxiv": {
    "ok": true,
    "added": 385,
-   "checked": "2026-12-05T06:58:40Z"
+   "checked": "2026-12-05T14:21:23Z"
   },
   "crossref": {
    "ok": true,
    "added": 434,
-   "checked": "2026-12-05T06:59:16Z"
+   "checked": "2026-12-05T14:22:38Z"
   },
   "openalex": {
    "ok": true,
-   "added": 301,
-   "checked": "2026-12-05T06:59:19Z"
+   "added": 299,
+   "checked": "2026-12-05T14:22:43Z"
   },
   "citing": {
    "ok": true,
    "added": 29,
-   "checked": "2026-12-05T06:59:19Z"
+   "checked": "2026-12-05T14:22:43Z"
   }
  },
  "counts": {
-  "candidates": 1447,
+  "candidates": 1445,
   "kept": 183,
   "citing": 43,
-  "new": 25
+  "new": 28
  },
  "papers": [
   {
@@ -836,54 +836,6 @@
    "bullets": null
   },
   {
-   "id": "89e60d6e508e",
-   "title": "Stochastic Transport and Wave Interactions for Multiscale Surface Gravity Waves: Part II: Kinetic Theory and Ocean-Wave Applications",
-   "authors": [
-    "Étienne Mémin",
-    "Bertrand Chapron",
-    "Arnaud Debussche",
-    "Louis Marié"
-   ],
-   "author_count": 4,
-   "venue": "arXiv",
-   "date": "2026-08-27",
-   "year": 2026,
-   "abstract": "Building on the stochastic variational framework established in the companion paper, we investigate here the linearized stochastic water-wave system, consisting of a large-scale stochastic wave dynamics coupled to transport dynamics for the small-scale correlation modes. Within this framework, we develop, in the deep-water regime, a kinetic theory for surface gravity waves interacting with unresolved stochastic velocity fields. An energy analysis yields a wave-action kinetic equation exhibiting two distinct regimes: a diffusive scattering regime and a quartic interaction regime with structural similarities to Hasselmann--Zakharov theory. In the present framework, these effective quartic interactions arise through stochastic transport of unresolved fluctuations by the large-scale flow rather than through classical intrinsic resonant nonlinearity. Scaling laws are derived for the diffusion tensor and the effective growth rate, revealing a Miles-type production--dissipation mechanism. Using JONSWAP spectra, we then compare the strength of stochastic transport and classical Hasselmann interactions. For realistic oceanic values of unresolved velocity variance ($σ_u \\approx 0.1\\,\\mathrm{m\\,s^{-1}}$) and decorrelation time ($τ_c \\approx 10\\,\\mathrm{s}$), stochastic transport is found to compete with, and often exceed, classical four-wave interaction rates over broad spectral ranges. T",
-   "url": "https://doi.org/10.48550/arxiv.2608.27105",
-   "pdf_url": "https://arxiv.org/pdf/2608.27105",
-   "doi": "10.48550/arxiv.2608.27105",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 74,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:hMod-77fHWUC",
-    "title": "Machine learning approximations for fast and accurate prediction of nonlinear four‐wave interactions in spectral wave models",
-    "year": 2026
-   },
-   "matched": [
-    "four-wave interaction",
-    "kinetic equation",
-    "hasselmann",
-    "wave action",
-    "source term",
-    "water wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": false,
-   "news_date": "2026-08-27",
-   "is_new": false,
-   "bullets": [
-    "Kinetic theory for deep-water waves interacting with unresolved stochastic velocities",
-    "Yields diffusive scattering and Hasselmann-like quartic interaction regimes",
-    "With σu ≈ 0.1 m/s, stochastic transport often exceeds four-wave rates"
-   ]
-  },
-  {
    "id": "ec3db545f3ff",
    "title": "Experimental and numerical investigation of wave loads on a vertical cylinder over complex topography",
    "authors": [
@@ -1585,6 +1537,52 @@
    "bullets": null
   },
   {
+   "id": "50079665412a",
+   "title": "Study on the combined effects of offshore wind turbine rocking and wave action on transient seabed response near monopile",
+   "authors": [
+    "Haiyang Cheng",
+    "Bingchen Liang",
+    "Shaopeng Zhang",
+    "Wangcheng Zhang",
+    "Hong Zhang",
+    "Xingsen Guo",
+    "Xiaolei Liu"
+   ],
+   "author_count": 7,
+   "venue": "Applied Ocean Research",
+   "date": "2026-09-12",
+   "year": 2026,
+   "abstract": "Offshore wind turbines are frequently subjected to various forms of dynamic cyclic loading throughout their service life, often resulting in pronounced rocking responses of the monopile foundation. To better understand the implications of monopile rocking on seabed stability, this study conducted a series of wave flume experiments to examine excess pore pressure distribution characteristics around a simplified rocking monopile subjected to combined cyclic loading and wave action. A frequency-domain wave energy analysis was employed to investigate the attenuation mechanisms of wave-induced energy propagation within the seabed. Furthermore, a coupled wave-rocking pile-seabed numerical model was developed to simulate the oscillatory response of the surrounding seabed and the evolution of transient liquefaction depth under wave-induced monopile rocking at representative time intervals. Results demonstrate that the use of a fixed monopile model substantially underestimates the liquefaction depth around the foundation. Furthermore, four characteristic alternating-phase scenarios between wave crests/troughs and pile displacement peaks were analyzed to capture phase-dependent stress concentration and liquefaction patterns. The pile-soil interaction significantly modifies the high-frequency energy components of pore pressure fluctuations and alters the seabed natural filtering behavior.",
+   "url": "https://doi.org/10.1016/j.apor.2026.105248",
+   "pdf_url": "https://doi.org/10.1016/j.apor.2026.105248",
+   "doi": "10.1016/j.apor.2026.105248",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 70,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "wave action",
+    "monopile",
+    "offshore wind",
+    "wave energy",
+    "wave crest"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Xinyu Liu",
+   "first_seen": "2026-12-05",
+   "in_press": false,
+   "news_date": "2026-09-12",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "ddc7dc02f1fd",
    "title": "Simulation of Breaking Waves in OpenFOAM: Numerical Assessment Using Stokes Wave Initial Conditions",
    "authors": [
@@ -2273,6 +2271,50 @@
     "Plate significantly reduces wave forces and run-up on the cylinder",
     "Tuning plate flexibility and damping controls the degree of protection"
    ]
+  },
+  {
+   "id": "a12b56e8ed8f",
+   "title": "Surrogate modelling of coupled wind, wave, and current loads on monopile offshore wind turbines",
+   "authors": [
+    "Ali Kareem Hilo",
+    "Félix Nieto",
+    "Byoung-Kwon Ahn",
+    "Antonio J. Alvarez",
+    "Hrvoje Kozmar",
+    "Gabriel Barajas",
+    "Javier L. Lara"
+   ],
+   "author_count": 7,
+   "venue": "Ocean Engineering",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129806",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129806",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 67,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "monopile",
+    "offshore wind",
+    "wind wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-05",
+   "in_press": true,
+   "news_date": "2026-12-05",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "8133503c3b18",
@@ -3136,47 +3178,6 @@
    ]
   },
   {
-   "id": "60c4b9952d7f",
-   "title": "Multi-scale dynamic wake modeling and prediction of floating offshore wind turbine wakes via physics-informed neural networks and Fourier neural operators",
-   "authors": [
-    "Guodan Dong",
-    "Jianhua Qin",
-    "Chang Xu"
-   ],
-   "author_count": 3,
-   "venue": "Energy",
-   "date": "2026-11-19",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.energy.2026.143093",
-   "pdf_url": "https://arxiv.org/pdf/2604.23937",
-   "doi": "10.1016/j.energy.2026.143093",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 63,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "offshore wind",
-    "floating offshore wind",
-    "physics-informed",
-    "neural operator"
-   ],
-   "focus": "domain_ai",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": false,
-   "news_date": "2026-11-19",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "6eeb4bc57b5e",
    "title": "Phase-resolved modeling of vegetation-induced wave attenuation with NH-PINN: A physics-informed neural network constrained by non-hydrostatic wave equations",
    "authors": [
@@ -3344,6 +3345,54 @@
     "Meshless radial basis function solver for fully nonlinear Boussinesq equations",
     "Matches analytical, experimental and potential-flow benchmarks, including solitary wave shoaling"
    ]
+  },
+  {
+   "id": "8833102da065",
+   "title": "Wave Breaking Probability in Directional Seas",
+   "authors": [
+    "James N. Steer",
+    "Ton S. van den Bremer",
+    "Thomas A. A. Adcock",
+    "Samuel Draycott",
+    "Frédéric Dias",
+    "Yaokun Zheng",
+    "Zhiliang Lin",
+    "Wenhua Zhao"
+   ],
+   "author_count": 9,
+   "venue": "Geophysical Research Letters",
+   "date": "2026-12-04",
+   "year": 2026,
+   "abstract": "Estimating the probability of deep‐water wave breaking is important for several geophysical applications, including wave forecasting and air‐sea exchange. Motivated by recent findings on the effect the directional distribution of waves has on breaking onset, we examine the effect of directionality on breaking probability. We propose a slope‐limited model of breaking probability that accommodates directionality and compare it with novel experiments. The model requires a maximum cut‐off frequency to avoid divergence for most spectral shapes. We demonstrate a strong correlation between the breaking probability predicted by our model and those measured experimentally, with a substantial improvement in explanatory power when directionality is included ( vs. ). We show that, in strongly directional sea states, the probability of wave breaking is significantly lower but the slope (and thus height) of breaking waves increases.",
+   "url": "https://doi.org/10.1029/2026gl124304",
+   "pdf_url": "https://doi.org/10.1029/2026gl124304",
+   "doi": "10.1029/2026gl124304",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 62,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:-f6ydRqryjwC",
+    "title": "On the probability and averaged shape of extreme water waves",
+    "year": 2020
+   },
+   "matched": [
+    "wave breaking",
+    "breaking wave",
+    "water wave",
+    "sea state",
+    "wave forecasting",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Ton van den Bremer",
+   "first_seen": "2026-12-05",
+   "in_press": false,
+   "news_date": "2026-12-04",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "b9ce18f62b69",
@@ -3661,12 +3710,12 @@
     "Mora Joseph",
     "Douvagaï Douvagaï",
     "Abikoa Brigitte",
+    "Mustafa İnç",
     "Siti S. Abas",
     "Ahmad Shafee",
-    "Serge Y. Doka",
-    "Kofané Timoléon Crépin"
+    "Serge Y. Doka"
    ],
-   "author_count": 8,
+   "author_count": 9,
    "venue": "Wave Motion",
    "date": "2026-09-07",
    "year": 2026,
@@ -4212,6 +4261,43 @@
     "Opposing current raised measured wave height 12.7% and sharpened crests",
     "Stress ranges rose 66% at the pile-leg base, 41% on the main leg"
    ]
+  },
+  {
+   "id": "bf5fe42085f8",
+   "title": "Scale‑Aware and Hybrid Wind Models for Extreme Ocean Wave Modelling",
+   "authors": [
+    "Hafeez O. Oladejo"
+   ],
+   "author_count": 1,
+   "venue": "Research Square",
+   "date": "2026-12-04",
+   "year": 2026,
+   "abstract": "Extreme sea-states remain challenging to model because numerical atmospheric and coupled systems often under-resolve the rapidly evolving, highly asymmetric wind structure surrounding a hurricane’s inner core. Parametric wind models and hybrid systems that blend parametric fields with background reanalysis offer a promising alternative, providing near-core accuracy without the computational cost of full-physics models. This study develops a next-generation hybrid wind framework and evaluates its performance across ten Gulf of Mexico hurricanes (2020–2024) using WAVEWATCH III and multi-platform wind and wave observations. We systematically assess blending strategies used to construct hybrid winds, comparing fixed-radius transitions with a scale-aware formulation tied to storm size and compactness. Constant or extended blending radii (2–3° latitude, 4–7 maximum-wind-radius) overextend the inner-core wind envelope, producing early wind intensification (3–8hrs), delayed decay (2–4 hrs), and large positive wind biases (0–20 + ms⁻¹). These distortions propagate into the wave field, inflating 2D spectral energy by factors of 2–10, shifting dominant frequencies downward by 0.05–0.08 Hz, broadening dominant energetic directional spread (0-180°), and generating substantial 1D spectral errors including 3–5 + m significant-wave-height (H s) biases and multi-second peak-period offsets. The ",
+   "url": "https://doi.org/10.21203/rs.3.rs-11965076/v1",
+   "pdf_url": "https://www.researchsquare.com/article/rs-11965076/v1.pdf?c=1796379354000",
+   "doi": "10.21203/rs.3.rs-11965076/v1",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 59,
+   "similar_to": null,
+   "matched": [
+    "wavewatch",
+    "extreme wave",
+    "ocean wave",
+    "sea state",
+    "wave field",
+    "wave height"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-05",
+   "in_press": false,
+   "news_date": "2026-12-04",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "1a8f458d17ed",
@@ -5556,51 +5642,6 @@
    "news_date": "2026-10-01",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "8f25790c4441",
-   "title": "Efficiency estimation of oscillating water column wave energy device accounting for multi-parameter coupling effects",
-   "authors": [
-    "Ming Qu",
-    "Xingxian Bao",
-    "Huihui Sun",
-    "Xiantao Zhang",
-    "Gregório Iglesias"
-   ],
-   "author_count": 5,
-   "venue": "Journal of Ocean Engineering and Science",
-   "date": "2026-11-01",
-   "year": 2026,
-   "abstract": "The development of Oscillating Water Column (OWC) devices is hindered by a critical gap in understanding: the neglect of coupling effects between key parameters in the estimation of energy conversion efficiency. This study introduces a novel experimental framework to address this issue. Through a comprehensive campaign of laboratory tests encompassing 345 operational conditions, the influence of several key parameters is investigated: Power-Take-Off (PTO) damping, chamber geometry and wave characteristics. For the first time, a method is developed for estimating the efficiency ( ξ ) under irregular waves that explicitly accounts for complex parameter interactions. The results unequivocally reveal strong coupling effects. For instance, the influence of the internal water depth is amplified with a greater chamber length, and the impact of the front wall draft diminishes as the relative wavelength increases. Crucially, it is found that neglecting these coupling effects leads to significant errors (of up to 58%) in estimating the efficiency. The proposed method achieves excellent accuracy (R 2 =0.96) in predicting efficiency across complex parameter variations. Advancing beyond the conventional, isolated analysis towards a coupled perspective, this research establishes a validated framework for the selection of the optimal parameter space for OWC devices.",
-   "url": "https://doi.org/10.1016/j.joes.2026.100786",
-   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S246801332600197X/pdf",
-   "doi": "10.1016/j.joes.2026.100786",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 55,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "irregular wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": false,
-   "news_date": "2026-11-01",
-   "is_new": false,
-   "bullets": [
-    "Lab tests over 345 conditions on oscillating water column efficiency",
-    "Ignoring parameter coupling causes efficiency errors up to 58%",
-    "New coupled method predicts efficiency with R² of 0.96"
-   ]
   },
   {
    "id": "dba4863ee7a0",
@@ -6949,48 +6990,6 @@
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-03",
-   "in_press": false,
-   "news_date": "2026-09-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "7072ecb0fd97",
-   "title": "Long-period wave energy conversion of a Helmholtz resonance breakwater-wave energy converter hybrid system",
-   "authors": [
-    "Fukai Song",
-    "Yong Cheng",
-    "Deshuang Yu",
-    "Saishuai Dai",
-    "Zhiming Yuan",
-    "Atilla Incecik",
-    "Gang Wang"
-   ],
-   "author_count": 7,
-   "venue": "Ocean Engineering",
-   "date": "2026-09",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.127266",
-   "pdf_url": null,
-   "doi": "10.1016/j.oceaneng.2026.127266",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 52,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Saishuai Dai",
    "first_seen": "2026-12-03",
    "in_press": false,
    "news_date": "2026-09-01",
