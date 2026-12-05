@@ -302,6 +302,18 @@ water_venues = ["ocean", "coastal", "marine", "offshore", "maritime", "ship", "n
 "chorus"             = 1.5
 "metamaterial"       = 1.5
 "phononic"           = 1.5
+# rogue waves and PINNs from other fields: cold atoms, circuits, optics models, acoustics, hydrology
+"atomic"             = 1.5
+"electrical transmission" = 1.5
+"transmission network" = 1.2
+"gerdjikov"          = 1.5
+"spectroscopic"      = 1.5
+"spectroscopy"       = 1.5
+"ultrasound"         = 1.5
+"microbubble"        = 1.2
+"bubbly liquid"      = 1.2
+"urban runoff"       = 1.5
+"pollution"          = 1.0
 
 [interests.context]         # signs that a paper is about water: without one (or a water journal), wave phrases count for nothing
 "ocean"            = 1
