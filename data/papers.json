@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 114
+  "with_bullets": 116
  },
  "window_days": 120,
  "new_days": 10,
@@ -660,7 +660,10 @@
    "in_press": false,
    "news_date": "2026-11-03",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Water-wave equations derived stochastically under the location-uncertainty principle",
+    "Stochastic Saint-Venant, Boussinesq and Serre–Green–Naghdi models break wave symmetry numerically"
+   ]
   },
   {
    "id": "26d4807f44f5",
@@ -4204,7 +4207,11 @@
    "in_press": false,
    "news_date": "2026-12-02",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "1:100 jacket foundation for a 16 MW turbine tested in a wave–current flume",
+    "Opposing current raised measured wave height 12.7% and sharpened crests",
+    "Stress ranges rose 66% at the pile-leg base, 41% on the main leg"
+   ]
   },
   {
    "id": "1a8f458d17ed",

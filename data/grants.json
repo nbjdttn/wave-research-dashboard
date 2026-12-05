@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:54:03Z",
+ "generated_at": "2026-12-05T06:55:44Z",
  "counts": {
   "scanned": {
    "ukri_open": 126,
@@ -9,13 +9,13 @@
   },
   "screened": 492,
   "read": 83,
-  "selected": 36,
+  "selected": 37,
   "filtered": 44,
-  "awaiting_review": 1,
+  "awaiting_review": 0,
   "by_bucket": {
    "deadline": 10,
    "rolling": 13,
-   "prepare": 13
+   "prepare": 14
   }
  },
  "opportunities": [
@@ -170,14 +170,14 @@
     "label": "typical per partnership",
     "max_gbp": 250000
    },
+   "sector": "industry",
    "odds": {
     "rate": 90,
     "text": "about 9 in 10",
     "period": "Innovate UK's figure, 2018",
     "basis": "Innovate UK Business Connect: 'around 90% are successful'; no counts given, and the page dates from June 2018",
     "source": "https://iuk-business-connect.org.uk/news/improve-business-competitiveness-through-knowledge-transfer-partnerships"
-   },
-   "sector": "industry"
+   }
   },
   {
    "id": "scheme-leverhulme-early-career-fellowships",
@@ -895,7 +895,7 @@
    "is_new": false,
    "money": {
     "headline": "€43m",
-    "label": "",
+    "label": "one grant, whole consortium",
     "max_gbp": 36550000
    },
    "odds": {
@@ -1039,14 +1039,14 @@
     "label": "max per fellowship, up to 4 yrs",
     "max_gbp": 168000
    },
+   "sector": "industry",
    "odds": {
     "rate": 24.3,
     "text": "about 1 in 4",
     "period": "2025/26",
     "basis": "Royal Society Industry Fellowships, 9 offers of 37 eligible applications (2024/25: 8 of 32)",
     "source": "https://royalsociety.org/grants/industry-fellowships/"
-   },
-   "sector": "industry"
+   }
   },
   {
    "id": "scheme-daiwa-foundation-awards-small-grants",
@@ -1337,14 +1337,14 @@
     "label": "your pay while seconded",
     "max_gbp": 0
    },
+   "sector": "industry",
    "odds": {
     "rate": 14.0,
     "text": "about 1 in 7",
     "period": "2025/26",
     "basis": "Royal Society Short Industry Fellowships, 7 offers of 50 eligible applications (2024/25: 9 of 34)",
     "source": "https://royalsociety.org/grants/short-industry-fellowships/"
-   },
-   "sector": "industry"
+   }
   },
   {
    "id": "scheme-msca-postdoctoral-fellowships",
@@ -3273,6 +3273,130 @@
    }
   },
   {
+   "id": "scheme-risenergy-transnational-access",
+   "source": "scheme",
+   "title": "RISEnergy Transnational Access",
+   "funder": "RISEnergy (Horizon Europe research infrastructures)",
+   "url": "https://risenergy-project.eu/open-calls/",
+   "published": null,
+   "first_seen": "2026-12-05",
+   "status": "upcoming",
+   "bucket": "prepare",
+   "opens": null,
+   "closes": null,
+   "closes_note": null,
+   "award": {},
+   "eu": null,
+   "history": [],
+   "last_round": {
+    "opened": null,
+    "closed": "2026-11-18",
+    "label": "Call 5"
+   },
+   "analysis": {
+    "summary": "Free access, with travel and subsistence paid, to European renewable-energy test facilities, including wave basins and flumes, for up to three months.",
+    "topic_fit": {
+     "verdict": "core",
+     "notes": "Facilities include wave and current flumes, ocean basins and the EMEC test sites."
+    },
+    "career_stage": {
+     "verdict": "ideal",
+     "notes": "Open to individual researchers at any stage; a light proposal you lead."
+    },
+    "eligibility": {
+     "verdict": "eligible",
+     "notes": "UK users welcome through Horizon association; the facility must be outside the UK."
+    },
+    "fit_score": 78,
+    "fit_label": "strong",
+    "why_fit": "Free tank time abroad for experiments, with travel for two researchers covered.",
+    "concerns": "Facility time, not salary; some marine facilities are excluded from particular calls.",
+    "recommend": true,
+    "recommend_reason": "Light application for free wave-basin time; about two in three proposals succeeded in call 4.",
+    "focus": "domain",
+    "themes": [
+     "ocean",
+     "offshore-energy",
+     "international"
+    ],
+    "opportunity_type": "other",
+    "role": "lead",
+    "award_summary": {
+     "amount": "Free facility access plus travel and subsistence for up to two researchers",
+     "duration": "Up to three months"
+    },
+    "requirements": [
+     {
+      "item": "Choice of host facility",
+      "detail": "One outside the UK; check which are offered in that call"
+     },
+     {
+      "item": "Access proposal",
+      "detail": "Aims, test plan and expected outputs; typical — confirm in the guidance"
+     },
+     {
+      "item": "Contact with facility team",
+      "detail": "Agree feasibility and dates before submitting; typical — confirm in the guidance"
+     },
+     {
+      "item": "Short CVs of users",
+      "detail": "Up to two researchers reimbursed; typical — confirm in the guidance"
+     }
+    ],
+    "effort": {
+     "level": "light",
+     "prep_time": "3-5 days",
+     "person_days": "3-5",
+     "drivers": [
+      "Choosing a suitable facility",
+      "Agreeing a test plan with hosts"
+     ],
+     "start_by": "2027-03-22"
+    },
+    "next_steps": [
+     "Pick a wave basin or flume from the RISEnergy facility list.",
+     "Contact its team about a test campaign before the next call.",
+     "Watch the open-calls page for call 6, expected spring 2027."
+    ],
+    "round": {
+     "status": "upcoming",
+     "opens": null,
+     "closes": null,
+     "closes_time": null,
+     "stage": "Transnational access proposal",
+     "other_dates": [],
+     "notes": "Call 5 closed 18 November 2026; call 6 not yet announced."
+    },
+    "recurrence": {
+     "cadence": "twice_yearly",
+     "typical_open_month": 3,
+     "typical_close_month": 4,
+     "next_expected_open": "2027-03",
+     "next_expected_close": "2027-04",
+     "is_estimate": true,
+     "evidence": "Deadlines Nov 2024, May 2025, Nov 2025, Apr 2026, Nov 2026; seven calls planned to September 2027."
+    }
+   },
+   "analysed": {
+    "model": "claude (build-time review)",
+    "at": "2026-12-05",
+    "seeded": true
+   },
+   "is_new": true,
+   "money": {
+    "headline": "Free tank time",
+    "label": "plus travel, up to 3 months",
+    "max_gbp": 0
+   },
+   "odds": {
+    "rate": 68.4,
+    "text": "about 2 in 3",
+    "period": "call 4, 2026",
+    "basis": "RISEnergy transnational access: 26 projects selected from 38 proposals in call 4 (budget €1m)",
+    "source": "https://risenergy-project.eu/2026/07/23/risenergy-selects-33-transnational-research-projects-2-3-2/"
+   }
+  },
+  {
    "id": "ukri-173818",
    "source": "ukri",
    "title": "Access to high performance computing facilities: autumn 2025",
@@ -3853,14 +3977,14 @@
     "max_gbp": 35000,
     "pot": "£2.5m"
    },
+   "sector": "industry",
    "odds": {
     "rate": 90,
     "text": "about 9 in 10",
     "period": "Innovate UK's figure, 2018",
     "basis": "Innovate UK Business Connect: 'around 90% are successful'; no counts given, and the page dates from June 2018",
     "source": "https://iuk-business-connect.org.uk/news/improve-business-competitiveness-through-knowledge-transfer-partnerships"
-   },
-   "sector": "industry"
+   }
   },
   {
    "id": "scheme-british-council-ispf-research-collaborations",
@@ -5664,30 +5788,30 @@
   "ukri": {
    "ok": true,
    "count": 126,
-   "checked": "2026-12-05T06:54:03Z",
-   "last_success": "2026-12-05T06:54:03Z"
+   "checked": "2026-12-05T06:55:44Z",
+   "last_success": "2026-12-05T06:55:44Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-05T06:54:03Z",
-   "last_success": "2026-12-05T06:54:03Z"
+   "checked": "2026-12-05T06:55:44Z",
+   "last_success": "2026-12-05T06:55:44Z"
   },
   "eu": {
    "ok": true,
    "count": 108,
-   "checked": "2026-12-05T06:54:03Z",
-   "last_success": "2026-12-05T06:54:03Z"
+   "checked": "2026-12-05T06:55:44Z",
+   "last_success": "2026-12-05T06:55:44Z"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-05T06:54:03Z"
+   "checked": "2026-12-05T06:55:44Z"
   }
  },
  "ai": {
   "enabled": false,
-  "key_present": true,
+  "key_present": false,
   "mode": "hand",
   "model": "claude-opus-5-5",
   "calls_this_run": 0,

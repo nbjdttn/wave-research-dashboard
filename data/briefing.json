@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T07:20:00Z",
+ "generated_at": "2026-12-05T07:20:00Z",
  "by": "Claude (agent pass)",
- "headline": "Horizon wave and tidal call is open",
+ "headline": "Free European wave-tank time: RISEnergy",
  "items": [
+  {"kind": "funding", "title": "RISEnergy: free time at European wave basins and flumes", "text": "Facility access plus travel for up to three months; next call expected spring 2027, about 2 in 3 funded.", "url": "#funding/scheme-risenergy-transnational-access"},
   {"kind": "funding", "title": "Horizon wave and tidal call open until 31 March", "text": "One €43m Innovation Action; approach likely coordinators now with a one-page offer of your contribution.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
-  {"kind": "funding", "title": "Leverhulme Early Career Fellowships: check the internal deadline", "text": "Trust deadline is 18 February, but some universities close expressions of interest in mid-December.", "url": "#funding/scheme-leverhulme-early-career-fellowships"},
-  {"kind": "paper", "title": "Strongly nonlinear resonance under a moving pressure field", "text": "Zhao and Liao's homotopy analysis shows response branches bending rightward with fold bifurcations at primary resonance.", "url": "https://doi.org/10.1063/5.0340422"},
-  {"kind": "paper", "title": "Cloaking four-column platforms from waves", "text": "Zhang, Cui and He show outer cylinder arrays cut scattered energy and drift forces via a sloshing resonance.", "url": "https://doi.org/10.1063/5.0356212"}
+  {"kind": "paper", "title": "Opposing currents raise jacket foundation stresses sharply", "text": "Wo, Xu and Chen's 1:100 flume tests: wave height up 12.7%, pile-leg stress range up 66%.", "url": "https://doi.org/10.3390/jmse14232305"},
+  {"kind": "paper", "title": "A stochastic form of the water-wave equations", "text": "Moneyron derives them under location uncertainty; stochastic Boussinesq and Serre models break wave symmetry.", "url": "https://doi.org/10.2139/ssrn.7669429"}
  ]
 }
