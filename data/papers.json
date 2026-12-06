@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:22:49Z",
+ "generated_at": "2026-12-06T06:50:30Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-05T14:19:57Z"
+   "checked": "2026-12-06T06:47:59Z"
   },
   "arxiv": {
    "ok": true,
    "added": 385,
-   "checked": "2026-12-05T14:21:23Z"
+   "checked": "2026-12-06T06:49:33Z"
   },
   "crossref": {
    "ok": true,
    "added": 434,
-   "checked": "2026-12-05T14:22:38Z"
+   "checked": "2026-12-06T06:50:20Z"
   },
   "openalex": {
    "ok": true,
-   "added": 299,
-   "checked": "2026-12-05T14:22:43Z"
+   "added": 301,
+   "checked": "2026-12-06T06:50:25Z"
   },
   "citing": {
    "ok": true,
-   "added": 29,
-   "checked": "2026-12-05T14:22:43Z"
+   "added": 28,
+   "checked": "2026-12-06T06:50:25Z"
   }
  },
  "counts": {
-  "candidates": 1445,
+  "candidates": 1446,
   "kept": 183,
   "citing": 43,
-  "new": 28
+  "new": 26
  },
  "papers": [
   {
@@ -2537,7 +2537,7 @@
    "first_seen": "2026-11-27",
    "in_press": false,
    "news_date": "2026-11-25",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Built Cartesian LES framework with volume-of-fluid, immersed boundaries, particle tracking",
     "Reproduces analytical and experimental benchmarks for waves and particle motion",
@@ -3695,7 +3695,7 @@
    "first_seen": "2026-11-30",
    "in_press": false,
    "news_date": "2026-11-25",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Kinetic wave theory for 2D rotating stratified Boussinesq internal waves",
     "Derived spectrum matches Garrett–Munk at large vertical wavenumbers, all frequencies",
@@ -3796,16 +3796,16 @@
    "id": "d4431cf8253d",
    "title": "Investigation into effect of non-collinear current on regular and irregular waves using wave-current interaction basin experiments",
    "authors": [
-    "Hao-Yu Li",
-    "K. Wei",
+    "Haoyu Li",
+    "Kai Wei",
     "Yanchao He",
-    "Chun-Lin Du",
-    "Yong-Le Li",
-    "Shun-Quan Qin"
+    "Chunlin Du",
+    "Yongle Li",
+    "Shunquan Qin"
    ],
    "author_count": 6,
    "venue": "Ocean Engineering",
-   "date": "2026-09-01",
+   "date": "2026-09",
    "year": 2026,
    "abstract": null,
    "url": "https://doi.org/10.1016/j.oceaneng.2026.127501",
@@ -3813,6 +3813,7 @@
    "doi": "10.1016/j.oceaneng.2026.127501",
    "arxiv": null,
    "sources": [
+    "Crossref",
     "Semantic Scholar"
    ],
    "score": 60,
