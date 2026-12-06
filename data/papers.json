@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 114
+  "with_bullets": 117
  },
  "window_days": 120,
  "new_days": 10,
@@ -1580,7 +1580,10 @@
    "in_press": false,
    "news_date": "2026-09-12",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Flume tests and a coupled model of a rocking monopile in waves",
+    "Fixed-pile models substantially underestimate liquefaction depth around the foundation"
+   ]
   },
   {
    "id": "ddc7dc02f1fd",
@@ -3392,7 +3395,11 @@
    "in_press": false,
    "news_date": "2026-12-04",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Slope-limited breaking-probability model including directionality, tested against new experiments",
+    "Including directionality markedly improved agreement with measured breaking probability",
+    "Strongly directional seas break less often, but breaking waves are steeper"
+   ]
   },
   {
    "id": "b9ce18f62b69",
@@ -4298,7 +4305,11 @@
    "in_press": false,
    "news_date": "2026-12-04",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Hybrid parametric-reanalysis winds tested in WAVEWATCH III for ten Gulf hurricanes",
+    "Fixed blending radii inflated 2D spectral energy two- to tenfold",
+    "Scale-aware blending tied to storm size avoids these wind and wave biases"
+   ]
   },
   {
    "id": "1a8f458d17ed",
