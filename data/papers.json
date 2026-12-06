@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:50:30Z",
+ "generated_at": "2026-12-06T14:26:24Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,31 +12,31 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-06T06:47:59Z"
+   "checked": "2026-12-06T14:23:28Z"
   },
   "arxiv": {
    "ok": true,
    "added": 385,
-   "checked": "2026-12-06T06:49:33Z"
+   "checked": "2026-12-06T14:24:54Z"
   },
   "crossref": {
    "ok": true,
-   "added": 434,
-   "checked": "2026-12-06T06:50:20Z"
+   "added": 435,
+   "checked": "2026-12-06T14:26:15Z"
   },
   "openalex": {
    "ok": true,
    "added": 301,
-   "checked": "2026-12-06T06:50:25Z"
+   "checked": "2026-12-06T14:26:19Z"
   },
   "citing": {
    "ok": true,
    "added": 28,
-   "checked": "2026-12-06T06:50:25Z"
+   "checked": "2026-12-06T14:26:19Z"
   }
  },
  "counts": {
-  "candidates": 1446,
+  "candidates": 1447,
   "kept": 183,
   "citing": 43,
   "new": 26
@@ -4623,6 +4623,46 @@
    ]
   },
   {
+   "id": "1bb7f5dfd292",
+   "title": "Excitation regulation of ring-structured freak wave and two-bright-one-dark soliton compounds with partially nonlocal property",
+   "authors": [
+    "Rumeng Zhao",
+    "Lingwei Hu",
+    "Jinkun Wang",
+    "Jing Yang",
+    "Jitao Li"
+   ],
+   "author_count": 5,
+   "venue": "Chaos, Solitons & Fractals",
+   "date": "2026-11",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.chaos.2026.119083",
+   "pdf_url": null,
+   "doi": "10.1016/j.chaos.2026.119083",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 58,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
+    "title": "Preliminary investigation on statistical properties of extreme waves under unsteady wind",
+    "year": 2021
+   },
+   "matched": [
+    "freak wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinghua Wang",
+   "first_seen": "2026-12-06",
+   "in_press": false,
+   "news_date": "2026-11-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "57928031734e",
    "title": "Interpretation of soliton energy ratios in directional wave fields",
    "authors": [
@@ -6021,43 +6061,6 @@
    ]
   },
   {
-   "id": "d44e2909afce",
-   "title": "An incremental methodological development for extreme dynamic analysis of a floating offshore wind turbine",
-   "authors": [
-    "Yingguang Wang"
-   ],
-   "author_count": 1,
-   "venue": "Ocean Engineering",
-   "date": "2026-10",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.127598",
-   "pdf_url": null,
-   "doi": "10.1016/j.oceaneng.2026.127598",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
-    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
-    "year": 2025
-   },
-   "matched": [
-    "offshore wind",
-    "floating offshore wind"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-30",
-   "in_press": false,
-   "news_date": "2026-10-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "94422b992241",
    "title": "Data-driven reconstruction of directional wave spectra from partitioned wave parameters",
    "authors": [
@@ -6326,6 +6329,44 @@
    ]
   },
   {
+   "id": "dcf327fe48ca",
+   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
+   "authors": [
+    "Yixin Xiang",
+    "Yongliang Zhang"
+   ],
+   "author_count": 2,
+   "venue": "Energy Conversion and Management",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
+   "pdf_url": null,
+   "doi": "10.1016/j.enconman.2026.122486",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-05",
+   "in_press": true,
+   "news_date": "2026-12-05",
+   "is_new": true,
+   "bullets": null
+  },
+  {
    "id": "296982b21154",
    "title": "Three-component annular freak wave combined with Kuznetsov-Ma soliton of a partially nonlocal 3-coupled nonlinear Schrödinger model",
    "authors": [
@@ -6363,44 +6404,6 @@
    "first_seen": "2026-11-28",
    "in_press": true,
    "news_date": "2026-11-28",
-   "is_new": true,
-   "bullets": null
-  },
-  {
-   "id": "dcf327fe48ca",
-   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
-   "authors": [
-    "Yixin Xiang",
-    "Yongliang Zhang"
-   ],
-   "author_count": 2,
-   "venue": "Energy Conversion and Management",
-   "date": "2027-02",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
-   "pdf_url": null,
-   "doi": "10.1016/j.enconman.2026.122486",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": true,
-   "news_date": "2026-12-05",
    "is_new": true,
    "bullets": null
   },
