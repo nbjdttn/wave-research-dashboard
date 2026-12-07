@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-06T14:23:26Z",
+ "generated_at": "2026-12-07T06:49:45Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
-  "citing_papers": 291,
-  "links": 432,
+  "citing_papers": 294,
+  "links": 435,
   "self": 28,
-  "collaborator": 77,
-  "independent": 186,
+  "collaborator": 79,
+  "independent": 187,
   "influential": 6,
-  "last_12_months": 129,
+  "last_12_months": 133,
   "countries": 46,
-  "institutions": 356,
-  "venues": 94,
-  "located": 273,
+  "institutions": 358,
+  "venues": 93,
+  "located": 275,
   "papers_covered": 55,
   "papers_with_doi": 55,
   "scholar_citations": 638
@@ -276,7 +276,7 @@
   },
   {
    "month": "2026-05",
-   "count": 10
+   "count": 11
   },
   {
    "month": "2026-06",
@@ -304,7 +304,7 @@
   },
   {
    "month": "2026-12",
-   "count": 7
+   "count": 10
   }
  ],
  "by_year": [
@@ -353,14 +353,14 @@
   {
    "year": 2026,
    "self": 1,
-   "collaborator": 33,
-   "independent": 94
+   "collaborator": 35,
+   "independent": 96
   }
  ],
  "venues": [
   {
    "name": "Ocean Engineering",
-   "count": 63
+   "count": 64
   },
   {
    "name": "The Physics of Fluids",
@@ -371,12 +371,12 @@
    "count": 14
   },
   {
-   "name": "Journal of Fluid Mechanics",
+   "name": "arXiv",
    "count": 13
   },
   {
-   "name": "arXiv",
-   "count": 12
+   "name": "Journal of Fluid Mechanics",
+   "count": 13
   },
   {
    "name": "Applied Ocean Research",
@@ -402,7 +402,7 @@
  "countries": [
   {
    "code": "CN",
-   "count": 155
+   "count": 157
   },
   {
    "code": "GB",
@@ -418,11 +418,11 @@
   },
   {
    "code": "HK",
-   "count": 17
+   "count": 18
   },
   {
    "code": "US",
-   "count": 17
+   "count": 18
   },
   {
    "code": "DK",
@@ -452,11 +452,11 @@
  "institutions": [
   {
    "name": "Dalian University of Technology",
-   "count": 39
+   "count": 40
   },
   {
    "name": "State Key Laboratory of Coastal and Offshore Engineering",
-   "count": 36
+   "count": 37
   },
   {
    "name": "Shanghai Jiao Tong University",
@@ -487,8 +487,8 @@
    "count": 10
   },
   {
-   "name": "The University of Western Australia",
-   "count": 9
+   "name": "Hong Kong Polytechnic University",
+   "count": 10
   }
  ],
  "authors": [
@@ -580,8 +580,8 @@
    "year": 2025,
    "venue": "Nature Communications",
    "scholar": 28,
-   "found": 29,
-   "recent": 26,
+   "found": 31,
+   "recent": 29,
    "influential": 1
   },
   {
@@ -590,8 +590,8 @@
    "year": 2024,
    "venue": "Coastal Engineering",
    "scholar": 22,
-   "found": 21,
-   "recent": 13,
+   "found": 22,
+   "recent": 14,
    "influential": 0
   },
   {
@@ -993,6 +993,38 @@
    ]
   },
   {
+   "title": "Active learning structural reliability analysis using Separable PINNs",
+   "venue": "Reliability Engineering & System Safety",
+   "date": "2027-02-01",
+   "url": "https://doi.org/10.1016/j.ress.2026.113502",
+   "kind": "independent",
+   "authors": [
+    "I. Prentzas",
+    "Anastasios Stamou",
+    "M. Fragiadakis"
+   ],
+   "n_authors": 3,
+   "cites": [
+    "Generative discovery of partial differential equations by learning from math handbooks"
+   ]
+  },
+  {
+   "title": "Extreme responses and asymmetric loading of an FPSO with a soft yoke mooring system under wind-sea–swell directional misalignment",
+   "venue": "Ocean Engineering",
+   "date": "2027-02-01",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129955",
+   "kind": "collaborator",
+   "authors": [
+    "Wen-Jue Zeng",
+    "Yu-Xiang Ma",
+    "Lei Sun"
+   ],
+   "n_authors": 3,
+   "cites": [
+    "An enhanced model for an extreme wave impacting a vertical cylinder"
+   ]
+  },
+  {
    "title": "Green water loads on grouped deck-mounted cylinders under focused waves",
    "venue": "Ocean Engineering",
    "date": "2027-01-01",
@@ -1009,8 +1041,23 @@
    ]
   },
   {
+   "title": "RPM-GPT: Learning explicit rock-physics models from elastic observations",
+   "venue": null,
+   "date": "2026-12-03",
+   "url": "https://www.semanticscholar.org/paper/d5686cc648e99cc9cb1fb3b51c068b7767b18480",
+   "kind": "independent",
+   "authors": [
+    "Fan-Sheng Xiong",
+    "Jia-Wei Liu"
+   ],
+   "n_authors": 2,
+   "cites": [
+    "Generative discovery of partial differential equations by learning from math handbooks"
+   ]
+  },
+  {
    "title": "NLT-Net: Deep Sparse Regression with Nonlinear Loss Transformation for Automated Equation Discovery",
-   "venue": "Computers &amp; Mathematics With Applications",
+   "venue": "Computers and Mathematics With Applications",
    "date": "2026-12-01",
    "url": "https://doi.org/10.1016/j.camwa.2026.10.038",
    "kind": "independent",
@@ -1055,52 +1102,6 @@
    "n_authors": 4,
    "cites": [
     "Response‐based prediction of tidal currents"
-   ]
-  },
-  {
-   "title": "Uncertainty-aware sensorless MPPT for tidal energy conversion systems using barrier-function super-twisting control",
-   "venue": "Ocean Engineering",
-   "date": "2026-12-01",
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.128924",
-   "kind": "independent",
-   "authors": [
-    "Xing-Hua Liu",
-    "Le Li",
-    "Gao-Xi Xiao"
-   ],
-   "n_authors": 6,
-   "cites": [
-    "A hybrid model for online short-term tidal energy forecasting"
-   ]
-  },
-  {
-   "title": "Global route freak-wave exposure from physics-guided deep learning correction of ERA5 wave reanalysis maximum wave height",
-   "venue": "Ocean Engineering",
-   "date": "2026-12-01",
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.129063",
-   "kind": "independent",
-   "authors": [
-    "Xin-Tong Liu",
-    "L. Aouf",
-    "Yong-Jun Jia"
-   ],
-   "n_authors": 5,
-   "cites": [
-    "Data driven analysis on the extreme wave statistics over an area"
-   ]
-  },
-  {
-   "title": "UNIDE: Cross-PDE Learning for Noise-Robust Discovery of Governing Equations",
-   "venue": null,
-   "date": "2026-11-16",
-   "url": "https://www.semanticscholar.org/paper/f7c319a0f9fdfa7a9052679b17c47757ef83f3ab",
-   "kind": "independent",
-   "authors": [
-    "Xiao-Yu Xie"
-   ],
-   "n_authors": 1,
-   "cites": [
-    "Generative discovery of partial differential equations by learning from math handbooks"
    ]
   }
  ]
