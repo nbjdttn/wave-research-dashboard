@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 114
+  "with_bullets": 119
  },
  "window_days": 120,
  "new_days": 10,
@@ -1201,7 +1201,10 @@
    "in_press": false,
    "news_date": "2026-10-21",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Recurrent model hindcasts Baltic buoy spectra from one hourly spectrum and ERA5 winds",
+    "A local wind-sea relaxation constraint cut wave-height RMSE by 5%"
+   ]
   },
   {
    "id": "9ac59e7fc4f6",
@@ -2541,7 +2544,10 @@
    "in_press": false,
    "news_date": "2026-09-02",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Gumbel extreme-value analysis of wave heights at four Nigerian offshore oilfields",
+    "Rainy-season 10-year wave heights about 14% above annual-data estimates"
+   ]
   },
   {
    "id": "c381401dbd10",
@@ -3833,7 +3839,11 @@
    "in_press": true,
    "news_date": "2026-12-05",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "OpenFOAM wind–wave–current tank for a monopile turbine, plus Gaussian-process surrogate",
+    "Superposing separate loads matched mean surge but missed peaks by 20%",
+    "Surrogate predicted surge force and bending moment with R² 0.929"
+   ]
   },
   {
    "id": "d4431cf8253d",
@@ -3923,7 +3933,10 @@
    "in_press": false,
    "news_date": "2026-10-24",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Agent-guided equation discovery combining seven methods with a shared experience library",
+    "On noisy PDEs it recovered more equations than seven expert-tuned methods combined"
+   ]
   },
   {
    "id": "4d3510cf7015",
@@ -7962,7 +7975,10 @@
    "in_press": false,
    "news_date": "2026-12-03",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Transformers propose explicit rock-physics models from a library of classical relations",
+    "Recovered the generating structure in 664 of 675 synthetic trials"
+   ]
   },
   {
    "id": "36c0ae7e771b",

@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T07:05:00Z",
+ "generated_at": "2026-12-07T07:05:00Z",
  "by": "Claude (agent pass)",
- "headline": "Free European wave-tank time: RISEnergy",
+ "headline": "Horizon wave and tidal call open to March",
  "items": [
-  {"kind": "funding", "title": "RISEnergy: free time at European wave basins and flumes", "text": "Facility access plus travel for up to three months; next call expected spring 2027, about 2 in 3 funded.", "url": "#funding/scheme-risenergy-transnational-access"},
   {"kind": "funding", "title": "Horizon wave and tidal call open until 31 March", "text": "One €43m Innovation Action; approach likely coordinators now with a one-page offer of your contribution.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
-  {"kind": "paper", "title": "Directional seas break less often, but break steeper", "text": "Steer, van den Bremer and Adcock's slope-limited model fits experiments far better once directionality is included.", "url": "https://doi.org/10.1029/2026gl124304"},
-  {"kind": "paper", "title": "Hurricane wind blending can inflate wave spectra tenfold", "text": "Fixed blending radii in WAVEWATCH III overstate 2D spectral energy two- to tenfold; scale-aware blending avoids it.", "url": "https://doi.org/10.21203/rs.3.rs-11965076/v1"}
+  {"kind": "funding", "title": "RISEnergy: free time at European wave basins and flumes", "text": "Facility access plus travel for up to three months; next call expected spring 2027, about 2 in 3 funded.", "url": "#funding/scheme-risenergy-transnational-access"},
+  {"kind": "paper", "title": "Superposed wind, wave and current loads miss monopile peaks", "text": "CFD shows superposition matches mean surge but underestimates peak load by 20%; a Gaussian-process surrogate reaches R² 0.93.", "url": "https://doi.org/10.1016/j.oceaneng.2026.129806"},
+  {"kind": "paper", "title": "Agent-guided equation discovery across seven methods", "text": "LegoSR recovers more noisy PDEs than seven expert-tuned methods combined.", "url": "https://doi.org/10.48550/arxiv.2610.33465"}
  ]
 }

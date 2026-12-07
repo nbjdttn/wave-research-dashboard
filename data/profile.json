@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T06:48:25Z",
- "checked_at": "2026-12-07T06:48:25Z",
+ "generated_at": "2026-12-07T06:55:50Z",
+ "checked_at": "2026-12-07T06:55:50Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -38,8 +38,8 @@
   }
  },
  "metrics": {
-  "citations": 638,
-  "citations_recent": 631,
+  "citations": 640,
+  "citations_recent": 633,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -49,7 +49,7 @@
   "journal_articles": 43,
   "conference_papers": 20,
   "preprints": 4,
-  "citations_this_year": 282,
+  "citations_this_year": 283,
   "citations_last_year": 157,
   "first_year": 2019,
   "active_years": 8,
@@ -62,8 +62,8 @@
   "open_access": 49,
   "with_doi": 55,
   "source": "Google Scholar",
-  "as_of": "2026-12-06",
-  "scholar_live": false,
+  "as_of": "2026-12-07",
+  "scholar_live": true,
   "openalex": {
    "works_count": 81,
    "cited_by_count": 595,
@@ -107,8 +107,8 @@
   }
  },
  "scholar_snapshot": {
-  "citations": 638,
-  "citations_recent": 631,
+  "citations": 640,
+  "citations_recent": 633,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -145,10 +145,10 @@
    },
    {
     "year": 2026,
-    "count": 282
+    "count": 283
    }
   ],
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "interests": [
    "Ocean Engineering",
    "Rogue wave",
@@ -202,7 +202,7 @@
   },
   {
    "year": 2026,
-   "count": 282
+   "count": 283
   }
  ],
  "publications_by_year": [
@@ -284,14 +284,14 @@
    "id": "rogue",
    "label": "Rogue waves & wave statistics",
    "count": 22,
-   "citations": 287,
+   "citations": 288,
    "journal": 17
   },
   {
    "id": "wsi",
    "label": "Wave–structure interaction",
    "count": 15,
-   "citations": 173,
+   "citations": 174,
    "journal": 10
   },
   {
@@ -326,7 +326,7 @@
    "id": "ml",
    "label": "Scientific machine learning",
    "count": 28,
-   "citations": 201,
+   "citations": 202,
    "journal": 12
   }
  ],
@@ -462,7 +462,7 @@
   {
    "name": "Yuntian Chen",
    "count": 4,
-   "citations": 33,
+   "citations": 34,
    "first_year": 2024,
    "last_year": 2025
   },
@@ -504,14 +504,14 @@
   {
    "name": "Rui Cao",
    "count": 3,
-   "citations": 70,
+   "citations": 71,
    "first_year": 2024,
    "last_year": 2025
   },
   {
    "name": "Jinxuan Li",
    "count": 3,
-   "citations": 55,
+   "citations": 56,
    "first_year": 2023,
    "last_year": 2025
   },
@@ -539,14 +539,14 @@
   {
    "name": "Bing Tai",
    "count": 3,
-   "citations": 25,
+   "citations": 26,
    "first_year": 2024,
    "last_year": 2026
   },
   {
    "name": "Yuxiang Ma",
    "count": 3,
-   "citations": 25,
+   "citations": 26,
    "first_year": 2024,
    "last_year": 2026
   },
@@ -560,7 +560,7 @@
   {
    "name": "Adrian Callaghan",
    "count": 2,
-   "citations": 67,
+   "citations": 68,
    "first_year": 2025,
    "last_year": 2025
   },
@@ -707,23 +707,44 @@
   {
    "name": "Dongxiao Zhang",
    "count": 1,
-   "citations": 28,
+   "citations": 29,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Hao Jun Xu",
    "count": 1,
-   "citations": 28,
+   "citations": 29,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Mengge Du",
    "count": 1,
-   "citations": 28,
+   "citations": 29,
    "first_year": 2025,
    "last_year": 2025
+  },
+  {
+   "name": "Chan Ghee Koh",
+   "count": 1,
+   "citations": 23,
+   "first_year": 2024,
+   "last_year": 2024
+  },
+  {
+   "name": "Guohai Dong",
+   "count": 1,
+   "citations": 23,
+   "first_year": 2024,
+   "last_year": 2024
+  },
+  {
+   "name": "Marc Perlin",
+   "count": 1,
+   "citations": 23,
+   "first_year": 2024,
+   "last_year": 2024
   },
   {
    "name": "Peter S. Tromans",
@@ -733,32 +754,11 @@
    "last_year": 2019
   },
   {
-   "name": "Chan Ghee Koh",
-   "count": 1,
-   "citations": 22,
-   "first_year": 2024,
-   "last_year": 2024
-  },
-  {
    "name": "Charlotte S. Moss",
    "count": 1,
    "citations": 22,
    "first_year": 2023,
    "last_year": 2023
-  },
-  {
-   "name": "Guohai Dong",
-   "count": 1,
-   "citations": 22,
-   "first_year": 2024,
-   "last_year": 2024
-  },
-  {
-   "name": "Marc Perlin",
-   "count": 1,
-   "citations": 22,
-   "first_year": 2024,
-   "last_year": 2024
   }
  ],
  "venues": [
@@ -770,7 +770,7 @@
   {
    "name": "Coastal Engineering",
    "count": 5,
-   "citations": 84
+   "citations": 85
   },
   {
    "name": "Applied Ocean Research",
@@ -805,7 +805,7 @@
   {
    "name": "Nature Communications",
    "count": 2,
-   "citations": 41
+   "citations": 42
   },
   {
    "name": "JGR: Oceans",
@@ -1439,7 +1439,7 @@
    "date": "2025-11-21",
    "venue": "Nature Communications",
    "venue_detail": "16 (1), 10255",
-   "citations": 28,
+   "citations": 29,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1038/s41467-025-65114-2",
@@ -2138,6 +2138,53 @@
    ]
   },
   {
+   "id": "dofRHEwAAAAJ:hFOr9nPyWt4C",
+   "title": "An enhanced model for an extreme wave impacting a vertical cylinder",
+   "authors": [
+    "Bing Tai",
+    "Yuxiang Ma",
+    "Guohai Dong",
+    "Chan Ghee Koh",
+    "Tianning Tang",
+    "Marc Perlin"
+   ],
+   "authors_truncated": false,
+   "me_index": 4,
+   "role": "middle",
+   "year": 2024,
+   "date": "2024-12",
+   "venue": "Coastal Engineering",
+   "venue_detail": "194, 104630",
+   "citations": 23,
+   "citations_source": "scholar",
+   "origin": "scholar",
+   "doi": "10.1016/j.coastaleng.2024.104630",
+   "url": "https://doi.org/10.1016/j.coastaleng.2024.104630",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:hFOr9nPyWt4C",
+   "oa_url": "https://research.manchester.ac.uk/en/publications/38b97efb-54d3-49b3-813a-366c0902c0ff",
+   "abstract": null,
+   "institutions": [
+    "Dalian University of Technology",
+    "Jiangsu University of Science and Technology",
+    "National University of Singapore",
+    "State Key Laboratory of Coastal and Offshore Engineering",
+    "Texas A&M University",
+    "Texas A&M University at Galveston",
+    "University of Oxford"
+   ],
+   "countries": [
+    "CN",
+    "GB",
+    "SG",
+    "US"
+   ],
+   "type": "journal",
+   "themes": [
+    "rogue",
+    "wsi"
+   ]
+  },
+  {
    "id": "dofRHEwAAAAJ:qxL8FJ1GzNcC",
    "title": "A new Gaussian process based model for non-linear wave loading on vertical cylinders",
    "authors": [
@@ -2177,53 +2224,6 @@
    "themes": [
     "wsi",
     "ml"
-   ]
-  },
-  {
-   "id": "dofRHEwAAAAJ:hFOr9nPyWt4C",
-   "title": "An enhanced model for an extreme wave impacting a vertical cylinder",
-   "authors": [
-    "Bing Tai",
-    "Yuxiang Ma",
-    "Guohai Dong",
-    "Chan Ghee Koh",
-    "Tianning Tang",
-    "Marc Perlin"
-   ],
-   "authors_truncated": false,
-   "me_index": 4,
-   "role": "middle",
-   "year": 2024,
-   "date": "2024-12",
-   "venue": "Coastal Engineering",
-   "venue_detail": "194, 104630",
-   "citations": 22,
-   "citations_source": "scholar",
-   "origin": "scholar",
-   "doi": "10.1016/j.coastaleng.2024.104630",
-   "url": "https://doi.org/10.1016/j.coastaleng.2024.104630",
-   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:hFOr9nPyWt4C",
-   "oa_url": "https://research.manchester.ac.uk/en/publications/38b97efb-54d3-49b3-813a-366c0902c0ff",
-   "abstract": null,
-   "institutions": [
-    "Dalian University of Technology",
-    "Jiangsu University of Science and Technology",
-    "National University of Singapore",
-    "State Key Laboratory of Coastal and Offshore Engineering",
-    "Texas A&M University",
-    "Texas A&M University at Galveston",
-    "University of Oxford"
-   ],
-   "countries": [
-    "CN",
-    "GB",
-    "SG",
-    "US"
-   ],
-   "type": "journal",
-   "themes": [
-    "rogue",
-    "wsi"
    ]
   },
   {
@@ -4019,39 +4019,39 @@
   },
   {
    "date": "2026-12-07",
-   "citations": 638,
+   "citations": 640,
    "h_index": 16,
    "i10_index": 29,
    "outputs": 77,
-   "scholar": false,
+   "scholar": true,
    "oa_citations": 595,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
-   "ok": false,
-   "checked": "2026-12-07T06:48:25Z",
-   "note": "scholar.google.com: HTTP 403 for https://scholar.google.com/citations",
-   "last_success": "2026-12-06T06:52:06Z"
+   "ok": true,
+   "checked": "2026-12-07T06:55:50Z",
+   "note": "78 items",
+   "last_success": "2026-12-07T06:55:50Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2026-12-07T06:48:25Z",
+   "checked": "2026-12-07T06:55:50Z",
    "note": "45 works",
-   "last_success": "2026-12-07T06:48:25Z"
+   "last_success": "2026-12-07T06:55:50Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2026-12-07T06:48:25Z",
+   "checked": "2026-12-07T06:55:50Z",
    "note": "",
-   "last_success": "2026-12-07T06:48:25Z"
+   "last_success": "2026-12-07T06:55:50Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2026-12-07T06:48:25Z",
+   "checked": "2026-12-07T06:55:50Z",
    "note": "56 records cached",
-   "last_success": "2026-12-07T06:48:25Z"
+   "last_success": "2026-12-07T06:55:50Z"
   }
  }
 }

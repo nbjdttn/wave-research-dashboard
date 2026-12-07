@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:49:45Z",
+ "generated_at": "2026-12-07T06:55:53Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 294,
@@ -15,7 +15,7 @@
   "located": 275,
   "papers_covered": 55,
   "papers_with_doi": 55,
-  "scholar_citations": 638
+  "scholar_citations": 640
  },
  "by_month": [
   {
@@ -579,7 +579,7 @@
    "title": "Generative discovery of partial differential equations by learning from math handbooks",
    "year": 2025,
    "venue": "Nature Communications",
-   "scholar": 28,
+   "scholar": 29,
    "found": 31,
    "recent": 29,
    "influential": 1
@@ -589,7 +589,7 @@
    "title": "An enhanced model for an extreme wave impacting a vertical cylinder",
    "year": 2024,
    "venue": "Coastal Engineering",
-   "scholar": 22,
+   "scholar": 23,
    "found": 22,
    "recent": 14,
    "influential": 0
