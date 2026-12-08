@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T17:00:26Z",
+ "generated_at": "2026-12-08T06:51:27Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 118
+  "with_bullets": 117
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-07T16:57:13Z"
+   "checked": "2026-12-08T06:47:55Z"
   },
   "arxiv": {
    "ok": true,
-   "added": 385,
-   "checked": "2026-12-07T16:58:42Z"
+   "added": 388,
+   "checked": "2026-12-08T06:49:53Z"
   },
   "crossref": {
    "ok": true,
-   "added": 434,
-   "checked": "2026-12-07T17:00:11Z"
+   "added": 433,
+   "checked": "2026-12-08T06:51:18Z"
   },
   "openalex": {
    "ok": true,
    "added": 299,
-   "checked": "2026-12-07T17:00:18Z"
+   "checked": "2026-12-08T06:51:21Z"
   },
   "citing": {
    "ok": true,
    "added": 31,
-   "checked": "2026-12-07T17:00:18Z"
+   "checked": "2026-12-08T06:51:21Z"
   }
  },
  "counts": {
-  "candidates": 1447,
+  "candidates": 1449,
   "kept": 186,
   "citing": 46,
-  "new": 29
+  "new": 30
  },
  "papers": [
   {
@@ -1299,7 +1299,7 @@
    "first_seen": "2026-11-28",
    "in_press": false,
    "news_date": "2026-11-27",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Hybrid model: differentiable propagation solver plus neural network learning source terms",
     "Trained on South China Sea, transfers zero-shot to Pacific and Indian Ocean",
@@ -3088,6 +3088,44 @@
    ]
   },
   {
+   "id": "c696196dcf9e",
+   "title": "Turning a 50-year wave hindcast into marine climate services for the Mediterranean Sea",
+   "authors": [
+    "Valerio Capecchi",
+    "Stefano Taddei",
+    "Carlo Brandini"
+   ],
+   "author_count": 3,
+   "venue": "arXiv",
+   "date": "2026-12-04",
+   "year": 2026,
+   "abstract": "Offshore renewables, shipping, coastal works in the Mediterranean Sea demand marine climate services for the planning of weather-window-dependent operations. We present two companion datasets: MARIA (MOLOCH-based Atmospheric Reanalysis for Italy At high-resolution), an atmospheric 50-year (1975-2024) hourly downscaling of ERA5 with the BOLAM and the convection-permitting MOLOCH models down to 2.5 km, and WILMA (WW3-based Italian Limited-area Marine re-Analysis), obtained by forcing the WAVEWATCH III wave model with the MARIA winds. WILMA is validated against fifteen buoys, altimetry and the Copernicus Marine reanalysis. At the basin scale the two datasets show comparable skills, whereas in the semi-enclosed basins WILMA removes the systematic underestimation of the benchmark: in the Adriatic and at the Ionian coast the slope against the buoys rises from 0.73-0.82 to 0.89-0.97. The core of the paper is the derivation and the buoy-based validation of the operational products built on the hindcast: monthly tables of accessible weather windows, waiting time and exceedance hours. The products amplify the wave-height errors, because thresholds sit in the upper tail of the distribution and persistence depends on the storm peaks: over the fifteen buoys the magnitude of the median signed relative bias of the benchmark is approximately two to four times that of WILMA; in the Adriatic and",
+   "url": "https://arxiv.org/abs/2612.08305",
+   "pdf_url": "https://arxiv.org/pdf/2612.08305v1",
+   "doi": null,
+   "arxiv": "2612.08305",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 64,
+   "similar_to": null,
+   "matched": [
+    "wavewatch",
+    "offshore renewable",
+    "wave height",
+    "wave model",
+    "wave hindcast"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-08",
+   "in_press": false,
+   "news_date": "2026-12-04",
+   "is_new": true,
+   "bullets": null
+  },
+  {
    "id": "f2b34b518db5",
    "title": "Lagrangian transport resulting from superposition of surface gravity waves and an internal solitary wave",
    "authors": [
@@ -3173,6 +3211,47 @@
     "Derived explicit modulational stability criterion for finite-depth Stokes waves with vorticity",
     "Positive vorticity range suppresses modulational instability at every depth"
    ]
+  },
+  {
+   "id": "60c4b9952d7f",
+   "title": "Multi-scale dynamic wake modeling and prediction of floating offshore wind turbine wakes via physics-informed neural networks and Fourier neural operators",
+   "authors": [
+    "Guodan Dong",
+    "Jianhua Qin",
+    "Chang Xu"
+   ],
+   "author_count": 3,
+   "venue": "Energy",
+   "date": "2026-11-19",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.energy.2026.143093",
+   "pdf_url": "https://arxiv.org/pdf/2604.23937",
+   "doi": "10.1016/j.energy.2026.143093",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 63,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "offshore wind",
+    "floating offshore wind",
+    "physics-informed",
+    "neural operator"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-08",
+   "in_press": false,
+   "news_date": "2026-11-19",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "6eeb4bc57b5e",
@@ -4324,51 +4403,6 @@
    ]
   },
   {
-   "id": "165adaa53a62",
-   "title": "A unified eigenvalue-based mathematical model of three-layer stratified ocean flow across shallow-, intermediate-, and deep-water regimes under modified gravity and Coriolis rotation",
-   "authors": [
-    "Nicholas N. Topman",
-    "G. Mbah",
-    "V. E. Asor"
-   ],
-   "author_count": 3,
-   "venue": "Discover Oceans",
-   "date": "2026-11-28",
-   "year": 2026,
-   "abstract": "This study develops a unified mathematical model for three-layer stratified ocean flow spanning the shallow-water, intermediate-water, and deep-water regimes within a single finite-depth framework. The formulation is motivated by the need to overcome the conventional separation of water-wave descriptions into distinct shallow- and deep-water approximations, which limits a consistent mathematical treatment of regime transitions in a stratified multilayer ocean. The proposed model considers upper, intermediate, and lower water layers with density stratification, interfacial coupling, modified gravity, and Coriolis rotation. Starting from the conservation laws for an incompressible stratified fluid under the Boussinesq approximation, the formulation derives the layer continuity and momentum equations together with the free-surface and interfacial kinematic conditions and the associated hydrostatic pressure coupling. A central feature of the formulation is the incorporation of a dimensionless finite-depth parameter that provides a continuous description of shallow-water, intermediate-water, and deep-water behaviour within the same governing framework. The associated vertical boundary-value problem establishes the finite-depth dependence of the wave-induced vertical structure, thereby providing a mathematically derived connection between the three regimes rather than imposing separa",
-   "url": "https://doi.org/10.1007/s44289-026-00194-6",
-   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44289-026-00194-6.pdf",
-   "doi": "10.1007/s44289-026-00194-6",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 59,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
-    "title": "Experimental investigation on the effects of abrupt wind forcing on deep water gravity waves",
-    "year": 2020
-   },
-   "matched": [
-    "water wave",
-    "free surface",
-    "wave propagation",
-    "deep water",
-    "finite depth"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-02",
-   "in_press": false,
-   "news_date": "2026-11-28",
-   "is_new": true,
-   "bullets": [
-    "Three-layer stratified ocean model with modified gravity and Coriolis rotation",
-    "Finite-depth parameter links shallow, intermediate and deep-water regimes continuously"
-   ]
-  },
-  {
    "id": "a770c66c3425",
    "title": "On the Schrödinger equation for deep water waves using the Padé-Adomian decomposition method",
    "authors": [
@@ -4810,46 +4844,6 @@
    ]
   },
   {
-   "id": "1bb7f5dfd292",
-   "title": "Excitation regulation of ring-structured freak wave and two-bright-one-dark soliton compounds with partially nonlocal property",
-   "authors": [
-    "Rumeng Zhao",
-    "Lingwei Hu",
-    "Jinkun Wang",
-    "Jing Yang",
-    "Jitao Li"
-   ],
-   "author_count": 5,
-   "venue": "Chaos, Solitons & Fractals",
-   "date": "2026-11",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.chaos.2026.119083",
-   "pdf_url": null,
-   "doi": "10.1016/j.chaos.2026.119083",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 58,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
-    "title": "Preliminary investigation on statistical properties of extreme waves under unsteady wind",
-    "year": 2021
-   },
-   "matched": [
-    "freak wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Jinghua Wang",
-   "first_seen": "2026-12-07",
-   "in_press": false,
-   "news_date": "2026-11-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "57928031734e",
    "title": "Interpretation of soliton energy ratios in directional wave fields",
    "authors": [
@@ -4936,6 +4930,51 @@
    "bullets": [
     "Modelled heaving WEC integrated with perforated caisson breakwater using potential flow",
     "Energy partition shifts from capture-reflection competition to dissipation at higher frequencies"
+   ]
+  },
+  {
+   "id": "165adaa53a62",
+   "title": "A unified eigenvalue-based mathematical model of three-layer stratified ocean flow across shallow-, intermediate-, and deep-water regimes under modified gravity and Coriolis rotation",
+   "authors": [
+    "Nicholas N. Topman",
+    "G. Mbah",
+    "V. E. Asor"
+   ],
+   "author_count": 3,
+   "venue": "Discover Oceans",
+   "date": "2026-11-28",
+   "year": 2026,
+   "abstract": "This study develops a unified mathematical model for three-layer stratified ocean flow spanning the shallow-water, intermediate-water, and deep-water regimes within a single finite-depth framework. The formulation is motivated by the need to overcome the conventional separation of water-wave descriptions into distinct shallow- and deep-water approximations, which limits a consistent mathematical treatment of regime transitions in a stratified multilayer ocean. The proposed model considers upper, intermediate, and lower water layers with density stratification, interfacial coupling, modified gravity, and Coriolis rotation. Starting from the conservation laws for an incompressible stratified fluid under the Boussinesq approximation, the formulation derives the layer continuity and momentum equations together with the free-surface and interfacial kinematic conditions and the associated hydrostatic pressure coupling. A central feature of the formulation is the incorporation of a dimensionless finite-depth parameter that provides a continuous description of shallow-water, intermediate-water, and deep-water behaviour within the same governing framework. The associated vertical boundary-value problem establishes the finite-depth dependence of the wave-induced vertical structure, thereby providing a mathematically derived connection between the three regimes rather than imposing separa",
+   "url": "https://doi.org/10.1007/s44289-026-00194-6",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44289-026-00194-6.pdf",
+   "doi": "10.1007/s44289-026-00194-6",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 58,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
+    "title": "Experimental investigation on the effects of abrupt wind forcing on deep water gravity waves",
+    "year": 2020
+   },
+   "matched": [
+    "water wave",
+    "free surface",
+    "wave propagation",
+    "deep water",
+    "finite depth"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-02",
+   "in_press": false,
+   "news_date": "2026-11-28",
+   "is_new": true,
+   "bullets": [
+    "Three-layer stratified ocean model with modified gravity and Coriolis rotation",
+    "Finite-depth parameter links shallow, intermediate and deep-water regimes continuously"
    ]
   },
   {
@@ -5057,6 +5096,45 @@
    "in_press": false,
    "news_date": "2026-10-01",
    "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "3724f6b8f8a3",
+   "title": "Energy conservation and wave-decay transfers in an Eulerian-Doppler wave-current model",
+   "authors": [
+    "Guoqiang Liu",
+    "James C. McWilliams",
+    "Maryam R. Al Shehhi"
+   ],
+   "author_count": 3,
+   "venue": "arXiv",
+   "date": "2026-12-06",
+   "year": 2026,
+   "abstract": "We consider the barotropic wave-current equations in which the Eulerian current $\\mathbf{u}$ evolves in Craik-Leibovich vortex-force form and the wave-action equation uses the same current in its Doppler shift. The wave frequency is then $ω_0 = σ+ \\mathbf{k} \\cdot \\mathbf{u}$, where $σ$ is the intrinsic frequency and $\\mathbf{k}$ is the wavevector. For this chosen model we establish two results. First, in the absence of wave decay the model has an exact local energy conservation law. Its energy density is the sum of the Eulerian current energy, the intrinsic wave energy, and the interaction energy $I_E = \\mathbf{u} \\cdot \\mathbf{p}$, where $\\mathbf{p}$ is the wave pseudomomentum. Second, when wave decay transfers all of the lost pseudomomentum locally to the current, energy conservation determines where the lost wave energy goes. Per unit of lost wave action, the unresolved motions receive $σ- \\mathbf{k} \\cdot \\mathbf{s}$, not the full intrinsic energy $σ$. Here $\\mathbf{s} = \\mathbf{p}/D$ is the depth-mean Stokes drift and $D$ is the water depth. The interaction energy links the two results. It adds the Doppler shift $\\mathbf{k} \\cdot \\mathbf{u}$ to the wave energy, and it makes the power of a force $\\mathbf{F}$ on the current equal to $\\mathbf{v} \\cdot \\mathbf{F}$, where $\\mathbf{v} = \\mathbf{u} + \\mathbf{s}$ is the Lagrangian current. Exact barotropic solutions, wave-driven ",
+   "url": "https://arxiv.org/abs/2612.09523",
+   "pdf_url": "https://arxiv.org/pdf/2612.09523v1",
+   "doi": null,
+   "arxiv": "2612.09523",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 57,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:RGFaLdJalmkC",
+    "title": "Enforcing energy conservation in ML-based approximations of nonlinear four-wave interactions",
+    "year": 2026
+   },
+   "matched": [
+    "wave action",
+    "wave energy"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-08",
+   "in_press": false,
+   "news_date": "2026-12-06",
+   "is_new": true,
    "bullets": null
   },
   {
@@ -5532,6 +5610,45 @@
     "Proved local well-posedness, including in critical Besov space",
     "Gave blow-up criterion and finite-time blow-up for certain initial data"
    ]
+  },
+  {
+   "id": "cb2c888835d5",
+   "title": "Group and phase velocity of water waves: an energy-partition analogy with a rolling hoop",
+   "authors": [
+    "Y. Park"
+   ],
+   "author_count": 1,
+   "venue": "European journal of physics",
+   "date": "2026-11-20",
+   "year": 2026,
+   "abstract": "For linear water waves, the ratio of group velocity to phase velocity equals the share of the kinetic energy carried by horizontal motion. A body rolling without slipping splits its kinetic energy between translation and rotation in a fixed ratio. For a hoop the translational share is one half, the deep-water value of the wave ratio. We use the match to build a mechanical analogy for undergraduates who meet phase velocity, group velocity and rolling for the first time. A deep-water wave corresponds to a rolling hoop, the cart. A shallow-water wave, where the ratio is one, corresponds to a body that slides without rotating, the sled. A hoop that slides onto a rough floor and starts to roll changes from a sled to a cart. A swell travelling toward a beach changes from a cart to a sled. Its group velocity is largest where the depth equals the deep-water wavelength divided by 2π. We list where the analogy fails and use the failures as learning tasks. We also give classroom measurement procedures.",
+   "url": "https://doi.org/10.1088/1361-6404/aec51e",
+   "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6404/aec51e/pdf",
+   "doi": "10.1088/1361-6404/aec51e",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar",
+    "OpenAlex"
+   ],
+   "score": 56,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
+    "title": "Experimental investigation on the effects of abrupt wind forcing on deep water gravity waves",
+    "year": 2020
+   },
+   "matched": [
+    "water wave",
+    "deep water",
+    "swell"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-08",
+   "in_press": false,
+   "news_date": "2026-11-20",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "d3b01657f206",
@@ -6193,47 +6310,6 @@
    "bullets": null
   },
   {
-   "id": "c4f17a872a59",
-   "title": "Undertow Structure and Stress Partition Beneath Plunging Breakers",
-   "authors": [
-    "F. de Serio",
-    "M. Mossa"
-   ],
-   "author_count": 2,
-   "venue": "Water Waves",
-   "date": "2026-10-05",
-   "year": 2026,
-   "abstract": "Undertow beneath breaking waves controls nearshore mass balance and sediment transport, yet the transition between the lower wave–bottom-influenced region and the overlying flow affected by breaking-generated turbulence lacks a clear dynamical definition. This study investigates the vertical structure of undertow and turbulence beneath two regular laboratory plunging waves propagating over a sloping bottom, based on detailed velocity measurements. Time-averaged and phase-resolved fields, together with turbulent statistics, reveal a vertically differentiated flow, with a lower region more directly influenced by wave–bottom interaction and an upper region increasingly affected by breaking-generated turbulence. To formalize this structure, a classical undertow model is used as a diagnostic framework linking the lower and upper flow regions, allowing the identification of an effective matching level directly from the measurements. This level is not interpreted as a geometric thickness, but as a data-driven interface linking lower-layer wave-induced dynamics to the overlying flow. An independent stress-ratio analysis shows that this level is generally located near a transition in the measured partition between wave-coherent and turbulent shear stresses, supporting its interpretation as a stress-partitioning elevation rather than a purely fitted parameter. The present data exhibit a ",
-   "url": "https://doi.org/10.1007/s42286-026-00152-x",
-   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42286-026-00152-x.pdf",
-   "doi": "10.1007/s42286-026-00152-x",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar",
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": null,
-   "matched": [
-    "breaking wave",
-    "turbulence",
-    "phase resolved",
-    "data-driven"
-   ],
-   "focus": "domain_ai",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-01",
-   "in_press": false,
-   "news_date": "2026-10-05",
-   "is_new": false,
-   "bullets": [
-    "Lab velocity measurements of undertow and turbulence under two plunging breakers",
-    "Classical undertow model identifies a data-driven matching level between layers",
-    "Matching level sits near transition from wave-coherent to turbulent shear stress"
-   ]
-  },
-  {
    "id": "fee0d004730f",
    "title": "Parameter fitting for boulder transport with wave tank experiments",
    "authors": [
@@ -6422,44 +6498,6 @@
    ]
   },
   {
-   "id": "dcf327fe48ca",
-   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
-   "authors": [
-    "Yixin Xiang",
-    "Yongliang Zhang"
-   ],
-   "author_count": 2,
-   "venue": "Energy Conversion and Management",
-   "date": "2027-02",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
-   "pdf_url": null,
-   "doi": "10.1016/j.enconman.2026.122486",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": true,
-   "news_date": "2026-12-05",
-   "is_new": true,
-   "bullets": null
-  },
-  {
    "id": "296982b21154",
    "title": "Three-component annular freak wave combined with Kuznetsov-Ma soliton of a partially nonlocal 3-coupled nonlinear Schrödinger model",
    "authors": [
@@ -6497,6 +6535,44 @@
    "first_seen": "2026-11-28",
    "in_press": true,
    "news_date": "2026-11-28",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "dcf327fe48ca",
+   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
+   "authors": [
+    "Yixin Xiang",
+    "Yongliang Zhang"
+   ],
+   "author_count": 2,
+   "venue": "Energy Conversion and Management",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
+   "pdf_url": null,
+   "doi": "10.1016/j.enconman.2026.122486",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-05",
+   "in_press": true,
+   "news_date": "2026-12-05",
    "is_new": true,
    "bullets": null
   },
@@ -6805,61 +6881,20 @@
    ]
   },
   {
-   "id": "2d479edbdb98",
-   "title": "A novel dual-bent-duct floating pneumatic wave energy converter for broadband energy conversion and wave attenuation",
+   "id": "c4f17a872a59",
+   "title": "Undertow Structure and Stress Partition Beneath Plunging Breakers",
    "authors": [
-    "Yikuan He",
-    "Yongliang Zhang"
+    "F. de Serio",
+    "M. Mossa"
    ],
    "author_count": 2,
-   "venue": "Renewable Energy",
-   "date": "2026-11",
+   "venue": "Water Waves",
+   "date": "2026-10-05",
    "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.renene.2026.126274",
-   "pdf_url": null,
-   "doi": "10.1016/j.renene.2026.126274",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 53,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-03",
-   "in_press": false,
-   "news_date": "2026-11-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "44fd3730c5e0",
-   "title": "High-Resolution Nearshore Wave Direction Retrievals from X-Band Radar Using an Adapted Slope-Array Method",
-   "authors": [
-    "K. C. Mudd",
-    "W. O'Reilly",
-    "Sean Celona",
-    "M. Haller",
-    "P. Smit",
-    "S. Merrifield"
-   ],
-   "author_count": 6,
-   "venue": "Journal of Atmospheric and Oceanic Technology",
-   "date": "2026-11-02",
-   "year": 2026,
-   "abstract": "Coastal observing platforms typically lack the spatial resolution needed to monitor the transformation of surface gravity waves, which impact nearshore circulation patterns, wave-driven runup, and sediment transport. Previous studies have demonstrated the effectiveness of deriving surface wave information from X-band radar by applying three-dimensional Fast Fourier Transforms (3D FFTs) to backscatter images in the open ocean. Near the coast, however, X-band retrievals are more challenging to interpret since wave fields are spatially inhomogeneous due to bathymetrically driven shoaling and refraction. Here, the classical four-point slope array method, traditionally applied to pressure sensors, is adapted to radar backscatter imagery for estimating wave direction at meter-scale resolution. Using data collected at a planar beach near Point Sal, CA, slope-array-derived wave statistics are compared with in situ Spotter buoys, a spectral refraction model, and the 3D FFT retrieval method. Additionally, a signal-to-noise-based quality control approach is proposed for coastal radar wave measurements to identify sampling conditions that degrade observations and the optimal wave and meteorological conditions for radar-based wave retrievals at this site are characterized. Quality controlled slope array and 3D FFT-based wave retrievals yield RMSE values of 13° and 11° relative to an in situ",
-   "url": "https://doi.org/10.1175/jtech-d-26-0004.1",
-   "pdf_url": null,
-   "doi": "10.1175/jtech-d-26-0004.1",
+   "abstract": "Undertow beneath breaking waves controls nearshore mass balance and sediment transport, yet the transition between the lower wave–bottom-influenced region and the overlying flow affected by breaking-generated turbulence lacks a clear dynamical definition. This study investigates the vertical structure of undertow and turbulence beneath two regular laboratory plunging waves propagating over a sloping bottom, based on detailed velocity measurements. Time-averaged and phase-resolved fields, together with turbulent statistics, reveal a vertically differentiated flow, with a lower region more directly influenced by wave–bottom interaction and an upper region increasingly affected by breaking-generated turbulence. To formalize this structure, a classical undertow model is used as a diagnostic framework linking the lower and upper flow regions, allowing the identification of an effective matching level directly from the measurements. This level is not interpreted as a geometric thickness, but as a data-driven interface linking lower-layer wave-induced dynamics to the overlying flow. An independent stress-ratio analysis shows that this level is generally located near a transition in the measured partition between wave-coherent and turbulent shear stresses, supporting its interpretation as a stress-partitioning elevation rather than a purely fitted parameter. The present data exhibit a ",
+   "url": "https://doi.org/10.1007/s42286-026-00152-x",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42286-026-00152-x.pdf",
+   "doi": "10.1007/s42286-026-00152-x",
    "arxiv": null,
    "sources": [
     "Semantic Scholar",
@@ -6868,64 +6903,23 @@
    "score": 53,
    "similar_to": null,
    "matched": [
-    "wave statistics",
-    "surface gravity wave",
-    "wave field"
+    "breaking wave",
+    "turbulence",
+    "phase resolved",
+    "data-driven"
    ],
-   "focus": "domain",
+   "focus": "domain_ai",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-03",
+   "first_seen": "2026-12-01",
    "in_press": false,
-   "news_date": "2026-11-02",
+   "news_date": "2026-10-05",
    "is_new": false,
    "bullets": [
-    "Four-point slope-array method adapted to X-band radar for nearshore wave direction",
-    "Tested at Point Sal beach against Spotter buoys, refraction model, 3D FFT",
-    "Quality-controlled slope-array and 3D FFT RMSE: 13° and 11°"
+    "Lab velocity measurements of undertow and turbulence under two plunging breakers",
+    "Classical undertow model identifies a data-driven matching level between layers",
+    "Matching level sits near transition from wave-coherent to turbulent shear stress"
    ]
-  },
-  {
-   "id": "5e0a6d8243e2",
-   "title": "Multi-fidelity Hydrodynamic Analysis of a Floating Offshore Wind Turbine",
-   "authors": [
-    "Dimitrios Konispoliatis",
-    "Georgios Papadakis",
-    "Panagiotis Delizisis",
-    "Spyridon Mavrakos",
-    "Ioannis Chatjigeorgiou"
-   ],
-   "author_count": 5,
-   "venue": "Water Waves",
-   "date": "2026-11-10",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1007/s42286-026-00155-8",
-   "pdf_url": null,
-   "doi": "10.1007/s42286-026-00155-8",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 53,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:4DMP91E08xMC",
-    "title": "Experimental investigation of nonlinear forces on a monopile offshore wind turbine foundation under directionally spread waves",
-    "year": 2025
-   },
-   "matched": [
-    "offshore wind",
-    "hydrodynamics",
-    "floating offshore wind"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-03",
-   "in_press": false,
-   "news_date": "2026-11-10",
-   "is_new": false,
-   "bullets": null
   },
   {
    "id": "aad4dba3fefd",
