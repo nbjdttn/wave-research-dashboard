@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 117
+  "with_bullets": 122
  },
  "window_days": 120,
  "new_days": 10,
@@ -2311,7 +2311,10 @@
    "in_press": false,
    "news_date": "2026-12-03",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Water-wave equations reformulated with a parametrised surface, allowing overturning",
+    "A variational principle gives a non-degenerate Hamiltonian, equivalent before breaking"
+   ]
   },
   {
    "id": "8133503c3b18",
@@ -3123,7 +3126,10 @@
    "in_press": false,
    "news_date": "2026-12-04",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "50-year Mediterranean wind and WAVEWATCH III hindcast turned into weather-window products",
+    "Adriatic and Ionian buoy slope improved from 0.73–0.82 to 0.89–0.97"
+   ]
   },
   {
    "id": "f2b34b518db5",
@@ -3918,7 +3924,10 @@
    "in_press": false,
    "news_date": "2026-12-05",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "WavePrism learns global wave-height uncertainty from disagreement among physical models",
+    "Beat every numerical configuration tested and, reportedly, ERA5 against 462 buoys"
+   ]
   },
   {
    "id": "a12b56e8ed8f",
@@ -5135,7 +5144,11 @@
    "in_press": false,
    "news_date": "2026-12-06",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Energy budget derived for a Doppler-coupled wave-current model in vortex-force form",
+    "Exact energy conservation holds, with a wave–current interaction energy term",
+    "Decaying waves pass σ − k·s per unit action to unresolved motions"
+   ]
   },
   {
    "id": "4e5ff1b058a4",
@@ -5648,7 +5661,10 @@
    "in_press": false,
    "news_date": "2026-11-20",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Rolling-hoop analogy for group and phase velocity built for undergraduate teaching",
+    "Deep water maps to a rolling hoop, shallow water to a sliding sled"
+   ]
   },
   {
    "id": "d3b01657f206",

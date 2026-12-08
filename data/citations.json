@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:47:52Z",
+ "generated_at": "2026-12-08T06:53:12Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 294,
@@ -15,7 +15,7 @@
   "located": 275,
   "papers_covered": 55,
   "papers_with_doi": 55,
-  "scholar_citations": 640
+  "scholar_citations": 641
  },
  "by_month": [
   {
@@ -599,7 +599,7 @@
    "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
    "year": 2025,
    "venue": "Journal of Fluid Mechanics",
-   "scholar": 13,
+   "scholar": 14,
    "found": 12,
    "recent": 12,
    "influential": 0

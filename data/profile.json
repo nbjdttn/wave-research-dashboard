@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T06:47:50Z",
- "checked_at": "2026-12-08T06:47:50Z",
+ "generated_at": "2026-12-08T06:53:10Z",
+ "checked_at": "2026-12-08T06:53:10Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -38,8 +38,8 @@
   }
  },
  "metrics": {
-  "citations": 640,
-  "citations_recent": 633,
+  "citations": 641,
+  "citations_recent": 634,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -62,8 +62,8 @@
   "open_access": 49,
   "with_doi": 55,
   "source": "Google Scholar",
-  "as_of": "2026-12-07",
-  "scholar_live": false,
+  "as_of": "2026-12-08",
+  "scholar_live": true,
   "openalex": {
    "works_count": 81,
    "cited_by_count": 595,
@@ -107,8 +107,8 @@
   }
  },
  "scholar_snapshot": {
-  "citations": 640,
-  "citations_recent": 633,
+  "citations": 641,
+  "citations_recent": 634,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -148,7 +148,7 @@
     "count": 283
    }
   ],
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "interests": [
    "Ocean Engineering",
    "Rogue wave",
@@ -159,8 +159,8 @@
    "Thomas Adcock",
    "Thomas Monahan",
    "Jun Zang",
-   "Ton van den Bremer",
    "Haoyu Ding",
+   "Ton van den Bremer",
    "Stephen Roberts",
    "Harry B. Bingham",
    "Adrian Callaghan",
@@ -291,7 +291,7 @@
    "id": "wsi",
    "label": "Wave–structure interaction",
    "count": 15,
-   "citations": 174,
+   "citations": 175,
    "journal": 10
   },
   {
@@ -343,14 +343,14 @@
   {
    "name": "Thomas Adcock",
    "count": 56,
-   "citations": 454,
+   "citations": 455,
    "first_year": 2019,
    "last_year": 2026
   },
   {
    "name": "Paul H. Taylor",
    "count": 19,
-   "citations": 171,
+   "citations": 172,
    "first_year": 2019,
    "last_year": 2026
   },
@@ -371,7 +371,7 @@
   {
    "name": "Jun Zang",
    "count": 13,
-   "citations": 107,
+   "citations": 108,
    "first_year": 2023,
    "last_year": 2026
   },
@@ -385,14 +385,14 @@
   {
    "name": "Haoyu Ding",
    "count": 11,
-   "citations": 86,
+   "citations": 87,
    "first_year": 2023,
    "last_year": 2025
   },
   {
    "name": "Saishuai Dai",
    "count": 11,
-   "citations": 80,
+   "citations": 81,
    "first_year": 2019,
    "last_year": 2025
   },
@@ -469,14 +469,14 @@
   {
    "name": "Guangwei Zhao",
    "count": 4,
-   "citations": 25,
+   "citations": 26,
    "first_year": 2023,
    "last_year": 2025
   },
   {
    "name": "Thobani Hlophe",
    "count": 4,
-   "citations": 24,
+   "citations": 25,
    "first_year": 2025,
    "last_year": 2025
   },
@@ -602,7 +602,7 @@
   {
    "name": "Cormac Reale",
    "count": 2,
-   "citations": 13,
+   "citations": 14,
    "first_year": 2025,
    "last_year": 2025
   },
@@ -765,7 +765,7 @@
   {
    "name": "Journal of Fluid Mechanics",
    "count": 7,
-   "citations": 141
+   "citations": 142
   },
   {
    "name": "Coastal Engineering",
@@ -1504,6 +1504,51 @@
    ]
   },
   {
+   "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
+   "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
+   "authors": [
+    "Haoyu Ding",
+    "Tianning Tang",
+    "Paul H. Taylor",
+    "Thomas A. A. Adcock",
+    "Guangwei Zhao",
+    "Saishuai Dai",
+    "Thobani Hlophe",
+    "Cormac Reale",
+    "Jun Zang"
+   ],
+   "authors_truncated": false,
+   "me_index": 1,
+   "role": "middle",
+   "year": 2025,
+   "date": "2025-10-15",
+   "venue": "Journal of Fluid Mechanics",
+   "venue_detail": "1021, A24",
+   "citations": 14,
+   "citations_source": "scholar",
+   "origin": "scholar",
+   "doi": "10.1017/jfm.2025.10738",
+   "url": "https://doi.org/10.1017/jfm.2025.10738",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:NMxIlDl6LWMC",
+   "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/56036E7332177EB2D8AC31C99D3578FD/S0022112025107386a.pdf/div-class-title-an-investigation-of-the-secondary-load-cycle-associated-with-wave-scattering-in-severe-wave-cylinder-interactions-div.pdf",
+   "abstract": "This research examines in detail the complex nonlinear forces generated when steep waves interact with vertical cylindrical structures, such as those typically used as offshore wind turbine foundations. These interactions, particularly the nonlinear wave forces associated with the secondary load cycle, present unanswered questions about how they are triggered. Our experimental campaigns underscore the occurrence of the secondary load cycle. We also investigate how the vertical distributions of the scattering force, pressure field and wave field affect the nonlinear wave forces associated with the secondary load cycle phenomena. A phase-based harmonic separation method isolates harmonic components of the scattering force’s vertical distribution, pressure field and wave field. This approach facilitates the clear separation of individual harmonics by controlling the phase of incident waves, which offers new insights into the mechanisms of the secondary load cycle. Our findings highlight the importance of complex nonlinear wave–structure interactions in this context. In certain wave regimes, nonlinear forces are locally larger than the linear forces, highlighting the need to consider the secondary load cycle in structural design. In addition, a novel discovery emerges from our comparative analysis, whereby very high-frequency (over the fifth in harmonic and order) oscillations, strongly correlated to wave steepness, have the potential to play a role in structural fatigue. This new in-depth analysis provides a unique insight regarding the complex interplay between severe waves and typical cylindrical offshore structures, adding to our understanding of the secondary load cycle for applications related to offshore wind turbine foundations.",
+   "institutions": [
+    "The University of Western Australia",
+    "University of Bath",
+    "University of Manchester",
+    "University of Oxford",
+    "University of Strathclyde"
+   ],
+   "countries": [
+    "AU",
+    "GB"
+   ],
+   "type": "journal",
+   "themes": [
+    "wsi"
+   ]
+  },
+  {
    "id": "dofRHEwAAAAJ:RHpTSmoSYBkC",
    "title": "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
    "authors": [
@@ -1538,51 +1583,6 @@
     "physics",
     "tides",
     "ml"
-   ]
-  },
-  {
-   "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
-   "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
-   "authors": [
-    "Haoyu Ding",
-    "Tianning Tang",
-    "Paul H. Taylor",
-    "Thomas A. A. Adcock",
-    "Guangwei Zhao",
-    "Saishuai Dai",
-    "Thobani Hlophe",
-    "Cormac Reale",
-    "Jun Zang"
-   ],
-   "authors_truncated": false,
-   "me_index": 1,
-   "role": "middle",
-   "year": 2025,
-   "date": "2025-10-15",
-   "venue": "Journal of Fluid Mechanics",
-   "venue_detail": "1021, A24",
-   "citations": 13,
-   "citations_source": "scholar",
-   "origin": "scholar",
-   "doi": "10.1017/jfm.2025.10738",
-   "url": "https://doi.org/10.1017/jfm.2025.10738",
-   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:NMxIlDl6LWMC",
-   "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/56036E7332177EB2D8AC31C99D3578FD/S0022112025107386a.pdf/div-class-title-an-investigation-of-the-secondary-load-cycle-associated-with-wave-scattering-in-severe-wave-cylinder-interactions-div.pdf",
-   "abstract": "This research examines in detail the complex nonlinear forces generated when steep waves interact with vertical cylindrical structures, such as those typically used as offshore wind turbine foundations. These interactions, particularly the nonlinear wave forces associated with the secondary load cycle, present unanswered questions about how they are triggered. Our experimental campaigns underscore the occurrence of the secondary load cycle. We also investigate how the vertical distributions of the scattering force, pressure field and wave field affect the nonlinear wave forces associated with the secondary load cycle phenomena. A phase-based harmonic separation method isolates harmonic components of the scattering force’s vertical distribution, pressure field and wave field. This approach facilitates the clear separation of individual harmonics by controlling the phase of incident waves, which offers new insights into the mechanisms of the secondary load cycle. Our findings highlight the importance of complex nonlinear wave–structure interactions in this context. In certain wave regimes, nonlinear forces are locally larger than the linear forces, highlighting the need to consider the secondary load cycle in structural design. In addition, a novel discovery emerges from our comparative analysis, whereby very high-frequency (over the fifth in harmonic and order) oscillations, strongly correlated to wave steepness, have the potential to play a role in structural fatigue. This new in-depth analysis provides a unique insight regarding the complex interplay between severe waves and typical cylindrical offshore structures, adding to our understanding of the secondary load cycle for applications related to offshore wind turbine foundations.",
-   "institutions": [
-    "The University of Western Australia",
-    "University of Bath",
-    "University of Manchester",
-    "University of Oxford",
-    "University of Strathclyde"
-   ],
-   "countries": [
-    "AU",
-    "GB"
-   ],
-   "type": "journal",
-   "themes": [
-    "wsi"
    ]
   },
   {
@@ -4029,39 +4029,39 @@
   },
   {
    "date": "2026-12-08",
-   "citations": 640,
+   "citations": 641,
    "h_index": 16,
    "i10_index": 29,
    "outputs": 77,
-   "scholar": false,
+   "scholar": true,
    "oa_citations": 595,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
-   "ok": false,
-   "checked": "2026-12-08T06:47:50Z",
-   "note": "scholar.google.com: HTTP 403 for https://scholar.google.com/citations",
-   "last_success": "2026-12-07T06:55:50Z"
+   "ok": true,
+   "checked": "2026-12-08T06:53:10Z",
+   "note": "78 items",
+   "last_success": "2026-12-08T06:53:10Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2026-12-08T06:47:50Z",
+   "checked": "2026-12-08T06:53:10Z",
    "note": "45 works",
-   "last_success": "2026-12-08T06:47:50Z"
+   "last_success": "2026-12-08T06:53:10Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2026-12-08T06:47:50Z",
+   "checked": "2026-12-08T06:53:10Z",
    "note": "",
-   "last_success": "2026-12-08T06:47:50Z"
+   "last_success": "2026-12-08T06:53:10Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2026-12-08T06:47:50Z",
+   "checked": "2026-12-08T06:53:10Z",
    "note": "56 records cached",
-   "last_success": "2026-12-08T06:47:50Z"
+   "last_success": "2026-12-08T06:53:10Z"
   }
  }
 }

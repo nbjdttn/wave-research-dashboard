@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T07:05:00Z",
+ "generated_at": "2026-12-08T07:05:00Z",
  "by": "Claude (agent pass)",
  "headline": "Horizon wave and tidal call open to March",
  "items": [
   {"kind": "funding", "title": "Horizon wave and tidal call open until 31 March", "text": "One €43m Innovation Action; approach likely coordinators now with a one-page offer of your contribution.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
   {"kind": "funding", "title": "RISEnergy: free time at European wave basins and flumes", "text": "Facility access plus travel for up to three months; next call expected spring 2027, about 2 in 3 funded.", "url": "#funding/scheme-risenergy-transnational-access"},
-  {"kind": "paper", "title": "Superposed wind, wave and current loads miss monopile peaks", "text": "CFD shows superposition matches mean surge but underestimates peak load by 20%; a Gaussian-process surrogate reaches R² 0.93.", "url": "https://doi.org/10.1016/j.oceaneng.2026.129806"},
-  {"kind": "paper", "title": "Agent-guided equation discovery across seven methods", "text": "LegoSR recovers more noisy PDEs than seven expert-tuned methods combined.", "url": "https://doi.org/10.48550/arxiv.2610.33465"}
+  {"kind": "paper", "title": "Global wave uncertainty learned from model disagreement", "text": "WavePrism gives hourly global wave-height distributions and beats every numerical setup tested against 462 buoys.", "url": "https://doi.org/10.31223/x5kr7x"},
+  {"kind": "paper", "title": "Energy budget of Doppler-coupled waves and currents", "text": "Liu, McWilliams and Al Shehhi show exact energy conservation; decaying waves pass σ − k·s per unit action onward.", "url": "https://arxiv.org/abs/2612.09523"}
  ]
 }
