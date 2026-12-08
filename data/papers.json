@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T06:51:27Z",
+ "generated_at": "2026-12-08T16:43:42Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 122
+  "with_bullets": 120
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,31 +12,31 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-08T06:47:55Z"
+   "checked": "2026-12-08T16:40:13Z"
   },
   "arxiv": {
    "ok": true,
    "added": 388,
-   "checked": "2026-12-08T06:49:53Z"
+   "checked": "2026-12-08T16:41:42Z"
   },
   "crossref": {
    "ok": true,
    "added": 433,
-   "checked": "2026-12-08T06:51:18Z"
+   "checked": "2026-12-08T16:43:30Z"
   },
   "openalex": {
    "ok": true,
    "added": 299,
-   "checked": "2026-12-08T06:51:21Z"
+   "checked": "2026-12-08T16:43:36Z"
   },
   "citing": {
    "ok": true,
-   "added": 31,
-   "checked": "2026-12-08T06:51:21Z"
+   "added": 32,
+   "checked": "2026-12-08T16:43:36Z"
   }
  },
  "counts": {
-  "candidates": 1449,
+  "candidates": 1450,
   "kept": 186,
   "citing": 46,
   "new": 30
@@ -2276,7 +2276,7 @@
    ]
   },
   {
-   "id": "ac62465b87bb",
+   "id": "d34f7b23e5e0",
    "title": "A Hamiltonian Description of Overturning Water Waves",
    "authors": [
     "Alan Riquier"
@@ -2286,9 +2286,9 @@
    "date": "2026-12-03",
    "year": 2026,
    "abstract": "This work supplements an unpublished article of Craig (2017). We propose a generalisation of the Water Waves equations (Zakharov (1968), Craig & Sulem (1993)) in any physical dimension where the fluid's free surface is represented using a parametrised surface, in lieu of the graph of some function. Thus, it describes possibly-overturning oceanic surface waves. This reformulation of the incompressible free-surface Euler equations makes use of the velocity potential and therefore presupposes that the initial condition is irrotational. The normal advection of the free surface is achieved in a Lagrangian manner while the tangential movement is prescribed but arbitrarily-chosen. A variational principle for breaking waves is introduced, wherein the tangential velocity is enforced via a constraint. It naturally leads to a non-degenerate Hamiltonian structure, i.e. describing both the normal and the tangential movements of the free surface. The link with the conventional Water Waves equations is emphasised by proving equivalence of both systems whenever no breaking happens.",
-   "url": "https://arxiv.org/abs/2612.06441",
+   "url": "https://doi.org/10.48550/arxiv.2612.06441",
    "pdf_url": "https://arxiv.org/pdf/2612.06441",
-   "doi": null,
+   "doi": "10.48550/arxiv.2612.06441",
    "arxiv": null,
    "sources": [
     "OpenAlex"
@@ -2307,14 +2307,11 @@
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-07",
+   "first_seen": "2026-12-08",
    "in_press": false,
    "news_date": "2026-12-03",
    "is_new": true,
-   "bullets": [
-    "Water-wave equations reformulated with a parametrised surface, allowing overturning",
-    "A variational principle gives a non-degenerate Hamiltonian, equivalent before breaking"
-   ]
+   "bullets": null
   },
   {
    "id": "8133503c3b18",
@@ -3130,6 +3127,46 @@
     "50-year Mediterranean wind and WAVEWATCH III hindcast turned into weather-window products",
     "Adriatic and Ionian buoy slope improved from 0.73–0.82 to 0.89–0.97"
    ]
+  },
+  {
+   "id": "090a99aaa5d8",
+   "title": "Impact of Wind Forcing Resolution on Modeled Wave Extremes at the Coastal Boundary",
+   "authors": [
+    "I. B. O. Villalba",
+    "Mitchell D. Harley",
+    "Ashish Sharma"
+   ],
+   "author_count": 3,
+   "venue": "Geophysical Research Letters",
+   "date": "2026-08-11",
+   "year": 2026,
+   "abstract": "Accurate wind forcing is essential for modeling extreme wave conditions. This study evaluates how wind resolution influences the representation of maximum wind speeds and the simulation of maximum significant wave heights across two cyclone environments: extratropical cyclones in Australia and tropical cyclones in the Philippines. Using an event‐based approach, the SWAN wave model was forced with five wind data sets derived from BARRA‐R2 (0.11°, 0.25°, 1°) and ERA5 (0.25°, 1°) reanalyses. Coarse‐resolution winds exhibit larger biases in maximum wind speeds and wave heights, with greater sensitivity near the coast. Resolution effects were more consistent under extratropical cyclones and more spatially variable under tropical cyclones, with coastal geometry and topography also influencing differences. These biases arise from the inability of coarse wind fields to resolve steep wind gradients near cyclone cores and coastal zones. The results highlight the importance of high‐resolution wind forcing for improving wave extreme simulations at the coastal boundary.",
+   "url": "https://doi.org/10.1029/2026gl124609",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL124609",
+   "doi": "10.1029/2026gl124609",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 63,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:blknAaTinKkC",
+    "title": "Experimental design and analysis of the evolution of unidirectional wind wave interaction",
+    "year": 2025
+   },
+   "matched": [
+    "extreme wave",
+    "wave height",
+    "wave model"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-08",
+   "in_press": false,
+   "news_date": "2026-08-11",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "f2b34b518db5",
@@ -3985,16 +4022,16 @@
    "id": "d4431cf8253d",
    "title": "Investigation into effect of non-collinear current on regular and irregular waves using wave-current interaction basin experiments",
    "authors": [
-    "Haoyu Li",
-    "Kai Wei",
+    "Hao-Yu Li",
+    "K. Wei",
     "Yanchao He",
-    "Chunlin Du",
-    "Yongle Li",
-    "Shunquan Qin"
+    "Chun-Lin Du",
+    "Yong-Le Li",
+    "Shun-Quan Qin"
    ],
    "author_count": 6,
    "venue": "Ocean Engineering",
-   "date": "2026-09",
+   "date": "2026-09-01",
    "year": 2026,
    "abstract": null,
    "url": "https://doi.org/10.1016/j.oceaneng.2026.127501",
@@ -4002,7 +4039,6 @@
    "doi": "10.1016/j.oceaneng.2026.127501",
    "arxiv": null,
    "sources": [
-    "Crossref",
     "Semantic Scholar"
    ],
    "score": 60,
@@ -6894,47 +6930,6 @@
     "Combined SWOT/CFOSAT observations with SWAN simulations of Arabian Sea Great Whirl",
     "Lower wave height where waves follow currents, higher where opposing",
     "Stronger wind-wave growth weakens the current signature on wave height"
-   ]
-  },
-  {
-   "id": "c4f17a872a59",
-   "title": "Undertow Structure and Stress Partition Beneath Plunging Breakers",
-   "authors": [
-    "F. de Serio",
-    "M. Mossa"
-   ],
-   "author_count": 2,
-   "venue": "Water Waves",
-   "date": "2026-10-05",
-   "year": 2026,
-   "abstract": "Undertow beneath breaking waves controls nearshore mass balance and sediment transport, yet the transition between the lower wave–bottom-influenced region and the overlying flow affected by breaking-generated turbulence lacks a clear dynamical definition. This study investigates the vertical structure of undertow and turbulence beneath two regular laboratory plunging waves propagating over a sloping bottom, based on detailed velocity measurements. Time-averaged and phase-resolved fields, together with turbulent statistics, reveal a vertically differentiated flow, with a lower region more directly influenced by wave–bottom interaction and an upper region increasingly affected by breaking-generated turbulence. To formalize this structure, a classical undertow model is used as a diagnostic framework linking the lower and upper flow regions, allowing the identification of an effective matching level directly from the measurements. This level is not interpreted as a geometric thickness, but as a data-driven interface linking lower-layer wave-induced dynamics to the overlying flow. An independent stress-ratio analysis shows that this level is generally located near a transition in the measured partition between wave-coherent and turbulent shear stresses, supporting its interpretation as a stress-partitioning elevation rather than a purely fitted parameter. The present data exhibit a ",
-   "url": "https://doi.org/10.1007/s42286-026-00152-x",
-   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42286-026-00152-x.pdf",
-   "doi": "10.1007/s42286-026-00152-x",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar",
-    "Crossref"
-   ],
-   "score": 53,
-   "similar_to": null,
-   "matched": [
-    "breaking wave",
-    "turbulence",
-    "phase resolved",
-    "data-driven"
-   ],
-   "focus": "domain_ai",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-01",
-   "in_press": false,
-   "news_date": "2026-10-05",
-   "is_new": false,
-   "bullets": [
-    "Lab velocity measurements of undertow and turbulence under two plunging breakers",
-    "Classical undertow model identifies a data-driven matching level between layers",
-    "Matching level sits near transition from wave-coherent to turbulent shear stress"
    ]
   },
   {
