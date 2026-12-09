@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T16:43:42Z",
+ "generated_at": "2026-12-09T06:51:46Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 120
+  "with_bullets": 119
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-08T16:40:13Z"
+   "checked": "2026-12-09T06:48:20Z"
   },
   "arxiv": {
    "ok": true,
    "added": 388,
-   "checked": "2026-12-08T16:41:42Z"
+   "checked": "2026-12-09T06:49:49Z"
   },
   "crossref": {
    "ok": true,
-   "added": 433,
-   "checked": "2026-12-08T16:43:30Z"
+   "added": 435,
+   "checked": "2026-12-09T06:51:34Z"
   },
   "openalex": {
    "ok": true,
-   "added": 299,
-   "checked": "2026-12-08T16:43:36Z"
+   "added": 300,
+   "checked": "2026-12-09T06:51:41Z"
   },
   "citing": {
    "ok": true,
    "added": 32,
-   "checked": "2026-12-08T16:43:36Z"
+   "checked": "2026-12-09T06:51:41Z"
   }
  },
  "counts": {
-  "candidates": 1450,
+  "candidates": 1453,
   "kept": 186,
   "citing": 46,
-  "new": 30
+  "new": 24
  },
  "papers": [
   {
@@ -832,7 +832,7 @@
    "first_seen": "2026-11-28",
    "in_press": true,
    "news_date": "2026-11-28",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -1157,7 +1157,7 @@
    "first_seen": "2026-12-02",
    "in_press": false,
    "news_date": "2026-11-28",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Wave-tank PIV and large-eddy simulations of wind over shoaling waves",
     "Drag coefficient rises with shoaling, even after depth-induced breaking",
@@ -4615,7 +4615,7 @@
    "first_seen": "2026-11-28",
    "in_press": true,
    "news_date": "2026-11-28",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -4889,6 +4889,46 @@
    ]
   },
   {
+   "id": "1bb7f5dfd292",
+   "title": "Excitation regulation of ring-structured freak wave and two-bright-one-dark soliton compounds with partially nonlocal property",
+   "authors": [
+    "Rumeng Zhao",
+    "Lingwei Hu",
+    "Jinkun Wang",
+    "Jing Yang",
+    "Jitao Li"
+   ],
+   "author_count": 5,
+   "venue": "Chaos, Solitons & Fractals",
+   "date": "2026-11",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.chaos.2026.119083",
+   "pdf_url": null,
+   "doi": "10.1016/j.chaos.2026.119083",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 58,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
+    "title": "Preliminary investigation on statistical properties of extreme waves under unsteady wind",
+    "year": 2021
+   },
+   "matched": [
+    "freak wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinghua Wang",
+   "first_seen": "2026-12-09",
+   "in_press": false,
+   "news_date": "2026-11-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "57928031734e",
    "title": "Interpretation of soliton energy ratios in directional wave fields",
    "authors": [
@@ -5016,7 +5056,7 @@
    "first_seen": "2026-12-02",
    "in_press": false,
    "news_date": "2026-11-28",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Three-layer stratified ocean model with modified gravity and Coriolis rotation",
     "Finite-depth parameter links shallow, intermediate and deep-water regimes continuously"
@@ -6550,47 +6590,6 @@
    ]
   },
   {
-   "id": "296982b21154",
-   "title": "Three-component annular freak wave combined with Kuznetsov-Ma soliton of a partially nonlocal 3-coupled nonlinear Schrödinger model",
-   "authors": [
-    "Rumeng Zhao",
-    "Ruijie Li",
-    "Enqi Hou",
-    "Jing Yang",
-    "Yu Zhu",
-    "Jitao Li"
-   ],
-   "author_count": 6,
-   "venue": "Wave Motion",
-   "date": "2027-02",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.wavemoti.2026.103890",
-   "pdf_url": null,
-   "doi": "10.1016/j.wavemoti.2026.103890",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:UebtZRa9Y70C",
-    "title": "Quantitative prediction of the freak wave occurrence probability in co-propagating mixed waves",
-    "year": 2023
-   },
-   "matched": [
-    "freak wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Jinxuan Li",
-   "first_seen": "2026-11-28",
-   "in_press": true,
-   "news_date": "2026-11-28",
-   "is_new": true,
-   "bullets": null
-  },
-  {
    "id": "dcf327fe48ca",
    "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
    "authors": [
@@ -6629,6 +6628,47 @@
    "bullets": null
   },
   {
+   "id": "296982b21154",
+   "title": "Three-component annular freak wave combined with Kuznetsov-Ma soliton of a partially nonlocal 3-coupled nonlinear Schrödinger model",
+   "authors": [
+    "Rumeng Zhao",
+    "Ruijie Li",
+    "Enqi Hou",
+    "Jing Yang",
+    "Yu Zhu",
+    "Jitao Li"
+   ],
+   "author_count": 6,
+   "venue": "Wave Motion",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.wavemoti.2026.103890",
+   "pdf_url": null,
+   "doi": "10.1016/j.wavemoti.2026.103890",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:UebtZRa9Y70C",
+    "title": "Quantitative prediction of the freak wave occurrence probability in co-propagating mixed waves",
+    "year": 2023
+   },
+   "matched": [
+    "freak wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinxuan Li",
+   "first_seen": "2026-11-28",
+   "in_press": true,
+   "news_date": "2026-11-28",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "36bcea742591",
    "title": "1:2 Internal resonance of cable-supported V-shaped beam structures in twin-rotor floating offshore wind turbines",
    "authors": [
@@ -6664,7 +6704,7 @@
    "first_seen": "2026-11-28",
    "in_press": true,
    "news_date": "2026-11-28",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -6883,54 +6923,6 @@
    "news_date": "2026-10-01",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "140a55cdb311",
-   "title": "Monsoon‐Driven Wave–Current Interactions in the Arabian Sea Great Whirl: Wave Footprints Observed by SWOT/CFOSAT and Simulated by SWAN",
-   "authors": [
-    "Jin Wang",
-    "Wenjin Sun",
-    "Yindi Wang",
-    "Changming Dong"
-   ],
-   "author_count": 4,
-   "venue": "Journal of Geophysical Research: Oceans",
-   "date": "2026-10",
-   "year": 2026,
-   "abstract": "The Arabian Sea Great Whirl (GW) is a large, quasi‐stationary anticyclonic eddy that develops under the southwest monsoon, combining strong surface‐current shear with an energetic and seasonally organized wavefield. This setting provides a distinctive natural laboratory for examining wave–current interactions beyond the transient mid‐latitude regimes emphasized in previous work. Here we ask whether the GW produces a coherent and observable significant‐wave‐height (SWH) footprint, how the relative orientation of waves and currents controls its asymmetry, and how monsoon wind forcing regulates the relative importance of wind‐driven wave growth and current‐induced modulation. We combine multi‐satellite observations with SWAN (Simulating Waves Nearshore) numerical simulations to address these questions. The GW exhibits an asymmetric SWH pattern, with lower SWH where waves and currents align and higher SWH where they oppose, consistent with current‐induced refraction and wave‐energy redistribution. Wave–current modulation strengthens when eddy‐current gradients dominate the background wavefield, while stronger wind‐wave growth diminishes the current signature. Multiscale spectral analysis reveals scale‐dependent redistribution of SWH variability over the resolvable mesoscale range. Surface Water and Ocean Topography (SWOT) and Surface Waves Investigation and Monitoring onboard the C",
-   "url": "https://doi.org/10.1029/2026jc024636",
-   "pdf_url": null,
-   "doi": "10.1029/2026jc024636",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 53,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:blknAaTinKkC",
-    "title": "Experimental design and analysis of the evolution of unidirectional wind wave interaction",
-    "year": 2025
-   },
-   "matched": [
-    "wave energy",
-    "wind wave",
-    "wave height",
-    "wave modeling",
-    "wave growth",
-    "wave-current interaction"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Jinghua Wang",
-   "first_seen": "2026-12-03",
-   "in_press": false,
-   "news_date": "2026-10-01",
-   "is_new": false,
-   "bullets": [
-    "Combined SWOT/CFOSAT observations with SWAN simulations of Arabian Sea Great Whirl",
-    "Lower wave height where waves follow currents, higher where opposing",
-    "Stronger wind-wave growth weakens the current signature on wave height"
-   ]
   },
   {
    "id": "aad4dba3fefd",
