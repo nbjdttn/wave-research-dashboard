@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T06:48:16Z",
- "checked_at": "2026-12-09T06:48:16Z",
+ "generated_at": "2026-12-09T06:55:13Z",
+ "checked_at": "2026-12-09T06:55:13Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -60,10 +60,10 @@
   "coauthors": 87,
   "ml_share": 0.36,
   "open_access": 49,
-  "with_doi": 55,
+  "with_doi": 56,
   "source": "Google Scholar",
-  "as_of": "2026-12-08",
-  "scholar_live": false,
+  "as_of": "2026-12-09",
+  "scholar_live": true,
   "openalex": {
    "works_count": 81,
    "cited_by_count": 596,
@@ -148,7 +148,7 @@
     "count": 283
    }
   ],
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "interests": [
    "Ocean Engineering",
    "Rogue wave",
@@ -1311,27 +1311,27 @@
    "id": "dofRHEwAAAAJ:pqnbT2bcN3wC",
    "title": "On estimating superharmonic bound waves for unidirectional water waves",
    "authors": [
-    "X Liu",
-    "T Tang",
-    "P Taylor",
-    "W Mostert",
-    "T Adcock"
+    "Xinyu Liu",
+    "Tianning Tang",
+    "Paul H. Taylor",
+    "Wouter Mostert",
+    "Thomas A.A. Adcock"
    ],
    "authors_truncated": false,
    "me_index": 1,
    "role": "middle",
    "year": 2026,
-   "date": null,
+   "date": "2026-12-09",
    "venue": "Journal of Fluid Mechanics",
    "venue_detail": null,
    "citations": 0,
    "citations_source": "scholar",
    "origin": "scholar",
-   "doi": null,
-   "url": null,
+   "doi": "10.1017/jfm.2026.12406",
+   "url": "https://doi.org/10.1017/jfm.2026.12406",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:pqnbT2bcN3wC",
    "oa_url": null,
-   "abstract": null,
+   "abstract": "This paper develops an approximate approach for the direct reconstruction of superharmonic bound waves associated with a given free wave. At present, exact approaches exist for second- and third-order irregular multidirectional waves, however, for higher orders only results for monochromatic waves exist. In addition, the computational demands of the exact formulations, particularly at third order, makes this calculation impractical for many applications involving realistic broadband wave groups. We introduce a variable wavenumber approximation for the superharmonic, which yields a convolutionally separable structure suitable for evaluation using the fast Fourier transform. This formulation allows superharmonic interactions of up to the fifth order to be computed efficiently using convolution operations, reducing the computational cost to script upper O left parenthesis upper N Subscript g Baseline log upper N Subscript g Baseline right parenthesis O ( N g log ⁡ N g ) $\\mathcal{O}(N_g\\log N_g)$ , where upper N Subscript g N g $N_g$ is the number of spatial grid points, and avoiding the combinatorial growth associated with exact wave-interaction-kernel evaluation. The method is validated against exact interaction theory at second and third orders and against fully nonlinear simulations at higher orders. The agreement with the monochromatic Stokes limit and the permutation symmetry together remove the first-order bandwidth error, so that the leading local kernel error is quadratic in bandwidth with a depth-dependent coefficient. The formulation therefore provides an efficient framework for the direct, phase-resolved reconstruction of superharmonic surface elevation and surface velocity potential from a prescribed free-wave field.",
    "institutions": [],
    "countries": [],
    "type": "journal",
@@ -4043,35 +4043,35 @@
    "h_index": 16,
    "i10_index": 29,
    "outputs": 77,
-   "scholar": false,
+   "scholar": true,
    "oa_citations": 596,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
-   "ok": false,
-   "checked": "2026-12-09T06:48:16Z",
-   "note": "scholar.google.com: HTTP 403 for https://scholar.google.com/citations",
-   "last_success": "2026-12-08T06:53:10Z"
+   "ok": true,
+   "checked": "2026-12-09T06:55:13Z",
+   "note": "78 items",
+   "last_success": "2026-12-09T06:55:13Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2026-12-09T06:48:16Z",
+   "checked": "2026-12-09T06:55:13Z",
    "note": "46 works",
-   "last_success": "2026-12-09T06:48:16Z"
+   "last_success": "2026-12-09T06:55:13Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2026-12-09T06:48:16Z",
+   "checked": "2026-12-09T06:55:13Z",
    "note": "",
-   "last_success": "2026-12-09T06:48:16Z"
+   "last_success": "2026-12-09T06:55:13Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2026-12-09T06:48:16Z",
-   "note": "56 records cached",
-   "last_success": "2026-12-09T06:48:16Z"
+   "checked": "2026-12-09T06:55:13Z",
+   "note": "57 records cached",
+   "last_success": "2026-12-09T06:55:13Z"
   }
  }
 }

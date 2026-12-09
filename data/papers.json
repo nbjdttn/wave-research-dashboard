@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 119
+  "with_bullets": 121
  },
  "window_days": 120,
  "new_days": 10,
@@ -2311,7 +2311,10 @@
    "in_press": false,
    "news_date": "2026-12-03",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Water-wave equations reformulated with a parametrised surface, allowing overturning",
+    "A variational principle gives a non-degenerate Hamiltonian, equivalent before breaking"
+   ]
   },
   {
    "id": "8133503c3b18",
@@ -3166,7 +3169,10 @@
    "in_press": false,
    "news_date": "2026-08-11",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "SWAN forced with five reanalysis wind sets for Australian and Philippine cyclones",
+    "Coarse winds bias peak wave heights most near the coast"
+   ]
   },
   {
    "id": "f2b34b518db5",
