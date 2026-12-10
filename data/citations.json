@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-09T18:55:55Z",
+ "generated_at": "2026-12-10T06:49:47Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
-  "citing_papers": 294,
-  "links": 435,
+  "citing_papers": 296,
+  "links": 437,
   "self": 28,
   "collaborator": 79,
-  "independent": 187,
+  "independent": 189,
   "influential": 6,
-  "last_12_months": 133,
+  "last_12_months": 135,
   "countries": 46,
-  "institutions": 358,
-  "venues": 93,
-  "located": 275,
+  "institutions": 364,
+  "venues": 94,
+  "located": 277,
   "papers_covered": 56,
   "papers_with_doi": 56,
   "scholar_citations": 641
@@ -304,7 +304,7 @@
   },
   {
    "month": "2026-12",
-   "count": 10
+   "count": 12
   }
  ],
  "by_year": [
@@ -354,13 +354,13 @@
    "year": 2026,
    "self": 1,
    "collaborator": 35,
-   "independent": 96
+   "independent": 98
   }
  ],
  "venues": [
   {
    "name": "Ocean Engineering",
-   "count": 64
+   "count": 65
   },
   {
    "name": "The Physics of Fluids",
@@ -402,7 +402,7 @@
  "countries": [
   {
    "code": "CN",
-   "count": 157
+   "count": 158
   },
   {
    "code": "GB",
@@ -600,8 +600,8 @@
    "year": 2025,
    "venue": "Journal of Fluid Mechanics",
    "scholar": 14,
-   "found": 12,
-   "recent": 12,
+   "found": 13,
+   "recent": 13,
    "influential": 0
   },
   {
@@ -730,8 +730,8 @@
    "year": 2025,
    "venue": "Nature Communications",
    "scholar": 13,
-   "found": 8,
-   "recent": 5,
+   "found": 9,
+   "recent": 6,
    "influential": 0
   },
   {
@@ -1009,6 +1009,22 @@
    ]
   },
   {
+   "title": "Surrogate modelling of coupled wind, wave, and current loads on monopile offshore wind turbines",
+   "venue": "Ocean Engineering",
+   "date": "2027-02-01",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129806",
+   "kind": "independent",
+   "authors": [
+    "A. Hilo",
+    "F. Nieto",
+    "B. Ahn"
+   ],
+   "n_authors": 7,
+   "cites": [
+    "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions"
+   ]
+  },
+  {
    "title": "Extreme responses and asymmetric loading of an FPSO with a soft yoke mooring system under wind-sea–swell directional misalignment",
    "venue": "Ocean Engineering",
    "date": "2027-02-01",
@@ -1041,6 +1057,22 @@
    ]
   },
   {
+   "title": "Slope Geohazards: Linking Databases, Failure Mechanisms, and Risk Assessment",
+   "venue": "Géosciences",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.3390/geosciences16120514",
+   "kind": "independent",
+   "authors": [
+    "Chong Xu",
+    "Sai-Er Wu",
+    "Xiao-Yi Shao"
+   ],
+   "n_authors": 6,
+   "cites": [
+    "Observations of the seiche that shook the world"
+   ]
+  },
+  {
    "title": "RPM-GPT: Learning explicit rock-physics models from elastic observations",
    "venue": null,
    "date": "2026-12-03",
@@ -1069,39 +1101,6 @@
    "n_authors": 3,
    "cites": [
     "Generative discovery of partial differential equations by learning from math handbooks"
-   ]
-  },
-  {
-   "title": "Assessment of hydrodynamic loads on cylinder piles using the interaction solution between third-order stokes wave and steady current",
-   "venue": "Journal of Fluids and Structures",
-   "date": "2026-12-01",
-   "url": "https://doi.org/10.1016/j.jfluidstructs.2026.104719",
-   "kind": "independent",
-   "authors": [
-    "Kai Wei",
-    "Ming Ni",
-    "Ying-Lei Jiang"
-   ],
-   "n_authors": 4,
-   "cites": [
-    "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
-    "A new Gaussian process based model for non-linear wave loading on vertical cylinders"
-   ]
-  },
-  {
-   "title": "A future tidal condition-guided HLF-Net model for multistep tidal level forecasting at Xuliujing in the Yangtze River Estuary",
-   "venue": "Journal of Hydrology: Regional Studies",
-   "date": "2026-12-01",
-   "url": "https://doi.org/10.1016/j.ejrh.2026.104268",
-   "kind": "independent",
-   "authors": [
-    "Xu Zhao",
-    "Feng Ding",
-    "Sheng-Ping Wang"
-   ],
-   "n_authors": 4,
-   "cites": [
-    "Response‐based prediction of tidal currents"
    ]
   }
  ]
