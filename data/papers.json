@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:52:04Z",
+ "generated_at": "2026-12-10T06:58:24Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,27 +12,27 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-10T06:49:50Z"
+   "checked": "2026-12-10T06:56:22Z"
   },
   "arxiv": {
    "ok": true,
    "added": 388,
-   "checked": "2026-12-10T06:51:19Z"
+   "checked": "2026-12-10T06:57:40Z"
   },
   "crossref": {
    "ok": true,
    "added": 435,
-   "checked": "2026-12-10T06:51:54Z"
+   "checked": "2026-12-10T06:58:14Z"
   },
   "openalex": {
    "ok": true,
    "added": 299,
-   "checked": "2026-12-10T06:51:57Z"
+   "checked": "2026-12-10T06:58:18Z"
   },
   "citing": {
    "ok": true,
    "added": 33,
-   "checked": "2026-12-10T06:51:57Z"
+   "checked": "2026-12-10T06:58:18Z"
   }
  },
  "counts": {
@@ -5977,51 +5977,6 @@
    "bullets": null
   },
   {
-   "id": "116471b29b0a",
-   "title": "Deep residual physics-informed neural network for underwater electric potential reconstruction",
-   "authors": [
-    "Yuhong Li",
-    "Cong Chen",
-    "Hongsen Zhao",
-    "Yiqun Liu",
-    "Jiawei Zhang",
-    "Kui Zhu"
-   ],
-   "author_count": 6,
-   "venue": "Ocean Engineering",
-   "date": "2026-10-15",
-   "year": 2026,
-   "abstract": "Underwater electrostatic field reconstruction is a key technology for underwater target detection, equipment electric-field diagnostics, and marine engineering measurements. Conventional numerical methods require complete boundary conditions, whereas purely data-driven neural networks may generate spurious solutions that violate physical laws and exhibit marked accuracy degradation under sparse and noisy measurements. This study proposes a deep residual physics-informed neural network (Res-PINN) for three-dimensional underwater potential reconstruction, with fully connected residual blocks, a weighted loss integrating physics, boundary and data terms, and Adam combined with OneCycleLR for dynamic phased adjustment of learning rate and weights. Numerical experiments under two-dimensional planar and three-dimensional spatial measurement scenarios are performed using COMSOL platinum-plate electrode simulation data. Reconstruction accuracy, loss weight sensitivity, and effects of measurement sparsity and noise are analyzed, with comparisons against DNN and standard PINN.The results indicate that the proposed network achieves accurate reconstruction, with favorable noise robustness and low data demand. It achieves an order-of-magnitude improvement over DNN, better generalization gap than standard PINN, and robust loss weights within certain limits. This study provides a new approach",
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.128706",
-   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0029801826045403/pdf",
-   "doi": "10.1016/j.oceaneng.2026.128706",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 55,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "physics-informed",
-    "data-driven"
-   ],
-   "focus": "ai_only",
-   "cites": [],
-   "coauthor": "Yan Li",
-   "first_seen": "2026-12-09",
-   "in_press": false,
-   "news_date": "2026-10-15",
-   "is_new": false,
-   "bullets": [
-    "Residual physics-informed network reconstructs 3D underwater electric potential fields",
-    "Reconstruction stayed accurate under sparse and noisy measurements"
-   ]
-  },
-  {
    "id": "6d114104f940",
    "title": "Energy capture performance and hydrodynamic responses of a hinged two-body wave energy converter with a novel nonlinear-stiffness PTO under spatial and stroke constraints",
    "authors": [
@@ -7102,6 +7057,48 @@
    "news_date": "2026-09-01",
    "is_new": false,
    "bullets": null
+  },
+  {
+   "id": "f3f28db5343c",
+   "title": "Nonlinear resonance mechanisms and cross-order harmonic coupling of deep-water waves excited by a moving pressure field",
+   "authors": [
+    "Danshi Zhao",
+    "Shijun Liao"
+   ],
+   "author_count": 2,
+   "venue": "Physics of Fluids",
+   "date": "2026-09-01",
+   "year": 2026,
+   "abstract": "Within the framework of the homotopy analysis method, the method of directly defining inverse mapping is applied to investigate the strongly nonlinear resonance and cross-order harmonic coupling of deep-water waves excited by a moving pressure field. By directly defining new inverse operators, this analytical framework offers a practical way to handle the small-divisor difficulty encountered in traditional perturbation theories. It does not require the weak-nonlinearity assumption or the scale-separation procedure used in methods such as multiple scales. In the primary resonance region, the nonlinear dispersion of deep-water waves causes the forced-response branches to bend rightward and develop fold bifurcations. An empirical relation is obtained for the moderate-to-strong nonlinear regime to characterize cross-order coupling in the discrete spectrum. It suggests that the higher-order harmonics of the deviation velocity potential are strongly influenced by adjacent lower-order background-wave components, which act as an important source of parametric excitation through nonlinear steepening. This study elucidates the regularities of discrete spectra and the cross-order evolution mechanisms of deep-water forced waves under resonance modes.",
+   "url": "https://doi.org/10.1063/5.0340422",
+   "pdf_url": null,
+   "doi": "10.1063/5.0340422",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:mVmsd5A6BfQC",
+    "title": "An investigation of high-order harmonics in the pressure field around a vertical cylinder in steep wave conditions",
+    "year": 2024
+   },
+   "matched": [
+    "water wave",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-10",
+   "in_press": false,
+   "news_date": "2026-09-01",
+   "is_new": false,
+   "bullets": [
+    "Homotopy analysis studies resonant deep-water waves forced by moving pressure",
+    "Response branches bend rightward with fold bifurcations at primary resonance",
+    "Empirical relation links higher harmonics to adjacent lower-order components"
+   ]
   },
   {
    "id": "0434ad4ba96a",
