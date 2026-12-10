@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T06:58:24Z",
+ "generated_at": "2026-12-10T20:53:29Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 120
+  "with_bullets": 119
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-10T06:56:22Z"
+   "checked": "2026-12-10T20:51:13Z"
   },
   "arxiv": {
    "ok": true,
    "added": 388,
-   "checked": "2026-12-10T06:57:40Z"
+   "checked": "2026-12-10T20:52:41Z"
   },
   "crossref": {
    "ok": true,
-   "added": 435,
-   "checked": "2026-12-10T06:58:14Z"
+   "added": 433,
+   "checked": "2026-12-10T20:53:18Z"
   },
   "openalex": {
    "ok": true,
-   "added": 299,
-   "checked": "2026-12-10T06:58:18Z"
+   "added": 295,
+   "checked": "2026-12-10T20:53:23Z"
   },
   "citing": {
    "ok": true,
    "added": 33,
-   "checked": "2026-12-10T06:58:18Z"
+   "checked": "2026-12-10T20:53:23Z"
   }
  },
  "counts": {
-  "candidates": 1453,
+  "candidates": 1447,
   "kept": 188,
   "citing": 48,
-  "new": 27
+  "new": 28
  },
  "papers": [
   {
@@ -835,47 +835,6 @@
    ]
   },
   {
-   "id": "ac3106198f33",
-   "title": "Drag-dominated local wave loading on a slender vertical cylinder in the vicinity of the free-surface",
-   "authors": [
-    "Xinlu Lucy Mao",
-    "Li Ma",
-    "Chris Swan",
-    "Ioannis Karmpadakis"
-   ],
-   "author_count": 4,
-   "venue": "Ocean Engineering",
-   "date": "2027-01",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.129136",
-   "pdf_url": null,
-   "doi": "10.1016/j.oceaneng.2026.129136",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 75,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:qxL8FJ1GzNcC",
-    "title": "A new Gaussian process based model for non-linear wave loading on vertical cylinders",
-    "year": 2024
-   },
-   "matched": [
-    "wave loading",
-    "vertical cylinder",
-    "free surface"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-28",
-   "in_press": true,
-   "news_date": "2026-11-28",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "79eff9a90b80",
    "title": "Nonlinear free-surface evolution and focusing behavior of directionally spread waves",
    "authors": [
@@ -1061,6 +1020,54 @@
     "Added depth-induced breaking onset and dissipation to pseudo-spectral potential-flow model",
     "Validated against regular and irregular waves over 2D and 3D bathymetries"
    ]
+  },
+  {
+   "id": "44e149cda478",
+   "title": "Wave field reconstruction and forecasting based on sparse buoy data using machine learning techniques",
+   "authors": [
+    "Felipe José Vidal",
+    "Felipe M. Moreno",
+    "Marcel Rodrigues de Barros",
+    "Fábio José Muneratti Ortega",
+    "Paula Birocchi",
+    "Marcelo Dottori",
+    "Marlon Sproesser Mathias",
+    "Edson Satoshi Gomi"
+   ],
+   "author_count": 10,
+   "venue": "Ocean Engineering",
+   "date": "2026-12-08",
+   "year": 2026,
+   "abstract": "Ocean wave forecasting is increasingly important for coastal and offshore operations in a changing climate. Ocean sensing, particularly waves, is limited to sparse buoys, requiring field reconstruction tasks. Machine learning has emerged as a low-cost alternative to approach both forecasting and reconstruction problems. This paper integrates sparse buoys imputation, coarse-grid statistical reconstruction, and forecasting of phase-averaged swell parameters into a unified machine learning model, jointly predicting wave period, height, and direction. As a proof of concept, the study uses a 2000–2010 ERA5 swell wave dataset from the Southeast Brazil offshore region (22°S-29°S, 41°W-49°W, 0.5° grid resolution), including virtual buoys extracted from the dataset. Three machine learning architectures are explored, namely multilayer perceptrons, long short-term memory, and convolutional neural networks. Positional time encoding, physics-based loss function, and spatial data censoring are also investigated in a modular framework. Results show good reconstruction accuracy on mean period (RMSE 0.27 s), significant wave height (0.18 m) and mean wave direction (10.4°), with R 2 > 0.91 . The convolutional network slight outperforms (up to 15%) the other architectures in some scenarios, and the time encoding significantly reduces the training duration by 50%. The developed models maintain pre",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129911",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0029801826057458/pdf",
+   "doi": "10.1016/j.oceaneng.2026.129911",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 74,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "phase-averaged",
+    "ocean wave",
+    "wave forecasting",
+    "wave field",
+    "wave height",
+    "swell"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-10",
+   "in_press": false,
+   "news_date": "2026-12-08",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "9ac59e7fc4f6",
@@ -1604,6 +1611,7 @@
    "arxiv": null,
    "sources": [
     "Crossref",
+    "OpenAlex",
     "Semantic Scholar"
    ],
    "score": 71,
@@ -2735,6 +2743,51 @@
    "bullets": null
   },
   {
+   "id": "ac3106198f33",
+   "title": "Drag-dominated local wave loading on a slender vertical cylinder in the vicinity of the free-surface",
+   "authors": [
+    "Xinlu Lucy Mao",
+    "Li Ma",
+    "Chris Swan",
+    "Ioannis Karmpadakis"
+   ],
+   "author_count": 4,
+   "venue": "Ocean Engineering",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": "Accurate prediction of wave loading on offshore structures, particularly offshore wind systems, requires reliable representation of local forces in the crest-to-trough zone where existing depth-averaged Morison-type approaches remain uncertain. This study investigates this region using local force measurements on a drag-dominated vertical cylinder subjected to deterministic focused wave groups, with emphasis on steep non-breaking and breaking waves. The aim is to improve guidance on coefficient selection by clarifying the physical mechanisms governing near-surface loading. Predictions using fully-nonlinear kinematics show that the remaining discrepancies cannot be explained by incident-flow modelling alone, but reflect limitations of depth-averaged loading coefficients. The inferred elevation-dependent drag coefficients reveal distinct behaviours for breaking and non-breaking waves. In non-breaking cases, C d decreases towards the free surface as horizontal momentum is diverted into run-up. In breaking cases, C d first increases at intermediate elevations, consistent with downstream free-surface depression and enhanced pressure difference, before decreasing rapidly near the surface. In this enhanced loading region, the measured drag approaches, but does not exceed, a reference estimated based on the incident momentum-flux. The results provide a physically informed basis for ele",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129136",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S002980182604970X/pdf",
+   "doi": "10.1016/j.oceaneng.2026.129136",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "score": 65,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
+    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
+    "year": 2024
+   },
+   "matched": [
+    "breaking wave",
+    "wave group",
+    "wave loading",
+    "offshore wind",
+    "vertical cylinder",
+    "free surface"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-11-28",
+   "in_press": true,
+   "news_date": "2026-11-28",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "c5ea1bc29ebf",
    "title": "Extended nonlinear theory for water wave modulations under strong winds",
    "authors": [
@@ -3617,47 +3670,6 @@
    "news_date": "2026-09-24",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "dbf09c725436",
-   "title": "A parametric Morison-inspired model for wave-induced torque fluctuations on a vertical axis tidal turbine",
-   "authors": [
-    "Yanis Saouli",
-    "Benoît Gaurier",
-    "Grégory Germain",
-    "Guillaume Maurice"
-   ],
-   "author_count": 4,
-   "venue": "Applied Ocean Research",
-   "date": "2026-10-12",
-   "year": 2026,
-   "abstract": "This paper investigates the effect of surface waves on the hydrodynamic torque fluctuations of vertical axis tidal turbines. Wave-induced orbital velocities and accelerations are shown to generate periodic variations of the incoming flow, leading to significant unsteady torque loads. A reduced-order torque model inspired by Morison-type formulations is here developed to study wave-induced effects on vertical axis tidal turbines. The model is derived and expressed in terms of the instantaneous wave-modified tip-speed ratio and decomposes the torque response into three main parameters: a mean shift term, a linear sensitivity coefficient linking torque fluctuations to tip-speed ratio variations and an inertial coefficient proportional to the orbital acceleration. Phase-averaged analysis reveals the relative importance of velocity-driven and acceleration-driven mechanisms and the wave-induced torque variability is interpreted as a structured perturbation of the stationary performance curve. The results obtained under irregular waves demonstrate that the proposed Morison-type model is able to reproduce the wave-induced contribution to torque fluctuations with a limited number of parameters identified in monochromatic waves. The use of conservative coefficients derived from monochromatic wave tests appears as a promising strategy to bound torque fluctuations under a given sea state. ",
-   "url": "https://doi.org/10.1016/j.apor.2026.105288",
-   "pdf_url": "https://doi.org/10.1016/j.apor.2026.105288",
-   "doi": "10.1016/j.apor.2026.105288",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 61,
-   "similar_to": null,
-   "matched": [
-    "phase-averaged",
-    "hydrodynamics",
-    "sea state",
-    "irregular wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": false,
-   "news_date": "2026-10-12",
-   "is_new": false,
-   "bullets": [
-    "Built Morison-type torque model for vertical axis tidal turbines in waves",
-    "Monochromatic-fitted parameters reproduce wave-induced torque fluctuations in irregular waves"
-   ]
   },
   {
    "id": "c4d521bad09a",
@@ -4583,46 +4595,6 @@
    ]
   },
   {
-   "id": "1bb7f5dfd292",
-   "title": "Excitation regulation of ring-structured freak wave and two-bright-one-dark soliton compounds with partially nonlocal property",
-   "authors": [
-    "Rumeng Zhao",
-    "Lingwei Hu",
-    "Jinkun Wang",
-    "Jing Yang",
-    "Jitao Li"
-   ],
-   "author_count": 5,
-   "venue": "Chaos, Solitons & Fractals",
-   "date": "2026-11",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.chaos.2026.119083",
-   "pdf_url": null,
-   "doi": "10.1016/j.chaos.2026.119083",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 58,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
-    "title": "Preliminary investigation on statistical properties of extreme waves under unsteady wind",
-    "year": 2021
-   },
-   "matched": [
-    "freak wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Jinghua Wang",
-   "first_seen": "2026-12-09",
-   "in_press": false,
-   "news_date": "2026-11-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "57928031734e",
    "title": "Interpretation of soliton energy ratios in directional wave fields",
    "authors": [
@@ -4683,8 +4655,7 @@
    "doi": "10.1088/1361-6404/aec51e",
    "arxiv": null,
    "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
+    "Semantic Scholar"
    ],
    "score": 58,
    "similar_to": {
@@ -5689,7 +5660,7 @@
    "year": 2027,
    "abstract": "This paper presents a lightweight data-driven framework for phase-resolved forecasting of unidirectional irregular waves from a single wave probe. The measured surface elevation is represented using a Sliding Fast Fourier Transform (SFFT), so that the forecast is performed on localized modal amplitudes and phases rather than identifying wave components. A compact neural correction, with fewer than one hundred trainable parameters, learns frequency-dependent corrections to the linear transport of these modal quantities. The model uses a Softmax kernel to weight past SFFT windows and includes physically interpretable inputs such as steepness and phase-dynamics features. The method is validated on wave-tank measurements over multiple sea states and forecast horizons. For short-range forecasts up to approximately 1.5 λ p and 2 T p , the model achieves an average surface similarity parameter error of about 0.15. A causal averaging (overlap-and-add) is used as time-domain post-processing step to combine overlapping forecast windows into a continuous signal, reducing window-boundary discontinuities without feeding predictions back into the model. Additional controlled HOS tests over steepness values ϵ = 0.01 to 0.05 show that the learned correction remains bounded in non-breaking conditions, with H s -normalized forecast errors remaining below about 0.10 up to ϵ = 0.04 . Ablation resu",
    "url": "https://doi.org/10.1016/j.oceaneng.2026.128954",
-   "pdf_url": "https://doi.org/10.1016/j.oceaneng.2026.128954",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0029801826047888/pdf",
    "doi": "10.1016/j.oceaneng.2026.128954",
    "arxiv": null,
    "sources": [
@@ -6467,44 +6438,6 @@
    "bullets": null
   },
   {
-   "id": "dcf327fe48ca",
-   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
-   "authors": [
-    "Yixin Xiang",
-    "Yongliang Zhang"
-   ],
-   "author_count": 2,
-   "venue": "Energy Conversion and Management",
-   "date": "2027-02",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
-   "pdf_url": null,
-   "doi": "10.1016/j.enconman.2026.122486",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": true,
-   "news_date": "2026-12-05",
-   "is_new": true,
-   "bullets": null
-  },
-  {
    "id": "296982b21154",
    "title": "Three-component annular freak wave combined with Kuznetsov-Ma soliton of a partially nonlocal 3-coupled nonlinear Schrödinger model",
    "authors": [
@@ -6543,6 +6476,44 @@
    "in_press": true,
    "news_date": "2026-11-28",
    "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "dcf327fe48ca",
+   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
+   "authors": [
+    "Yixin Xiang",
+    "Yongliang Zhang"
+   ],
+   "author_count": 2,
+   "venue": "Energy Conversion and Management",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
+   "pdf_url": null,
+   "doi": "10.1016/j.enconman.2026.122486",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-05",
+   "in_press": true,
+   "news_date": "2026-12-05",
+   "is_new": true,
    "bullets": null
   },
   {
@@ -6639,11 +6610,12 @@
    "year": 2026,
    "abstract": "The modulational instability of a homogeneous random field of weakly nonlinear surface gravity waves is considered via the Wigner function approach. Starting from Dysthe's [K. B. Dysthe, Proc. R. Soc. Lond. A. 369, 105–114 (1979)] equation, a fourth-order extension of the cubic nonlinear Schrödinger equation that allows describing waves with broader bandwidth and larger steepness, we derive a modified Albers' equation governing the evolution of the Wigner distribution function for a Gaussian random inhomogeneous field of weakly nonlinear surface gravity waves. Carrying out the linear stability analysis of a stationary homogeneous spectrum to small inhomogeneous disturbances, we obtain a new integral dispersion relation for the modulation wavenumber and frequency of the disturbances, which takes into account the higher-order contributions (e.g., higher-order dispersion and wave-induced mean-flow effects). Approximating the solutions of this dispersion relation analytically for a symmetric (Lorentzian) spectrum suggests that mean-flow effects on the growth rate of instability are more important than higher-order dispersion effects. Additionally, the new dispersion relation is solved numerically, first, to verify the approximate fourth-order results and, second, to investigate the instability properties of the more realistic unidirectional JONSWAP (Joint North Sea Wave Project) sp",
    "url": "https://doi.org/10.1063/5.0347798",
-   "pdf_url": null,
+   "pdf_url": "https://hal.science/hal-05772102v1/file/Resubmitted.pdf",
    "doi": "10.1063/5.0347798",
    "arxiv": null,
    "sources": [
-    "Crossref"
+    "Crossref",
+    "OpenAlex"
    ],
    "score": 53,
    "similar_to": {
@@ -7099,6 +7071,50 @@
     "Response branches bend rightward with fold bifurcations at primary resonance",
     "Empirical relation links higher harmonics to adjacent lower-order components"
    ]
+  },
+  {
+   "id": "97a8a85ecd62",
+   "title": "Numerical study of the nonlinear interaction and energy capture of an OWSC under multi-frequency focused freak waves using Riemann-SPH",
+   "authors": [
+    "Miaomiao Guo",
+    "Bo Zhang",
+    "Azhar Halik"
+   ],
+   "author_count": 3,
+   "venue": "Scientific Reports",
+   "date": "2026-09-05",
+   "year": 2026,
+   "abstract": "To address the survivability and energy capture efficiency of Oscillating Wave Surge Converters (OWSCs) under extreme sea states, this study develops a high-fidelity numerical model coupling Riemann-based Weakly Compressible Smoothed Particle Hydrodynamics (Riemann-based WCSPH) with multi-body dynamics. This model is employed to systematically investigate the nonlinear interaction mechanisms between multi-frequency focused freak waves and an OWSC. The numerical simulations reproduce the target multi-frequency focused waves based on the linear theoretical spectrum, with the simulated crest agreeing with the first-order target within 0.09%. However, due to the inherent limitations of the first-order wave generation boundary, the model underpredicts the extreme nonlinear crest amplification observed in the physical Baldock experiments, though it satisfactorily captures the overall phase synchronization and wave packet envelope. The results reveal that under freak wave impacts, the dynamic response of the OWSC exhibits a prominent “velocity-dominated” characteristic: while the pitch angle response shows displacement saturation, the instantaneous angular velocity surges by 71% compared to regular wave conditions, subjecting the mechanical system to substantial instantaneous power flow shocks. Furthermore, the back-regulation mechanism of Power Take-Off (PTO) damping on the flow fiel",
+   "url": "https://doi.org/10.1038/s41598-026-69055-8",
+   "pdf_url": "https://www.nature.com/articles/s41598-026-69055-8_reference.pdf",
+   "doi": "10.1038/s41598-026-69055-8",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
+    "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
+    "year": 2025
+   },
+   "matched": [
+    "freak wave",
+    "hydrodynamics",
+    "sea state",
+    "focused wave",
+    "wave impact",
+    "nonlinear interaction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-10",
+   "in_press": false,
+   "news_date": "2026-09-05",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "0434ad4ba96a",
