@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 116
+  "with_bullets": 120
  },
  "window_days": 120,
  "new_days": 10,
@@ -613,7 +613,10 @@
    "in_press": false,
    "news_date": "2026-11-13",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Lee-wave energy sinks explored across frequency, viscosity and topographic Froude number",
+    "Parametric subharmonic instability is a significant, previously overlooked dissipation route"
+   ]
   },
   {
    "id": "8345898a9ddd",
@@ -3311,7 +3314,11 @@
    "in_press": false,
    "news_date": "2026-12-06",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Vertical wave forces measured on a fixed cylinder–cone body in regular waves",
+    "With a conical waterline, the second harmonic carried up to 47% of force variance",
+    "A two-term model reproduced the second-harmonic force within 12% median deviation"
+   ]
   },
   {
    "id": "6eeb4bc57b5e",
@@ -6009,7 +6016,10 @@
    "in_press": false,
    "news_date": "2026-10-15",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Residual physics-informed network reconstructs 3D underwater electric potential fields",
+    "Reconstruction stayed accurate under sparse and noisy measurements"
+   ]
   },
   {
    "id": "6d114104f940",
@@ -8286,7 +8296,10 @@
    "in_press": false,
    "news_date": "2026-12-05",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Review links landslide databases, failure mechanisms and hazard and risk assessment",
+    "Uneven detection and inconsistent event definitions recur as problems across the field"
+   ]
   },
   {
    "id": "f783b7e557bb",

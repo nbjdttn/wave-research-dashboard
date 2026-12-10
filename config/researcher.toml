@@ -314,6 +314,9 @@ water_venues = ["ocean", "coastal", "marine", "offshore", "maritime", "ship", "n
 "bubbly liquid"      = 1.2
 "urban runoff"       = 1.5
 "pollution"          = 1.0
+"electrostatic"      = 1.5
+"electric potential" = 1.5
+"electric field"     = 1.2
 
 [interests.context]         # signs that a paper is about water: without one (or a water journal), wave phrases count for nothing
 "ocean"            = 1
