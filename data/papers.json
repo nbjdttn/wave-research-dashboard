@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T20:53:29Z",
+ "generated_at": "2026-12-11T06:54:56Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 119
+  "with_bullets": 118
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,33 +12,33 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-10T20:51:13Z"
+   "checked": "2026-12-11T06:52:40Z"
   },
   "arxiv": {
    "ok": true,
    "added": 388,
-   "checked": "2026-12-10T20:52:41Z"
+   "checked": "2026-12-11T06:54:06Z"
   },
   "crossref": {
    "ok": true,
    "added": 433,
-   "checked": "2026-12-10T20:53:18Z"
+   "checked": "2026-12-11T06:54:43Z"
   },
   "openalex": {
    "ok": true,
-   "added": 295,
-   "checked": "2026-12-10T20:53:23Z"
+   "added": 296,
+   "checked": "2026-12-11T06:54:48Z"
   },
   "citing": {
    "ok": true,
-   "added": 33,
-   "checked": "2026-12-10T20:53:23Z"
+   "added": 32,
+   "checked": "2026-12-11T06:54:48Z"
   }
  },
  "counts": {
   "candidates": 1447,
-  "kept": 188,
-  "citing": 48,
+  "kept": 187,
+  "citing": 47,
   "new": 28
  },
  "papers": [
@@ -7293,51 +7293,6 @@
    "news_date": "2026-08-25",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "91d8551dbca8",
-   "title": "Third-order first-harmonic radiation by a semi-immersed sphere in forced heave motion",
-   "authors": [
-    "Bryan Tan",
-    "H. Wolgamot",
-    "J. Orszaghova",
-    "Adi Kurniawan",
-    "Jørgen Hals Todalshaug"
-   ],
-   "author_count": 5,
-   "venue": "Journal of Fluid Mechanics",
-   "date": "2026-08-12",
-   "year": 2026,
-   "abstract": "Abstract Content of image described in text. Nonlinear hydrodynamic effects influence the power capture of resonant wave energy converters (WECs), particularly within the frequency band where these devices are designed to operate. In this study, wave flume experiments are conducted on a semi-immersed spherical model with prescribed heave motions, emulating the response to an incident broad-banded wave group. Several body motion amplitudes (up to a maximum displacement of greater than half the radius) are tested at different peak frequencies, revealing progressive reductions in both the first-harmonic radiation forces and radiated wave elevations, per unit motion amplitude, as the motion amplitude is increased. A simple partially nonlinear potential flow model incorporating instantaneous ‘volume flow’ corrections shows very good agreement with the measured radiated waves, capturing the dominant nonlinear trends. An experimental decomposition of the radiated field into channel modes is also performed, based on linear theory while accounting for linear viscous dissipation. This is then used to calculate the power in the radiated field compared to the input power from the moving body over a frequency band of interest. The model and experiments show a consistent, monotonic decrease in normalised radiated power as the amplitude of body motion increases. Overall, the findings indicate",
-   "url": "https://doi.org/10.1017/jfm.2026.11904",
-   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C8197B24040DDE6228E658EFE0B2DCF5/S0022112026119041a.pdf/div-class-title-third-order-first-harmonic-radiation-by-a-semi-immersed-sphere-in-forced-heave-motion-div.pdf",
-   "doi": "10.1017/jfm.2026.11904",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 49,
-   "similar_to": null,
-   "matched": [
-    "wave group",
-    "wave energy",
-    "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [
-    "dofRHEwAAAAJ:YFjsv_pBGBYC",
-    "dofRHEwAAAAJ:iH-uZ7U-co4C"
-   ],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-08-12",
-   "is_new": false,
-   "bullets": [
-    "Flume experiments on a semi-immersed sphere in large forced heave motions",
-    "First-harmonic radiation forces and waves per unit amplitude fall as motion grows",
-    "Simple volume-flow-corrected potential model matches measured radiated waves well"
-   ]
   },
   {
    "id": "dc0ca861e1ed",
