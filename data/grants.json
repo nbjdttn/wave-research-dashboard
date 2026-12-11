@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T06:57:10Z",
+ "generated_at": "2026-12-11T21:58:38Z",
  "counts": {
   "scanned": {
    "ukri_open": 122,
    "ukri_past": 531,
-   "eu": 108,
+   "eu": 110,
    "schemes": 39
   },
-  "screened": 481,
+  "screened": 483,
   "read": 83,
   "selected": 37,
   "filtered": 44,
@@ -5788,30 +5788,30 @@
   "ukri": {
    "ok": true,
    "count": 122,
-   "checked": "2026-12-11T06:57:10Z",
-   "last_success": "2026-12-11T06:57:10Z"
+   "checked": "2026-12-11T21:58:38Z",
+   "last_success": "2026-12-11T21:58:38Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-11T06:57:10Z",
-   "last_success": "2026-12-11T06:57:10Z"
+   "checked": "2026-12-11T21:58:38Z",
+   "last_success": "2026-12-11T21:58:38Z"
   },
   "eu": {
    "ok": true,
-   "count": 108,
-   "checked": "2026-12-11T06:57:10Z",
-   "last_success": "2026-12-11T06:57:10Z"
+   "count": 110,
+   "checked": "2026-12-11T21:58:38Z",
+   "last_success": "2026-12-11T21:58:38Z"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-11T06:57:10Z"
+   "checked": "2026-12-11T21:58:38Z"
   }
  },
  "ai": {
   "enabled": false,
-  "key_present": false,
+  "key_present": true,
   "mode": "hand",
   "model": "claude-opus-5-5",
   "calls_this_run": 0,
