@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 118
+  "with_bullets": 121
  },
  "window_days": 120,
  "new_days": 10,
@@ -1067,7 +1067,10 @@
    "in_press": false,
    "news_date": "2026-12-08",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "One model imputes sparse buoys, reconstructs and forecasts swell over southeast Brazil",
+    "Reconstruction reached RMSE 0.18 m for wave height, R² above 0.91"
+   ]
   },
   {
    "id": "9ac59e7fc4f6",
@@ -2785,7 +2788,11 @@
    "in_press": true,
    "news_date": "2026-11-28",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Local forces measured on a drag-dominated cylinder under steep focused wave groups",
+    "Non-breaking waves: drag coefficient falls towards the surface as momentum feeds run-up",
+    "Breaking waves: drag coefficient rises at mid-elevations, then drops near the surface"
+   ]
   },
   {
    "id": "c5ea1bc29ebf",
@@ -7114,7 +7121,10 @@
    "in_press": false,
    "news_date": "2026-09-05",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Riemann-SPH with multi-body dynamics models an OWSC under focused freak waves",
+    "Freak-wave impacts raised the flap's angular velocity by 71%"
+   ]
   },
   {
    "id": "0434ad4ba96a",

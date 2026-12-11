@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T07:05:00Z",
+ "generated_at": "2026-12-11T07:15:00Z",
  "by": "Claude (agent pass)",
  "headline": "Horizon wave and tidal call open to March",
  "items": [
   {"kind": "funding", "title": "Horizon wave and tidal call open until 31 March", "text": "One €43m Innovation Action; approach likely coordinators now with a one-page offer of your contribution.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
   {"kind": "funding", "title": "RISEnergy: free time at European wave basins and flumes", "text": "Facility access plus travel for up to three months; next call expected spring 2027, about 2 in 3 funded.", "url": "#funding/scheme-risenergy-transnational-access"},
-  {"kind": "paper", "title": "Conical waterlines raise higher-harmonic vertical wave forces", "text": "Tank tests on a cylinder–cone body: second harmonics carried up to 47% of force variance at a conical waterline.", "url": "https://doi.org/10.3390/jmse14232362"},
-  {"kind": "paper", "title": "Lee-wave energy also drains through subharmonic instability", "text": "Wu, Kunze and Tandon find parametric subharmonic instability a significant, previously overlooked sink.", "url": "https://doi.org/10.1175/jpo-d-26-0014.1"}
+  {"kind": "paper", "title": "Drag coefficients near the free surface differ when waves break", "text": "Mao, Ma and Swan measure local cylinder forces; drag falls towards the surface without breaking, but first rises with breaking.", "url": "https://doi.org/10.1016/j.oceaneng.2026.129136"},
+  {"kind": "paper", "title": "One network reconstructs and forecasts swell from sparse buoys", "text": "Off southeast Brazil it reaches 0.18 m RMSE for wave height, with R² above 0.91.", "url": "https://doi.org/10.1016/j.oceaneng.2026.129911"}
  ]
 }
