@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 118
+  "with_bullets": 120
  },
  "window_days": 120,
  "new_days": 10,
@@ -1815,7 +1815,10 @@
    "in_press": false,
    "news_date": "2026-10-25",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Energy-dissipation model for small-steepness gravity–capillary waves in power-law liquids",
+    "Amplitude decays as a power law; bulk and bottom-layer losses are quantified"
+   ]
   },
   {
    "id": "839958d226bf",
@@ -1945,7 +1948,10 @@
    "in_press": false,
    "news_date": "2026-11-23",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "PINNs with Fourier-averaged Navier–Stokes assimilate sparse flow data past a cylinder",
+    "Sparse data recovered higher vortex-shedding harmonics and the missing pressure field"
+   ]
   },
   {
    "id": "448d53371386",

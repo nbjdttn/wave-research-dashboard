@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T07:15:00Z",
+ "generated_at": "2026-12-12T07:05:00Z",
  "by": "Claude (agent pass)",
  "headline": "Horizon wave and tidal call open to March",
  "items": [
   {"kind": "funding", "title": "Horizon wave and tidal call open until 31 March", "text": "One €43m Innovation Action; approach likely coordinators now with a one-page offer of your contribution.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
   {"kind": "funding", "title": "RISEnergy: free time at European wave basins and flumes", "text": "Facility access plus travel for up to three months; next call expected spring 2027, about 2 in 3 funded.", "url": "#funding/scheme-risenergy-transnational-access"},
-  {"kind": "paper", "title": "Drag coefficients near the free surface differ when waves break", "text": "Mao, Ma and Swan measure local cylinder forces; drag falls towards the surface without breaking, but first rises with breaking.", "url": "https://doi.org/10.1016/j.oceaneng.2026.129136"},
-  {"kind": "paper", "title": "One network reconstructs and forecasts swell from sparse buoys", "text": "Off southeast Brazil it reaches 0.18 m RMSE for wave height, with R² above 0.91.", "url": "https://doi.org/10.1016/j.oceaneng.2026.129911"}
+  {"kind": "paper", "title": "PINNs recover periodic flow from sparse velocity data", "text": "O'Neill and colleagues assimilate Fourier modes past a cylinder, recovering higher harmonics and the missing pressure field.", "url": "https://doi.org/10.1017/dce.2026.10082"},
+  {"kind": "paper", "title": "Damping of gravity–capillary waves in power-law fluids", "text": "Hassan's energy model gives power-law amplitude decay and quantifies bulk against bottom-layer losses.", "url": "https://www.semanticscholar.org/paper/150c885c4857bbce3b011b03cd1fa25b06b78007"}
  ]
 }
