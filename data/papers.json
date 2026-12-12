@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T21:58:38Z",
+ "generated_at": "2026-12-12T06:54:47Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 119
+  "with_bullets": 118
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-11T21:56:32Z"
+   "checked": "2026-12-12T06:52:36Z"
   },
   "arxiv": {
    "ok": true,
    "added": 386,
-   "checked": "2026-12-11T21:58:00Z"
+   "checked": "2026-12-12T06:54:03Z"
   },
   "crossref": {
    "ok": true,
-   "added": 435,
-   "checked": "2026-12-11T21:58:29Z"
+   "added": 436,
+   "checked": "2026-12-12T06:54:36Z"
   },
   "openalex": {
    "ok": true,
-   "added": 294,
-   "checked": "2026-12-11T21:58:33Z"
+   "added": 295,
+   "checked": "2026-12-12T06:54:40Z"
   },
   "citing": {
    "ok": true,
    "added": 32,
-   "checked": "2026-12-11T21:58:33Z"
+   "checked": "2026-12-12T06:54:40Z"
   }
  },
  "counts": {
-  "candidates": 1445,
+  "candidates": 1447,
   "kept": 187,
   "citing": 47,
-  "new": 28
+  "new": 18
  },
  "papers": [
   {
@@ -1307,7 +1307,7 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -2638,7 +2638,7 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -3011,50 +3011,6 @@
     "Fourth-order modulation theory derived for waves under strong wind forcing",
     "Wind alters energy exchange, wave-group shape and modulational instability",
     "Sudden wind changes may trigger rogue waves via bound waves"
-   ]
-  },
-  {
-   "id": "93a6675b069c",
-   "title": "Wake Evolution and Deflection of a Floating and a Monopile Wind Turbine Under Varying Sea States and Yaw Angles",
-   "authors": [
-    "Jie Zhang",
-    "Shuyu Shen",
-    "Wen Zhong Shen"
-   ],
-   "author_count": 3,
-   "venue": "Journal of Energy and Natural Resources",
-   "date": "2026-08-13",
-   "year": 2026,
-   "abstract": "As offshore wind power development continues to expand into deeper waters, floating offshore wind turbines have attracted widespread attention due to their excellent adaptability to varying water depths and their significant potential for harnessing wind energy resources. Yaw control, as a key technical means for improving the overall energy utilization efficiency of wind farms, can enhance the power generation performance of the entire wind farm by actively altering the direction of the wake to improve the inflow conditions for downstream turbines. However, the mechanism of a platform motion affecting the yaw control remains unclear, particularly the coupled effects of platform motion and yaw action under varying sea conditions, which have yet to be systematically studied experimentally. This study utilizes a combined wind and wave experimental platform, using a downscaled NREL 5 MW wind turbine as a prototype, to investigate wake characteristics under different sea conditions and yaw angles. This study examines wake characteristics from two perspectives: the evolution of wake morphology and wake displacement analysis. By comparing the differences in wake loss and displacement between the floating and the monopile wind turbine, the effects of yaw angle and platform motion are analyzed, and further the modulating role of sea state variations on wake development patterns is expl",
-   "url": "https://doi.org/10.11648/j.jenr.20261503.11",
-   "pdf_url": "https://article.sciencepg.com/pdf/j.jenr.20261503.11",
-   "doi": "10.11648/j.jenr.20261503.11",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 64,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
-    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
-    "year": 2025
-   },
-   "matched": [
-    "monopile",
-    "offshore wind",
-    "sea state",
-    "floating offshore wind"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": false,
-   "news_date": "2026-08-13",
-   "is_new": false,
-   "bullets": [
-    "Wind-wave tank tests on scaled NREL 5 MW floating and monopile turbines",
-    "Compared wake loss and deflection across yaw angles and sea states"
    ]
   },
   {
@@ -4292,7 +4248,7 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -4634,6 +4590,46 @@
     "Theory of capillary-gravity-acoustic triad resonance in laboratory basins",
     "Colliding wavepackets give bottom pressure of tens of Pascals"
    ]
+  },
+  {
+   "id": "1bb7f5dfd292",
+   "title": "Excitation regulation of ring-structured freak wave and two-bright-one-dark soliton compounds with partially nonlocal property",
+   "authors": [
+    "Rumeng Zhao",
+    "Lingwei Hu",
+    "Jinkun Wang",
+    "Jing Yang",
+    "Jitao Li"
+   ],
+   "author_count": 5,
+   "venue": "Chaos, Solitons & Fractals",
+   "date": "2026-11",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.chaos.2026.119083",
+   "pdf_url": null,
+   "doi": "10.1016/j.chaos.2026.119083",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 58,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
+    "title": "Preliminary investigation on statistical properties of extreme waves under unsteady wind",
+    "year": 2021
+   },
+   "matched": [
+    "freak wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinghua Wang",
+   "first_seen": "2026-12-12",
+   "in_press": false,
+   "news_date": "2026-11-01",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "57928031734e",
@@ -5106,7 +5102,7 @@
    "first_seen": "2026-12-05",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Outer cylinder arrays designed by scattering cancellation around four-column platforms",
     "All configurations cloaked both layouts, cutting scattered energy and drift forces",
@@ -5596,7 +5592,7 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -6025,7 +6021,7 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -6475,6 +6471,44 @@
    "bullets": null
   },
   {
+   "id": "dcf327fe48ca",
+   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
+   "authors": [
+    "Yixin Xiang",
+    "Yongliang Zhang"
+   ],
+   "author_count": 2,
+   "venue": "Energy Conversion and Management",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
+   "pdf_url": null,
+   "doi": "10.1016/j.enconman.2026.122486",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-05",
+   "in_press": true,
+   "news_date": "2026-12-05",
+   "is_new": true,
+   "bullets": null
+  },
+  {
    "id": "296982b21154",
    "title": "Three-component annular freak wave combined with Kuznetsov-Ma soliton of a partially nonlocal 3-coupled nonlinear Schrödinger model",
    "authors": [
@@ -6513,44 +6547,6 @@
    "in_press": true,
    "news_date": "2026-11-28",
    "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "dcf327fe48ca",
-   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
-   "authors": [
-    "Yixin Xiang",
-    "Yongliang Zhang"
-   ],
-   "author_count": 2,
-   "venue": "Energy Conversion and Management",
-   "date": "2027-02",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
-   "pdf_url": null,
-   "doi": "10.1016/j.enconman.2026.122486",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": true,
-   "news_date": "2026-12-05",
-   "is_new": true,
    "bullets": null
   },
   {
@@ -7241,7 +7237,7 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -7368,7 +7364,7 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -7909,7 +7905,7 @@
    "first_seen": "2026-11-28",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
@@ -7985,7 +7981,7 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-12-01",
-   "is_new": true,
+   "is_new": false,
    "bullets": null
   },
   {
