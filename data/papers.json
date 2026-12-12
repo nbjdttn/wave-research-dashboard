@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:54:47Z",
+ "generated_at": "2026-12-12T20:44:59Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,31 +12,31 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-12T06:52:36Z"
+   "checked": "2026-12-12T20:42:53Z"
   },
   "arxiv": {
    "ok": true,
    "added": 386,
-   "checked": "2026-12-12T06:54:03Z"
+   "checked": "2026-12-12T20:44:19Z"
   },
   "crossref": {
    "ok": true,
    "added": 436,
-   "checked": "2026-12-12T06:54:36Z"
+   "checked": "2026-12-12T20:44:50Z"
   },
   "openalex": {
    "ok": true,
-   "added": 295,
-   "checked": "2026-12-12T06:54:40Z"
+   "added": 294,
+   "checked": "2026-12-12T20:44:54Z"
   },
   "citing": {
    "ok": true,
    "added": 32,
-   "checked": "2026-12-12T06:54:40Z"
+   "checked": "2026-12-12T20:44:54Z"
   }
  },
  "counts": {
-  "candidates": 1447,
+  "candidates": 1446,
   "kept": 187,
   "citing": 47,
   "new": 18
@@ -5991,6 +5991,51 @@
    ]
   },
   {
+   "id": "88c910dfec5e",
+   "title": "Active Learning for Probabilistic Safety Assessment of Adjacent Floating Bodies under Extreme Wave Loadings",
+   "authors": [
+    "管丞昊",
+    "Xiaodong Bai",
+    "Fan Kong",
+    "Anxin Guo",
+    "Michael Beer"
+   ],
+   "author_count": 5,
+   "venue": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems Part A Civil Engineering",
+   "date": "2026-11-09",
+   "year": 2026,
+   "abstract": "Probabilistic safety assessment of adjacent floating bodies under extreme waves requires accurate estimation of structural failure probability, which is hampered by strongly nonlinear hydrodynamic coupling and prohibitive simulation costs. This study develops an active-learning framework that couples a high-fidelity computational fluid dynamics numerical wave tank with Gaussian-process surrogate modeling and wave-group parameterization, achieving converged failure-probability estimates with fewer simulations than direct Monte Carlo. Applied to a simplified two-body system under a 100-year return-period sea state, the framework reveals a nonmonotonic dependence of failure probability on the gap-to-breadth ratio G / D, with minimum risk at G / D = 0.5 and increasing risk at wider spacings due to progressive interbody phase decoupling. Sensitivity analyses across multiple failure thresholds confirm the robustness of this trend.",
+   "url": "https://doi.org/10.1061/ajrua6.rueng-2019",
+   "pdf_url": "https://livrepository.liverpool.ac.uk/3205104/1/RUENG-2019_R2.pdf",
+   "doi": "10.1061/ajrua6.rueng-2019",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 55,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:qxL8FJ1GzNcC",
+    "title": "A new Gaussian process based model for non-linear wave loading on vertical cylinders",
+    "year": 2024
+   },
+   "matched": [
+    "extreme wave",
+    "wave group",
+    "wave loading",
+    "wave tank",
+    "hydrodynamics",
+    "sea state"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-12",
+   "in_press": false,
+   "news_date": "2026-11-09",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "6d114104f940",
    "title": "Energy capture performance and hydrodynamic responses of a hinged two-body wave energy converter with a novel nonlinear-stiffness PTO under spatial and stroke constraints",
    "authors": [
@@ -7063,48 +7108,6 @@
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-10",
-   "in_press": false,
-   "news_date": "2026-09-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "7072ecb0fd97",
-   "title": "Long-period wave energy conversion of a Helmholtz resonance breakwater-wave energy converter hybrid system",
-   "authors": [
-    "Fukai Song",
-    "Yong Cheng",
-    "Deshuang Yu",
-    "Saishuai Dai",
-    "Zhiming Yuan",
-    "Atilla Incecik",
-    "Gang Wang"
-   ],
-   "author_count": 7,
-   "venue": "Ocean Engineering",
-   "date": "2026-09",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.127266",
-   "pdf_url": null,
-   "doi": "10.1016/j.oceaneng.2026.127266",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 52,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Saishuai Dai",
    "first_seen": "2026-12-10",
    "in_press": false,
    "news_date": "2026-09-01",
