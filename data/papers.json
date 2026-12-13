@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T06:56:39Z",
+ "generated_at": "2026-12-13T19:56:29Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 122
+  "with_bullets": 121
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-13T06:54:19Z"
+   "checked": "2026-12-13T19:54:15Z"
   },
   "arxiv": {
    "ok": true,
    "added": 386,
-   "checked": "2026-12-13T06:55:47Z"
+   "checked": "2026-12-13T19:55:45Z"
   },
   "crossref": {
    "ok": true,
    "added": 435,
-   "checked": "2026-12-13T06:56:26Z"
+   "checked": "2026-12-13T19:56:16Z"
   },
   "openalex": {
    "ok": true,
    "added": 295,
-   "checked": "2026-12-13T06:56:32Z"
+   "checked": "2026-12-13T19:56:22Z"
   },
   "citing": {
    "ok": true,
    "added": 34,
-   "checked": "2026-12-13T06:56:32Z"
+   "checked": "2026-12-13T19:56:22Z"
   }
  },
  "counts": {
   "candidates": 1448,
   "kept": 189,
   "citing": 49,
-  "new": 20
+  "new": 22
  },
  "papers": [
   {
@@ -1051,8 +1051,7 @@
    "doi": "10.3389/fmars.2026.1971245",
    "arxiv": null,
    "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
+    "Semantic Scholar"
    ],
    "score": 72,
    "similar_to": {
@@ -1993,6 +1992,49 @@
     "PINNs with Fourier-averaged Navier–Stokes assimilate sparse flow data past a cylinder",
     "Sparse data recovered higher vortex-shedding harmonics and the missing pressure field"
    ]
+  },
+  {
+   "id": "c1479d4c4a96",
+   "title": "Projected changes in extreme wave events in the East Sea based on CMIP6-driven wave simulation",
+   "authors": [
+    "Ahmad Bayhaqi",
+    "Jeseon Yoo",
+    "Chan Joo Jang",
+    "Donghwi Son",
+    "MyeongHee Han"
+   ],
+   "author_count": 5,
+   "venue": "Dynamics of Atmospheres and Oceans",
+   "date": "2026-12-10",
+   "year": 2026,
+   "abstract": "The boreal East Sea (ES) is a highly dynamic and climatically sensitive marginal sea where extreme wave events pose significant risks to coastal infrastructure and marine activities. Understanding how these extremes may evolve under future climate change is therefore essential for effective coastal planning and risk mitigation. This study investigates projected changes in extreme wave attributes (EWA), including event duration and intensity, using the numerical wave model Wavewatch III forced by surface winds from ten General Circulation Models (GCMs) participating in the Climate Model Intercomparison Project Phase 6 (CMIP6). Simulations are conducted for the period 2026–2050 under SSP2-4.5 and SSP5-8.5 scenarios and evaluated relative to the historical baseline (1985–2014) using a multi-model ensemble mean (MMM) framework. The results indicate an intensification of extreme wave events across the ES, with increases in both duration and intensity reaching approximately 10% relative to historical conditions. The most pronounced changes are projected along the east coast of the Korean Peninsula and in the Korea Strait, indicating regional hotspots of projected extreme wave activity. Seasonal analyses reveal substantial variability, with fall showing pronounced and spatially coherent increases in EWA. Changes in local wind forcing are consistent with some of the projected patterns,",
+   "url": "https://doi.org/10.1016/j.dynatmoce.2026.101726",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0377026526000837/pdf",
+   "doi": "10.1016/j.dynatmoce.2026.101726",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 69,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:IWHjjKOFINEC",
+    "title": "Tidal and mean sea surface corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
+    "year": 2024
+   },
+   "matched": [
+    "wavewatch",
+    "extreme wave",
+    "wave model",
+    "swell"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-13",
+   "in_press": false,
+   "news_date": "2026-12-10",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "448d53371386",
@@ -3674,6 +3716,47 @@
     "Including directionality markedly improved agreement with measured breaking probability",
     "Strongly directional seas break less often, but breaking waves are steeper"
    ]
+  },
+  {
+   "id": "aa1cbe3da41a",
+   "title": "Cyclic p–y Behavior of Large-Diameter Monopiles in Silty Sand Under Two-Way Loading: Centrifuge Tests",
+   "authors": [
+    "Jae-Kweon Lee",
+    "Je-Hwan Hwang",
+    "Young-Jin Jeon",
+    "Jae‐Hyun Kim"
+   ],
+   "author_count": 4,
+   "venue": "Journal of Marine Science and Engineering",
+   "date": "2026-12-11",
+   "year": 2026,
+   "abstract": "Offshore wind turbine monopiles are subjected to repeated lateral loading induced by wind and wave actions, resulting in complex soil–pile interaction behavior. However, the cyclic p–y response of large-diameter monopiles in silty sand under two-way loading conditions remains insufficiently understood. This study investigates the cyclic lateral behavior of a 6 m diameter monopile in silty sand using centrifuge model tests. At relative densities of 40% and 80%, symmetric two-way cyclic loading was applied under displacement control in consecutive stages of 0.3–1.2 times a reference ultimate lateral load (ULS) obtained from a monotonic test at Dr = 40%. Cyclic loading increased the pile stiffness by 3–34% (loose) and 4–15% (dense), mostly during the initial cycles, which is interpreted as densification of the surrounding soil. At higher load levels, the soil reaction was largest at 1–1.5D, and at 1.2 ULS in the loose soil, it shifted from the near-surface soil to greater depth during cycling. The measured p–y behavior was represented by a calibrated hyperbolic formulation. The static American Petroleum Institute (API) p–y curves predicted greater soil resistance than measured, and the API cyclic reduction does not reflect the resistance increase associated with cyclic densification and loading history.",
+   "url": "https://doi.org/10.3390/jmse14242419",
+   "pdf_url": "https://www.mdpi.com/2077-1312/14/24/2419/pdf",
+   "doi": "10.3390/jmse14242419",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 62,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
+    "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
+    "year": 2025
+   },
+   "matched": [
+    "wave action",
+    "monopile",
+    "offshore wind"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Junghoon Lee",
+   "first_seen": "2026-12-13",
+   "in_press": false,
+   "news_date": "2026-12-11",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "b9ce18f62b69",
@@ -6907,48 +6990,6 @@
    "bullets": null
   },
   {
-   "id": "52ea2fee92bc",
-   "title": "The Benjamin-Feir stability diagram for Stokes waves with constant vorticity in finite depth",
-   "authors": [
-    "Bo-Wen Chen",
-    "Huy Q. Nguyen"
-   ],
-   "author_count": 2,
-   "venue": null,
-   "date": "2026-11-13",
-   "year": 2026,
-   "abstract": "We determine the Benjamin-Feir stability diagram for small-amplitude Stokes waves with constant vorticity in finite depth. For the full water wave system, we derive an explicit instability index and rigorously classify its sign throughout the depth-vorticity plane. With gravitational acceleration and carrier wavenumber normalized to one, we identify a unique minimum depth $h_{\\text{crit}}\\approx1.36271$, below which Benjamin-Feir instability is absent for every vorticity. Above this depth, two vorticity thresholds delimit the unstable regime, outside of which the spectrum near the origin remains purely imaginary for all small Floquet exponents. In particular, at each fixed finite depth, constant vorticity of sufficiently large magnitude suppresses Benjamin-Feir instability. Moreover, any constant vorticity $\\gamma\\ge 2/\\sqrt{3}$ suppresses Benjamin-Feir instability at every finite depth. The proof combines Hamiltonian spectral perturbation theory, symbolic computations, and formal verification in Rocq. Away from the transition set, our results rigorously confirm the stability criterion predicted by the nonlinear Schr\\\"odinger approximation of Thomas, Kharif, and Manna.",
-   "url": "https://www.semanticscholar.org/paper/f8cb84936c8342a25599c9d8aa61b70f6dbf7cd2",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2611.18203",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 53,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
-    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
-    "year": 2021
-   },
-   "matched": [
-    "water wave",
-    "finite depth"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-11",
-   "in_press": false,
-   "news_date": "2026-11-13",
-   "is_new": false,
-   "bullets": [
-    "Rigorous Benjamin-Feir stability diagram for Stokes waves with constant vorticity",
-    "No instability below depth about 1.36271 for any vorticity",
-    "Vorticity at least 2/√3 suppresses instability at every finite depth"
-   ]
-  },
-  {
    "id": "aad4dba3fefd",
    "title": "See, Hypothesize, Validate: Multimodal Agentic Framework for Discovering Governing PDEs",
    "authors": [
@@ -7075,45 +7116,6 @@
    "first_seen": "2026-11-22",
    "in_press": true,
    "news_date": "2026-11-22",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "a3add3d48c1b",
-   "title": "Hydrodynamic and geometrical evaluation of the innovative wave line magnet wave energy converter",
-   "authors": [
-    "Hamed Chakaneh Mozaf",
-    "Mahmoud Ghiasi",
-    "Parviz Ghadimi"
-   ],
-   "author_count": 3,
-   "venue": "Energy",
-   "date": "2026-09",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.energy.2026.141671",
-   "pdf_url": null,
-   "doi": "10.1016/j.energy.2026.141671",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 52,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-10",
-   "in_press": false,
-   "news_date": "2026-09-01",
    "is_new": false,
    "bullets": null
   },
