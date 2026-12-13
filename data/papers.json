@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 120
+  "with_bullets": 122
  },
  "window_days": 120,
  "new_days": 10,
@@ -6033,7 +6033,10 @@
    "in_press": false,
    "news_date": "2026-11-09",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "CFD wave tank plus Gaussian-process active learning estimates two-body failure probability",
+    "Risk is lowest at a gap-to-breadth ratio of 0.5, rising at wider spacing"
+   ]
   },
   {
    "id": "6d114104f940",
@@ -8262,7 +8265,10 @@
    "in_press": false,
    "news_date": "2026-12-10",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Energy-guided functional flow matching generates KdV soliton solutions with neural operators",
+    "Beat diffusion baselines on two- and three-soliton forecasting errors and residuals"
+   ]
   },
   {
    "id": "1c8697b9f985",
