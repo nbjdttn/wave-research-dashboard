@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-12T20:42:50Z",
+ "generated_at": "2026-12-13T06:54:16Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
-  "citing_papers": 296,
-  "links": 437,
-  "self": 28,
-  "collaborator": 79,
-  "independent": 189,
+  "citing_papers": 299,
+  "links": 441,
+  "self": 29,
+  "collaborator": 80,
+  "independent": 190,
   "influential": 6,
-  "last_12_months": 135,
+  "last_12_months": 137,
   "countries": 46,
   "institutions": 364,
   "venues": 94,
-  "located": 277,
+  "located": 279,
   "papers_covered": 56,
   "papers_with_doi": 56,
   "scholar_citations": 644
@@ -304,7 +304,7 @@
   },
   {
    "month": "2026-12",
-   "count": 12
+   "count": 15
   }
  ],
  "by_year": [
@@ -352,9 +352,9 @@
   },
   {
    "year": 2026,
-   "self": 1,
-   "collaborator": 35,
-   "independent": 98
+   "self": 2,
+   "collaborator": 36,
+   "independent": 99
   }
  ],
  "venues": [
@@ -391,18 +391,18 @@
    "count": 4
   },
   {
-   "name": "Journal of Hydrodynamics",
-   "count": 3
+   "name": "Renewable Energy",
+   "count": 4
   },
   {
-   "name": "Marine Structures",
+   "name": "Journal of Hydrodynamics",
    "count": 3
   }
  ],
  "countries": [
   {
    "code": "CN",
-   "count": 158
+   "count": 159
   },
   {
    "code": "GB",
@@ -460,11 +460,11 @@
   },
   {
    "name": "Shanghai Jiao Tong University",
-   "count": 22
+   "count": 23
   },
   {
    "name": "Southern University of Science and Technology",
-   "count": 17
+   "count": 18
   },
   {
    "name": "Guangdong Ocean University",
@@ -580,8 +580,8 @@
    "year": 2025,
    "venue": "Nature Communications",
    "scholar": 29,
-   "found": 31,
-   "recent": 29,
+   "found": 32,
+   "recent": 30,
    "influential": 1
   },
   {
@@ -735,6 +735,16 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:iH-uZ7U-co4C",
+   "title": "Phase manipulation to analyse different types of non-linearity using water waves as a case study",
+   "year": 2025,
+   "venue": "Proceedings of the Royal Society A",
+   "scholar": 8,
+   "found": 7,
+   "recent": 5,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
    "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
    "year": 2023,
@@ -761,16 +771,6 @@
    "venue": "JGR: Machine Learning and Computation",
    "scholar": 13,
    "found": 7,
-   "recent": 4,
-   "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:iH-uZ7U-co4C",
-   "title": "Phase manipulation to analyse different types of non-linearity using water waves as a case study",
-   "year": 2025,
-   "venue": "Proceedings of the Royal Society A",
-   "scholar": 8,
-   "found": 6,
    "recent": 4,
    "influential": 0
   },
@@ -815,6 +815,16 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:blknAaTinKkC",
+   "title": "Experimental design and analysis of the evolution of unidirectional wind wave interaction",
+   "year": 2025,
+   "venue": "IEEE Journal of Oceanic Engineering",
+   "scholar": 3,
+   "found": 3,
+   "recent": 3,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:Se3iqnhoufwC",
    "title": "The impact of removing the high-frequency spectral tail on rogue wave statistics",
    "year": 2022,
@@ -841,16 +851,6 @@
    "venue": "Physics of Fluids",
    "scholar": 3,
    "found": 3,
-   "recent": 2,
-   "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:blknAaTinKkC",
-   "title": "Experimental design and analysis of the evolution of unidirectional wind wave interaction",
-   "year": 2025,
-   "venue": "IEEE Journal of Oceanic Engineering",
-   "scholar": 3,
-   "found": 2,
    "recent": 2,
    "influential": 0
   },
@@ -900,6 +900,16 @@
    "year": 2026,
    "venue": "JGR: Machine Learning and Computation",
    "scholar": 3,
+   "found": 1,
+   "recent": 1,
+   "influential": 0
+  },
+  {
+   "id": "dofRHEwAAAAJ:2P1L_qKh6hAC",
+   "title": "Fast computation of bound components of free surface gravity waves",
+   "year": 2026,
+   "venue": "Journal of Ocean Engineering and Marine Energy",
+   "scholar": 0,
    "found": 1,
    "recent": 1,
    "influential": 0
@@ -963,16 +973,6 @@
    "found": 0,
    "recent": 0,
    "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-   "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-   "year": 2025,
-   "venue": "Physical Review Fluids",
-   "scholar": 40,
-   "found": 0,
-   "recent": 0,
-   "influential": 0
   }
  ],
  "latest": [
@@ -1025,6 +1025,22 @@
    ]
   },
   {
+   "title": "Model-free online optimization of power de-rating for two-turbine wake mitigation",
+   "venue": "Renewable Energy",
+   "date": "2027-02-01",
+   "url": "https://doi.org/10.1016/j.renene.2026.126791",
+   "kind": "collaborator",
+   "authors": [
+    "Ya-Rong Zhou",
+    "Li-Jun Zhang",
+    "Ye Li"
+   ],
+   "n_authors": 3,
+   "cites": [
+    "Experimental design and analysis of the evolution of unidirectional wind wave interaction"
+   ]
+  },
+  {
    "title": "Extreme responses and asymmetric loading of an FPSO with a soft yoke mooring system under wind-sea–swell directional misalignment",
    "venue": "Ocean Engineering",
    "date": "2027-02-01",
@@ -1057,6 +1073,22 @@
    ]
   },
   {
+   "title": "Energy-Guided Functional Flow Matching for Soliton Generation",
+   "venue": null,
+   "date": "2026-12-10",
+   "url": "https://www.semanticscholar.org/paper/93a4329cf3960579bfb257b8920b81cfc9e1b5a4",
+   "kind": "independent",
+   "authors": [
+    "Alfredo Padilla-Loyola",
+    "Nicolás Valenzuela",
+    "Álvaro Márquez"
+   ],
+   "n_authors": 4,
+   "cites": [
+    "Generative discovery of partial differential equations by learning from math handbooks"
+   ]
+  },
+  {
    "title": "Slope Geohazards: Linking Databases, Failure Mechanisms, and Risk Assessment",
    "venue": "Géosciences",
    "date": "2026-12-05",
@@ -1070,37 +1102,6 @@
    "n_authors": 6,
    "cites": [
     "Observations of the seiche that shook the world"
-   ]
-  },
-  {
-   "title": "RPM-GPT: Learning explicit rock-physics models from elastic observations",
-   "venue": null,
-   "date": "2026-12-03",
-   "url": "https://www.semanticscholar.org/paper/d5686cc648e99cc9cb1fb3b51c068b7767b18480",
-   "kind": "independent",
-   "authors": [
-    "Fan-Sheng Xiong",
-    "Jia-Wei Liu"
-   ],
-   "n_authors": 2,
-   "cites": [
-    "Generative discovery of partial differential equations by learning from math handbooks"
-   ]
-  },
-  {
-   "title": "NLT-Net: Deep Sparse Regression with Nonlinear Loss Transformation for Automated Equation Discovery",
-   "venue": "Computers and Mathematics With Applications",
-   "date": "2026-12-01",
-   "url": "https://doi.org/10.1016/j.camwa.2026.10.038",
-   "kind": "independent",
-   "authors": [
-    "Shi-Lin Zhang",
-    "Yun-Qing Huang",
-    "Nian-Yu Yi"
-   ],
-   "n_authors": 3,
-   "cites": [
-    "Generative discovery of partial differential equations by learning from math handbooks"
    ]
   }
  ]

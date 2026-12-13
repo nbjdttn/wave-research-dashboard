@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-12T20:44:59Z",
+ "generated_at": "2026-12-13T06:56:40Z",
  "counts": {
   "scanned": {
    "ukri_open": 122,
    "ukri_past": 530,
-   "eu": 110,
+   "eu": 109,
    "schemes": 39
   },
-  "screened": 482,
+  "screened": 481,
   "read": 83,
   "selected": 37,
   "filtered": 44,
@@ -3382,7 +3382,7 @@
     "at": "2026-12-05",
     "seeded": true
    },
-   "is_new": true,
+   "is_new": false,
    "money": {
     "headline": "Free tank time",
     "label": "plus travel, up to 3 months",
@@ -5788,25 +5788,25 @@
   "ukri": {
    "ok": true,
    "count": 122,
-   "checked": "2026-12-12T20:44:59Z",
-   "last_success": "2026-12-12T20:44:59Z"
+   "checked": "2026-12-13T06:56:40Z",
+   "last_success": "2026-12-13T06:56:40Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-12T20:44:59Z",
-   "last_success": "2026-12-12T20:44:59Z"
+   "checked": "2026-12-13T06:56:40Z",
+   "last_success": "2026-12-13T06:56:40Z"
   },
   "eu": {
    "ok": true,
-   "count": 110,
-   "checked": "2026-12-12T20:44:59Z",
-   "last_success": "2026-12-12T20:44:59Z"
+   "count": 109,
+   "checked": "2026-12-13T06:56:40Z",
+   "last_success": "2026-12-13T06:56:40Z"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-12T20:44:59Z"
+   "checked": "2026-12-13T06:56:40Z"
   }
  },
  "ai": {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:44:59Z",
+ "generated_at": "2026-12-13T06:56:39Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-12T20:42:53Z"
+   "checked": "2026-12-13T06:54:19Z"
   },
   "arxiv": {
    "ok": true,
    "added": 386,
-   "checked": "2026-12-12T20:44:19Z"
+   "checked": "2026-12-13T06:55:47Z"
   },
   "crossref": {
    "ok": true,
-   "added": 436,
-   "checked": "2026-12-12T20:44:50Z"
+   "added": 435,
+   "checked": "2026-12-13T06:56:26Z"
   },
   "openalex": {
    "ok": true,
-   "added": 294,
-   "checked": "2026-12-12T20:44:54Z"
+   "added": 295,
+   "checked": "2026-12-13T06:56:32Z"
   },
   "citing": {
    "ok": true,
-   "added": 32,
-   "checked": "2026-12-12T20:44:54Z"
+   "added": 34,
+   "checked": "2026-12-13T06:56:32Z"
   }
  },
  "counts": {
-  "candidates": 1446,
-  "kept": 187,
-  "citing": 47,
-  "new": 18
+  "candidates": 1448,
+  "kept": 189,
+  "citing": 49,
+  "new": 20
  },
  "papers": [
   {
@@ -1679,6 +1679,47 @@
     "Zakharov-Filonenko range shrinks with nonlinearity, scaling as steepness^(8/3)",
     "Spectrum observed over about one decade, a record range"
    ]
+  },
+  {
+   "id": "3d4b0d8de08e",
+   "title": "Numerical investigation and time history modeling of vertical wave forces on rectangular girders under extreme waves",
+   "authors": [
+    "Xi Yu",
+    "Jiajia Wang",
+    "Wanshui Han",
+    "Lili Xiao",
+    "Yanchi Wu"
+   ],
+   "author_count": 5,
+   "venue": "Ocean Engineering",
+   "date": "2027-03",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.130106",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.130106",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 70,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
+    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
+    "year": 2024
+   },
+   "matched": [
+    "extreme wave",
+    "wave force"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinghua Wang",
+   "first_seen": "2026-12-13",
+   "in_press": true,
+   "news_date": "2026-12-13",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "096d6b81ad58",
@@ -4301,7 +4342,7 @@
    "first_seen": "2026-12-05",
    "in_press": false,
    "news_date": "2026-12-02",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "1:100 jacket foundation for a 16 MW turbine tested in a wave–current flume",
     "Opposing current raised measured wave height 12.7% and sharpened crests",
@@ -5693,47 +5734,6 @@
    ]
   },
   {
-   "id": "ff5a5576889b",
-   "title": "Performance enhancement of a direct-drive wave energy converter near a reflecting breakwater through wave focusing and power take-off control",
-   "authors": [
-    "Wei Peng",
-    "Jingying Lai",
-    "Yingnan Zhang",
-    "Jisheng Zhang",
-    "Haoran Li"
-   ],
-   "author_count": 5,
-   "venue": "Ocean Engineering",
-   "date": "2026-08-14",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.127537",
-   "pdf_url": null,
-   "doi": "10.1016/j.oceaneng.2026.127537",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 55,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "wave focusing"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": false,
-   "news_date": "2026-08-14",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "6dd455c724ca",
    "title": "Simulation-based optimization of Impressed Current Cathodic Protection (ICCP) systems for offshore wind turbine monopiles",
    "authors": [
@@ -6522,44 +6522,6 @@
    "bullets": null
   },
   {
-   "id": "dcf327fe48ca",
-   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
-   "authors": [
-    "Yixin Xiang",
-    "Yongliang Zhang"
-   ],
-   "author_count": 2,
-   "venue": "Energy Conversion and Management",
-   "date": "2027-02",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
-   "pdf_url": null,
-   "doi": "10.1016/j.enconman.2026.122486",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-05",
-   "in_press": true,
-   "news_date": "2026-12-05",
-   "is_new": true,
-   "bullets": null
-  },
-  {
    "id": "296982b21154",
    "title": "Three-component annular freak wave combined with Kuznetsov-Ma soliton of a partially nonlocal 3-coupled nonlinear Schrödinger model",
    "authors": [
@@ -6598,6 +6560,44 @@
    "in_press": true,
    "news_date": "2026-11-28",
    "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "dcf327fe48ca",
+   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
+   "authors": [
+    "Yixin Xiang",
+    "Yongliang Zhang"
+   ],
+   "author_count": 2,
+   "venue": "Energy Conversion and Management",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
+   "pdf_url": null,
+   "doi": "10.1016/j.enconman.2026.122486",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-05",
+   "in_press": true,
+   "news_date": "2026-12-05",
+   "is_new": true,
    "bullets": null
   },
   {
@@ -7761,6 +7761,40 @@
    ]
   },
   {
+   "id": "fb0c30638f71",
+   "title": "Model-free online optimization of power de-rating for two-turbine wake mitigation",
+   "authors": [
+    "Ya-Rong Zhou",
+    "Li-Jun Zhang",
+    "Ye Li"
+   ],
+   "author_count": 3,
+   "venue": "Renewable Energy",
+   "date": "2027-02-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.renene.2026.126791",
+   "pdf_url": null,
+   "doi": "10.1016/j.renene.2026.126791",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 33,
+   "similar_to": null,
+   "matched": [],
+   "focus": "adjacent",
+   "cites": [
+    "dofRHEwAAAAJ:blknAaTinKkC"
+   ],
+   "coauthor": "Lijun Zhang",
+   "first_seen": "2026-12-13",
+   "in_press": true,
+   "news_date": "2026-12-13",
+   "is_new": true,
+   "bullets": null
+  },
+  {
    "id": "2a3cc4067eb3",
    "title": "Physics-guided symbolic regression of nonlocal transport memory from sparse observations in aquatic systems",
    "authors": [
@@ -8188,6 +8222,47 @@
     "Shorelines resolve beach-scale tidal constituent variability across the Pacific Rim",
     "Results compared against in situ data, models and wide-swath altimetry"
    ]
+  },
+  {
+   "id": "804b93ee9a73",
+   "title": "Energy-Guided Functional Flow Matching for Soliton Generation",
+   "authors": [
+    "Alfredo Padilla-Loyola",
+    "Nicolás Valenzuela",
+    "Álvaro Márquez",
+    "Claudio Mun͂oz"
+   ],
+   "author_count": 4,
+   "venue": null,
+   "date": "2026-12-10",
+   "year": 2026,
+   "abstract": "We study energy-guided Functional Flow Matching for generating solutions of the Korteweg--de Vries equation. A Fourier Neural Operator parameterizes a velocity field that transports a Gaussian reference measure toward a distribution of soliton solutions. We consider both complete space--time trajectories and joint initial--final state representations. Under explicit measure-theoretic assumptions, we derive an exact guidance identity in function space and a tractable covariance-based approximation for sampling. On the reported two- and three-soliton forecasting benchmarks, FFM with initial-condition guidance achieves lower median trajectory errors and PDE residuals than our DiffusionPDE and FunDPS implementations. Additional invariant guidance reduces momentum and energy drift, while its effect on prediction error depends on the soliton regime. These results distinguish conservation from dynamical accuracy and support guided functional generation as a promising approach to dispersive PDEs.",
+   "url": "https://www.semanticscholar.org/paper/93a4329cf3960579bfb257b8920b81cfc9e1b5a4",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2612.17043",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 13,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:YsMSGLbcyi4C",
+    "title": "Estimating space–time wave statistics using a sequential sampling method and Gaussian process regression",
+    "year": 2022
+   },
+   "matched": [
+    "neural operator"
+   ],
+   "focus": "ai_only",
+   "cites": [
+    "dofRHEwAAAAJ:isC4tDSrTZIC"
+   ],
+   "coauthor": null,
+   "first_seen": "2026-12-13",
+   "in_press": false,
+   "news_date": "2026-12-10",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "1c8697b9f985",
