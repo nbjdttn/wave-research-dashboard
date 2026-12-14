@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T06:55:57Z",
+ "generated_at": "2026-12-14T22:34:41Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 121
+  "with_bullets": 120
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-14T06:53:06Z"
+   "checked": "2026-12-14T22:32:12Z"
   },
   "arxiv": {
    "ok": true,
    "added": 386,
-   "checked": "2026-12-14T06:54:44Z"
+   "checked": "2026-12-14T22:33:45Z"
   },
   "crossref": {
    "ok": true,
    "added": 436,
-   "checked": "2026-12-14T06:55:44Z"
+   "checked": "2026-12-14T22:34:28Z"
   },
   "openalex": {
    "ok": true,
    "added": 295,
-   "checked": "2026-12-14T06:55:51Z"
+   "checked": "2026-12-14T22:34:33Z"
   },
   "citing": {
    "ok": true,
    "added": 34,
-   "checked": "2026-12-14T06:55:51Z"
+   "checked": "2026-12-14T22:34:33Z"
   }
  },
  "counts": {
   "candidates": 1449,
   "kept": 189,
   "citing": 49,
-  "new": 20
+  "new": 21
  },
  "papers": [
   {
@@ -55,7 +55,7 @@
    "venue": "arXiv",
    "date": "2026-11-24",
    "year": 2026,
-   "abstract": "Contemporary spectral wave models, including those used in operational wave forecasts and in coupled earth system models, assume damping and non-linear wave energy exchange to be independent. Here, we critically examine this assumption. Starting from the equations of weakly non-linear waves, we rigorously derive a governing equation that consistently couples damping and non-linear interactions. This consistent generalised kinetic equation does not lead to an appreciable change in total wave--energy dissipation, but compared to the standard additive damping approach there is a noticeable difference in the distribution of energy among the wave frequencies. This effect is particularly important for weak damping, and is a consequence of a memory effect retained in model. Even stronger differences are observed when damping is allowed to depend on wave frequency, as is characteristic of many wave processes of growing interest such as the interaction with other components of the earth system, e.g. the cryosphere. Compared to the purely additive formulation, our new damped generalised kinetic equation has improved numerical stability characteristics. The formulation presented therefore provides a possible basis for future operational wave modelling. While our results are for ocean waves, the derived generalised kinetic equation can be applied to other weakly nonlinear dispersive system",
+   "abstract": "Contemporary spectral wave models, including those used in operational wave forecasts and in coupled Earth system models, assume damping and non-linear wave energy exchange to be independent. Here, we critically examine this assumption. Starting from the equations of weakly non-linear waves, we derive a governing equation that consistently couples damping and non-linear interactions. This consistent generalised kinetic equation does not lead to an appreciable change in total wave-energy dissipation, but compared to the standard additive damping approach there is a noticeable difference in the distribution of energy among the wave frequencies. This effect is particularly important for weak damping, and is a consequence of a memory effect retained in model. Even stronger differences are observed when damping is allowed to depend on wave frequency, as is characteristic of many wave processes of growing interest such as the interaction with other components of the Earth system, e.g. the cryosphere. Compared to the purely additive formulation, our new damped generalised kinetic equation has improved numerical stability characteristics. The formulation presented therefore provides a possible basis for future operational wave modelling. While our results are for ocean waves, the derived generalised kinetic equation can be applied to other weakly nonlinear dispersive systems where exte",
    "url": "https://doi.org/10.48550/arxiv.2611.32589",
    "pdf_url": "https://arxiv.org/pdf/2611.32589",
    "doi": "10.48550/arxiv.2611.32589",
@@ -4303,47 +4303,6 @@
    ]
   },
   {
-   "id": "ec376924e772",
-   "title": "Wave turbulence of inertia–gravity waves: a theory for the oceanic spectrum",
-   "authors": [
-    "Michal Shavit",
-    "Oliver Bühler",
-    "Jalal Shatah"
-   ],
-   "author_count": 3,
-   "venue": "Journal of Fluid Mechanics",
-   "date": "2026-11-25",
-   "year": 2026,
-   "abstract": "We present a derivation using kinetic wave theory of a weakly turbulent internal wave spectrum that matches the empirical Garrett–Munk spectrum for ocean internal waves at large vertical wavenumbers and at all frequencies, including near-inertial frequencies. This is based on a two-dimensional Boussinesq system in a vertical slice with constant stratification and rotation. Our results improve over previous work on deriving turbulent internal wave spectra by side-stepping the use of canonical variables, by taking full account of the Coriolis parameter in a non-hydrostatic dispersion relation, by using the conservation laws for energy and two components of pseudomomentum to bring the collision integral into a very simple form, by giving precise convergence conditions for the collision integral, and by finding the unique scale-invariant turbulent wave spectrum that corresponds to turbulent fluxes from small to large wavenumbers. The last step was achieved in the limit of small but non-zero Coriolis parameter. Key results are that any non-zero Coriolis parameter regularises the singular nature of the non-rotating problem and that the homogeneity properties of the dispersion relation and of the interaction coefficients alone already imply that the spectrum is separable in vertical wavenumber and frequency. Within the restrictions of two-dimensional dynamics, this provides a theoreti",
-   "url": "https://doi.org/10.1017/jfm.2026.12094",
-   "pdf_url": null,
-   "doi": "10.1017/jfm.2026.12094",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 59,
-   "similar_to": null,
-   "matched": [
-    "wave turbulence",
-    "turbulence",
-    "wave spectrum",
-    "wave spectra"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-30",
-   "in_press": false,
-   "news_date": "2026-11-25",
-   "is_new": false,
-   "bullets": [
-    "Kinetic wave theory for 2D rotating stratified Boussinesq internal waves",
-    "Derived spectrum matches Garrett–Munk at large vertical wavenumbers, all frequencies",
-    "Non-zero Coriolis regularises the singular non-rotating problem; spectrum separable"
-   ]
-  },
-  {
    "id": "a770c66c3425",
    "title": "On the Schrödinger equation for deep water waves using the Padé-Adomian decomposition method",
    "authors": [
@@ -4774,7 +4733,7 @@
    "year": 2026,
    "abstract": "Highly nonlinear soliton-dominated sea states in deep water have been explored in previous studies through nonlinear theory and physical experiments. Deep water solitons are known to retain their characteristic properties during evolution within one-dimensional wave fields that are described by the nonlinear Schrödinger (NLS) equation, which is the most important model for their study. However, realistic ocean wave fields are typically multidirectional, a condition that can destabilize solitons and challenge the direct application of NLS-based interpretations. To address this gap, we generate directional JONSWAP wave fields with different directional spreadings that can be directly compared to field measurements to discuss the directional effects on soliton-dominated seas. The soliton energy ratio derived from the nonlinear Fourier spectrum is used as an indicator to assess dominant components of directional sea states. We investigate the relation between the soliton energy ratio obtained from the original time series, where the full directionality is present, to that obtained from the time series with reduced directionality using a directional filtering approach. For small directional spreading without filtering, the soliton energy ratio in the main direction is only slightly lower compared to initial wave fields, as expected. With increasing directional spreading, the soliton",
    "url": "https://doi.org/10.1016/j.apor.2026.105304",
-   "pdf_url": "https://doi.org/10.1016/j.apor.2026.105304",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S014111872600386X/pdf",
    "doi": "10.1016/j.apor.2026.105304",
    "arxiv": null,
    "sources": [
@@ -5238,6 +5197,46 @@
     "All configurations cloaked both layouts, cutting scattered energy and drift forces",
     "A sloshing resonance mode excited by scattered waves drives the cloaking"
    ]
+  },
+  {
+   "id": "1154ff31e93a",
+   "title": "Effects of lateral confinement and ice-sheet width on ice loads acting on monopile offshore wind turbines",
+   "authors": [
+    "Tianyu Wu",
+    "Tingrui Zhang",
+    "Fengqi Shen",
+    "Wenliang Qiu"
+   ],
+   "author_count": 4,
+   "venue": "Structures",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.istruc.2026.113838",
+   "pdf_url": null,
+   "doi": "10.1016/j.istruc.2026.113838",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 57,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "monopile",
+    "offshore wind"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-14",
+   "in_press": true,
+   "news_date": "2026-12-14",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "c51904cd6931",
