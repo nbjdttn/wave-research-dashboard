@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:56:29Z",
+ "generated_at": "2026-12-14T06:55:57Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-13T19:54:15Z"
+   "checked": "2026-12-14T06:53:06Z"
   },
   "arxiv": {
    "ok": true,
    "added": 386,
-   "checked": "2026-12-13T19:55:45Z"
+   "checked": "2026-12-14T06:54:44Z"
   },
   "crossref": {
    "ok": true,
-   "added": 435,
-   "checked": "2026-12-13T19:56:16Z"
+   "added": 436,
+   "checked": "2026-12-14T06:55:44Z"
   },
   "openalex": {
    "ok": true,
    "added": 295,
-   "checked": "2026-12-13T19:56:22Z"
+   "checked": "2026-12-14T06:55:51Z"
   },
   "citing": {
    "ok": true,
    "added": 34,
-   "checked": "2026-12-13T19:56:22Z"
+   "checked": "2026-12-14T06:55:51Z"
   }
  },
  "counts": {
-  "candidates": 1448,
+  "candidates": 1449,
   "kept": 189,
   "citing": 49,
-  "new": 22
+  "new": 20
  },
  "papers": [
   {
@@ -2679,7 +2679,7 @@
    "first_seen": "2026-12-08",
    "in_press": false,
    "news_date": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Water-wave equations reformulated with a parametrised surface, allowing overturning",
     "A variational principle gives a non-degenerate Hamiltonian, equivalent before breaking"
@@ -8066,7 +8066,7 @@
    "first_seen": "2026-12-07",
    "in_press": false,
    "news_date": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "bullets": [
     "Transformers propose explicit rock-physics models from a library of classical relations",
     "Recovered the generating structure in 664 of 675 synthetic trials"

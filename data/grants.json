@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-13T19:56:29Z",
+ "generated_at": "2026-12-14T06:55:57Z",
  "counts": {
   "scanned": {
    "ukri_open": 122,
    "ukri_past": 530,
-   "eu": 110,
+   "eu": 111,
    "schemes": 39
   },
-  "screened": 482,
+  "screened": 483,
   "read": 83,
   "selected": 37,
   "filtered": 44,
@@ -5788,25 +5788,25 @@
   "ukri": {
    "ok": true,
    "count": 122,
-   "checked": "2026-12-13T19:56:29Z",
-   "last_success": "2026-12-13T19:56:29Z"
+   "checked": "2026-12-14T06:55:57Z",
+   "last_success": "2026-12-14T06:55:57Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-13T19:56:29Z",
-   "last_success": "2026-12-13T19:56:29Z"
+   "checked": "2026-12-14T06:55:57Z",
+   "last_success": "2026-12-14T06:55:57Z"
   },
   "eu": {
    "ok": true,
-   "count": 110,
-   "checked": "2026-12-13T19:56:29Z",
-   "last_success": "2026-12-13T19:56:29Z"
+   "count": 111,
+   "checked": "2026-12-14T06:55:57Z",
+   "last_success": "2026-12-14T06:55:57Z"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-13T19:56:29Z"
+   "checked": "2026-12-14T06:55:57Z"
   }
  },
  "ai": {
