@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:12:34Z",
+ "generated_at": "2026-12-16T16:00:49Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -11,35 +11,35 @@
  "sources": {
   "semantic_scholar": {
    "ok": true,
-   "added": 297,
-   "checked": "2026-12-16T01:09:12Z"
+   "added": 298,
+   "checked": "2026-12-16T15:57:10Z"
   },
   "arxiv": {
    "ok": true,
-   "added": 388,
-   "checked": "2026-12-16T01:10:45Z"
+   "added": 386,
+   "checked": "2026-12-16T15:58:55Z"
   },
   "crossref": {
    "ok": true,
-   "added": 443,
-   "checked": "2026-12-16T01:12:20Z"
+   "added": 442,
+   "checked": "2026-12-16T16:00:35Z"
   },
   "openalex": {
    "ok": true,
-   "added": 293,
-   "checked": "2026-12-16T01:12:28Z"
+   "added": 292,
+   "checked": "2026-12-16T16:00:42Z"
   },
   "citing": {
    "ok": true,
    "added": 35,
-   "checked": "2026-12-16T01:12:28Z"
+   "checked": "2026-12-16T16:00:42Z"
   }
  },
  "counts": {
-  "candidates": 1456,
+  "candidates": 1453,
   "kept": 190,
   "citing": 50,
-  "new": 15
+  "new": 17
  },
  "papers": [
   {
@@ -317,6 +317,44 @@
    "in_press": false,
    "news_date": "2026-11-03",
    "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "d4caba8355c6",
+   "title": "Merging process for capillary waves in finite systems and energy cascade",
+   "authors": [
+    "A. Korotkevich"
+   ],
+   "author_count": 1,
+   "venue": null,
+   "date": "2026-12-12",
+   "year": 2026,
+   "abstract": "We consider merging of two capillary waves into one -- one of two leading capillary waves interaction processes, which is responsible for the famous Zakharov-Filonenko direct energy cascade, special case of Kolmogorov-Zakharov wave turbulence cascade, known since middle of 1960s. On a discrete grid of wavenumbers, natural for finite laboratory basins and numerical simulations, resonant three-wave processes of nonlinear interactions -- merging of two waves into one and decay of a wave into pair of waves, are realized only due to nonlinear broadening of the resonant curve. We examine how average steepness $\\mu$ of the surface, characteristic nonlinearity measure in the system, influences the realization of these processes for the Kolmogorov-Zakharov cascade. It is shown, that the dynamic range of wavenumbers for inertial interval of the cascade is finite and scales with the steepness as $\\sim\\mu^{8/3}$.",
+   "url": "https://www.semanticscholar.org/paper/9d4f8f77cde01583b3cc410a268ab8866c66e629",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2612.19536",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 82,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+    "year": 2021
+   },
+   "matched": [
+    "wave turbulence",
+    "turbulence",
+    "nonlinear interaction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-16",
+   "in_press": false,
+   "news_date": "2026-12-12",
+   "is_new": true,
    "bullets": null
   },
   {
@@ -1836,51 +1874,6 @@
    ]
   },
   {
-   "id": "665e9e6e42e7",
-   "title": "New third-order probability density function for the surface elevation in irregular seas",
-   "authors": [
-    "D. Fuhrman",
-    "Yan-Yan Zhai",
-    "Mathias Klahn"
-   ],
-   "author_count": 3,
-   "venue": "Journal of Fluid Mechanics",
-   "date": "2026-11-06",
-   "year": 2026,
-   "abstract": "Abstract Content of image described in text. We develop saddle-point approximations of the probability density function (PDF) for the surface elevation in nonlinear, irregular seas, without any assumptions regarding uni-directionality of the wave field or narrow-bandedness of the spectrum. A new, closed-form approximation of the PDF at third order is derived, accounting for both skewness and kurtosis. The approximate PDF matches known asymptotics of the third-order positive tail exactly and is free of unphysical oscillations in the negative tail, which widely plague existing PDFs describing nonlinear seas. A normalisation procedure is introduced to enforce unit integral, zero mean and unit variance. We further show that the input cumulants can be adjusted to likewise yield prescribed skewness and kurtosis. Comparison of the new third-order PDF against challenging datasets stemming from irregular wave theory, a fully nonlinear wave model as well as laboratory experiments establishes accuracy. In the Appendix we additionally develop a novel perturbation method, which is used to derive the full form of the asymptotic positive and negative tails at fourth and fifth order, including (previously unknown) prefactors. Collectively, it is shown that even-order solutions inevitably involve oscillatory negative tails, whereas odd orders admit non-oscillatory negative-tail solutions.",
-   "url": "https://doi.org/10.1017/jfm.2026.12257",
-   "pdf_url": null,
-   "doi": "10.1017/jfm.2026.12257",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 68,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:pqnbT2bcN3wC",
-    "title": "On estimating superharmonic bound waves for unidirectional water waves",
-    "year": 2026
-   },
-   "matched": [
-    "nonlinear wave",
-    "kurtosis",
-    "wave field",
-    "irregular wave",
-    "wave model"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-11-06",
-   "is_new": false,
-   "bullets": [
-    "Saddle-point derivation of closed-form third-order surface elevation PDF",
-    "Matches positive-tail asymptotics exactly, no unphysical negative-tail oscillations"
-   ]
-  },
-  {
    "id": "a12b56e8ed8f",
    "title": "Surrogate modelling of coupled wind, wave, and current loads on monopile offshore wind turbines",
    "authors": [
@@ -2845,6 +2838,49 @@
    ]
   },
   {
+   "id": "022156ca24e7",
+   "title": "Local well-posedness of wave kinetic equations associated with water waves",
+   "authors": [
+    "Yu Deng",
+    "A. Ionescu",
+    "F. Pusateri"
+   ],
+   "author_count": 3,
+   "venue": null,
+   "date": "2026-10-20",
+   "year": 2026,
+   "abstract": "We prove two conceptually different local well-posedness results for wave kinetic equations associated with water-wave systems. For pure gravity waves with 2D interfaces, we establish a classical well-posedness theory in weighted Sobolev spaces: regularity is propagated, and solutions depend continuously on the initial data in the same topology. For gravity-capillary waves with one-dimensional interfaces, the situation is fundamentally different. We prove well-posedness in weighted $L^\\infty$ spaces (in the sense of existence, uniqueness, and continuity in a weaker topology), but we also show that, in general, any additional regularity of the initial data is instantly lost. Moreover, continuity in time and continuous dependence on the initial data fail in the weighted $L^\\infty$ norm, even for smooth compactly supported initial data. This instability is caused by degenerate three-wave resonances, which produce singular collision rates and arbitrarily short relaxation time scales. The distinction between the two theories reflects a fundamental difference in their resonant geometry.",
+   "url": "https://www.semanticscholar.org/paper/06fca93a93203d63927fc10748de868599dd8426",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2610.28549",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 64,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:qjMakFHDy7sC",
+    "title": "Comparison of two versions of the MNLS with the full water wave equations",
+    "year": 2020
+   },
+   "matched": [
+    "kinetic equation",
+    "water wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-16",
+   "in_press": false,
+   "news_date": "2026-10-20",
+   "is_new": false,
+   "bullets": [
+    "Proved local well-posedness for water-wave kinetic equations",
+    "2D gravity waves: classical well-posedness in weighted Sobolev spaces",
+    "1D gravity-capillary: regularity lost instantly due to degenerate three-wave resonances"
+   ]
+  },
+  {
    "id": "531ac497d85f",
    "title": "Learning the solution operator of standing waves with a Fourier neural operator",
    "authors": [
@@ -3113,49 +3149,6 @@
    ]
   },
   {
-   "id": "a17925430096",
-   "title": "Smooth stationary water waves with multiple vortex spikes",
-   "authors": [
-    "Zhi-Qiang Fan",
-    "Yu-Chen Wang",
-    "You-Quan Zheng"
-   ],
-   "author_count": 3,
-   "venue": null,
-   "date": "2026-10-26",
-   "year": 2026,
-   "abstract": "For any prescribed positive integer $n$, we establish the existence of a family of stationary solutions to the two-dimensional capillary-gravity water wave equations in finite depth, whose stream functions exhibit $n$ well-separated vertically aligned vortex spikes with alternating signs. The construction is based on a nonlinear gluing scheme for a singularly perturbed semilinear elliptic equation coupled to the Bernoulli equation on the free surface. Our results extend the single-spike construction to arbitrary finite multi-spike configurations and reveal a mechanism through which exponentially localized vortex spikes can coexist with an almost flat free surface.",
-   "url": "https://www.semanticscholar.org/paper/8cd8fdc1097456e825c776493f453ba180c7c416",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2610.35129",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 63,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:qjMakFHDy7sC",
-    "title": "Comparison of two versions of the MNLS with the full water wave equations",
-    "year": 2020
-   },
-   "matched": [
-    "water wave",
-    "free surface",
-    "finite depth"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-16",
-   "in_press": false,
-   "news_date": "2026-10-26",
-   "is_new": false,
-   "bullets": [
-    "Constructed stationary capillary-gravity waves with n alternating-sign vortex spikes",
-    "Spikes coexist with an almost flat free surface, via nonlinear gluing"
-   ]
-  },
-  {
    "id": "511576b223f5",
    "title": "Modulational stability of finite-depth Stokes waves with constant vorticity",
    "authors": [
@@ -3235,48 +3228,6 @@
    "first_seen": "2026-12-16",
    "in_press": false,
    "news_date": "2026-11-20",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "a4b9e70857f7",
-   "title": "The storm-season shadow of wave energy converters on an eroding Indian coast: Repurposing wave-energy absorption technologies for coastal erosion adaptation at Kanyakumari",
-   "authors": [
-    "V. M. Brathikan",
-    "Janarthanan Venkatachalam"
-   ],
-   "author_count": 2,
-   "venue": "SET Proceedings",
-   "date": "2026-11-23",
-   "year": 2026,
-   "abstract": "Coasts that erode and coasts that hold a wave energy resource are often the same coasts, so a wave farm that also shelters the shore would serve two needs with one investment. European studies show that wave farms can reduce wave height and beach erosion behind them, but they hold the device type fixed, although the largest waves, which erode beaches, can differ in period and direction from those that supply most of the power. This paper asks which kinds of wave energy converter keep absorbing energy when the sea becomes erosive, and how many rows of each would be needed to shelter an eroding coast. Four device types were compared at Kanyakumari, southern India, where about a fifth of the coast is eroding: a heaving buoy, an oscillating water column, a bottom-hinged surge flap and a twin-float liquid-column device. Each was modelled with boundary element hydrodynamics, a tuned power take-off, stroke limits and drag, driven by ten years of wave reanalysis (2015 to 2024) with wind sea and swell kept separate. Erosive sea states, the top 5% by height, fall 81% in the south-west monsoon and carry a westerly wind sea whose share of energy rises from 23% to 38%. Devices that absorb from any direction keep their capture width in these seas (ratio of erosive to all-year capture width 1.02 for the buoy, 1.10 for the water column), while devices aligned to the southerly swell lose 30 to ",
-   "url": "https://doi.org/10.65582/set.2026.027",
-   "pdf_url": "https://caravelpress.com/proceedings/set/papers/2026.027/set.2026.027.pdf",
-   "doi": "10.65582/set.2026.027",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 63,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "hydrodynamics",
-    "sea state",
-    "wave height",
-    "wind sea",
-    "swell"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-16",
-   "in_press": false,
-   "news_date": "2026-11-23",
    "is_new": false,
    "bullets": null
   },
@@ -3443,6 +3394,48 @@
     "Recovers capillary and gravity Kolmogorov–Zakharov spectra independently of RG",
     "Capillary coupling runs with scale; deep-water gravity is marginal, scale-independent"
    ]
+  },
+  {
+   "id": "a4b9e70857f7",
+   "title": "The storm-season shadow of wave energy converters on an eroding Indian coast: Repurposing wave-energy absorption technologies for coastal erosion adaptation at Kanyakumari",
+   "authors": [
+    "V. M. Brathikan",
+    "Janarthanan Venkatachalam"
+   ],
+   "author_count": 2,
+   "venue": "SET Proceedings",
+   "date": "2026-11-23",
+   "year": 2026,
+   "abstract": "Coasts that erode and coasts that hold a wave energy resource are often the same coasts, so a wave farm that also shelters the shore would serve two needs with one investment. European studies show that wave farms can reduce wave height and beach erosion behind them, but they hold the device type fixed, although the largest waves, which erode beaches, can differ in period and direction from those that supply most of the power. This paper asks which kinds of wave energy converter keep absorbing energy when the sea becomes erosive, and how many rows of each would be needed to shelter an eroding coast. Four device types were compared at Kanyakumari, southern India, where about a fifth of the coast is eroding: a heaving buoy, an oscillating water column, a bottom-hinged surge flap and a twin-float liquid-column device. Each was modelled with boundary element hydrodynamics, a tuned power take-off, stroke limits and drag, driven by ten years of wave reanalysis (2015 to 2024) with wind sea and swell kept separate. Erosive sea states, the top 5% by height, fall 81% in the south-west monsoon and carry a westerly wind sea whose share of energy rises from 23% to 38%. Devices that absorb from any direction keep their capture width in these seas (ratio of erosive to all-year capture width 1.02 for the buoy, 1.10 for the water column), while devices aligned to the southerly swell lose 30 to ",
+   "url": "https://doi.org/10.65582/set.2026.027",
+   "pdf_url": "https://caravelpress.com/proceedings/set/papers/2026.027/set.2026.027.pdf",
+   "doi": "10.65582/set.2026.027",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 62,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics",
+    "sea state",
+    "wave height",
+    "wind sea",
+    "swell"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-16",
+   "in_press": false,
+   "news_date": "2026-11-23",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "8833102da065",
@@ -4080,6 +4073,52 @@
    "bullets": null
   },
   {
+   "id": "f4f6fcfa9c01",
+   "title": "A plea for Miles'approach to wind-wave interaction",
+   "authors": [
+    "N. Kern",
+    "M. Manna",
+    "F. Bouchette",
+    "C. Chaubet"
+   ],
+   "author_count": 4,
+   "venue": null,
+   "date": "2026-11-04",
+   "year": 2026,
+   "abstract": "Although the phenomenon of wave growth under the effect of wind still holds many open questions, the approach initiated by Miles [1] is a cornerstone of the current comprehension. This theory is based on physical arguments, keeping phenomenological input to a minimum, but it can be perceived as intimidating, especially in view of concrete applications. Here we argue that Miles'results can be summarised in terms of a simple functional form, which provides an easy-to-use expression to work with. We furthermore show that Miles'predictions do not, as is often stated, underestimate growth rates, once the presence of a whole wave spectrum is accounted for. Finally, we illustrate that the generalisation of Miles'original result to complex hydrodynamic situations can be quite straightforward. Our hands-on summary should make it heretofore very easy to exploit Miles'approach in practice.",
+   "url": "https://www.semanticscholar.org/paper/8365a975d02d094f971661ed9bc1d46a1af44e07",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.06317",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 59,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:blknAaTinKkC",
+    "title": "Experimental design and analysis of the evolution of unidirectional wind wave interaction",
+    "year": 2025
+   },
+   "matched": [
+    "wind wave",
+    "hydrodynamics",
+    "wave spectrum",
+    "wave growth"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-16",
+   "in_press": false,
+   "news_date": "2026-11-04",
+   "is_new": false,
+   "bullets": [
+    "Summarised Miles' wind-wave growth theory as a simple functional form",
+    "Accounting for full spectrum, Miles does not underestimate growth rates",
+    "Generalisation to complex hydrodynamic situations shown to be straightforward"
+   ]
+  },
+  {
    "id": "a770c66c3425",
    "title": "On the Schrödinger equation for deep water waves using the Padé-Adomian decomposition method",
    "authors": [
@@ -4503,49 +4542,41 @@
    ]
   },
   {
-   "id": "2470fa401a50",
-   "title": "Breaking-Wave Height from an Operational Coastal Camera Network",
+   "id": "68b644249c9b",
+   "title": "A relaxation system approach in Physics-Informed Neural Networks for hyperbolic conservation laws",
    "authors": [
-    "K. Mitchell-Wynne",
-    "Zane D'Amico",
-    "M. Reinwald",
-    "Mercedes Stringer",
-    "Natalie Tripp Foulds",
-    "Ben Freeston",
-    "B. Howey",
-    "Francisco Sansana"
+    "Jorge F. Urbán",
+    "J. Pons"
    ],
-   "author_count": 9,
-   "venue": "EarthArXiv (California Digital Library)",
-   "date": "2026-11-24",
+   "author_count": 2,
+   "venue": null,
+   "date": "2026-12-14",
    "year": 2026,
-   "abstract": "The height of breaking waves is difficult to measure because observers and instruments define it differently, and instruments in the surf zone are costly and hazardous to deploy. Shore-based video observes breaking directly, but its estimates of breaking-wave height have been evaluated at a few beaches only. This paper measures the height of individual breaking waves on a network of commercial surf cameras and evaluates the measurements against the reports of trained surf forecasters. A semantic-segmentation model labels the pixels of each video frame, and each breaking wave is tracked and measured in pixels on the labeled frames. The pixel height is converted to feet with the image scale of a plane water surface, calibrated in the scene from the camera's own imagery and carried through the camera's pose and the tide, with a factor for each camera fitted to its forecaster reports on other days. Over 25 days, camera significant wave height was compared with forecaster reports in 793 pairs at 48 cameras in 11 regions, with a root-mean-square error of 0.69 ft, a correlation of 0.89 and a mean bias below 0.01 ft against the midpoint of the reported range. Before the factor, on the in-scene calibration alone, the root-mean-square error was 1.26 ft, the correlation 0.69 and the mean bias 0.15 ft. A three-way comparison with Surfline's wave model puts the camera's own error at 0.61 ft",
-   "url": "https://doi.org/10.31223/x5gg0k",
-   "pdf_url": "https://eartharxiv.org/repository/object/16309/download/28185/",
-   "doi": "10.31223/x5gg0k",
-   "arxiv": null,
+   "abstract": "We investigate how the choice of numerical dissipation affects the ability of physics-informed neural networks (PINNs) to resolve discontinuous solutions of hyperbolic conservation laws. We develop a unified framework based on relaxation systems in which auxiliary variables approximate either the full physical fluxes or selected stress components, establishing a connection between PINNs and classical approximate Riemann solvers. Local wave-speed estimates determine the relaxation parameters, while a spatially varying relaxation time concentrates dissipation in compressive regions. Within this framework, we also introduce a novel two-dimensional extension of the stress-relaxation system of Bouchut et al. for ideal magnetohydrodynamics. Benchmarks spanning classical and relativistic hydrodynamics and ideal magnetohydrodynamics demonstrate that the proposed methods capture complex wave patterns and sharply resolve shocks and contact discontinuities. The multidimensional tests further reveal the importance of the underlying structure of the relaxation system. In particular, selectively relaxing the pressure and magnetic stress contributions to the physical fluxes improves the resolution of contact discontinuities and vortical structures compared with full flux relaxation, while requiring fewer auxiliary variables. Overall, these results demonstrate that relaxation-based PINNs can a",
+   "url": "https://www.semanticscholar.org/paper/a981d0d66969dfcb48e45cdc81010248f14dbff3",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2612.22003",
    "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
+    "Semantic Scholar"
    ],
    "score": 58,
    "similar_to": {
-    "id": "dofRHEwAAAAJ:IWHjjKOFINEC",
-    "title": "Tidal and mean sea surface corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
-    "year": 2024
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
    },
    "matched": [
-    "breaking wave",
-    "wave height",
-    "wave model"
+    "hydrodynamics",
+    "physics-informed"
    ],
-   "focus": "domain",
+   "focus": "domain_ai",
    "cites": [],
    "coauthor": null,
    "first_seen": "2026-12-16",
    "in_press": false,
-   "news_date": "2026-11-24",
-   "is_new": false,
+   "news_date": "2026-12-14",
+   "is_new": true,
    "bullets": null
   },
   {
@@ -4810,47 +4841,6 @@
    "bullets": null
   },
   {
-   "id": "a7deb7e0c937",
-   "title": "Unraveling Nonlinear Wave Dynamics in Hydraulic Engineering: Symbolic Neural Network Solutions for the (31)-Dimensional P-Type Model+",
-   "authors": [
-    "Qi-Yun Sun",
-    "Wen-Feng Feng"
-   ],
-   "author_count": 2,
-   "venue": "Mathematics",
-   "date": "2026-10-26",
-   "year": 2026,
-   "abstract": "In this paper, the nonlinear wave dynamics of the (3+1)-dimensional P-type model are investigated using a symbolic neural-network-based hybrid technique. The model is considered in the context of nonlinear wave propagation, which is of practical importance in different areas. This approach combines the modified generalized Riccati equation mapping method with a neural network structure, where each neuron in the first hidden layer represents a Riccati-based activation function, which allows the construction of new physics-based trial solutions. This approach allows the systematic generation of exact traveling wave solutions in space and time. Solutions including solitary waves, and periodic and localized pulses are obtained, which provide essential insight into the influence of model parameters on wave profiles and evolution in complex media. The dynamics of the waves are illustrated by two-dimensional, three-dimensional, and contour plots, which show the behavior of propagation, localization, and stability. The results demonstrate the method is feasible, efficient, and effective for studying high-dimensional nonlinear systems. This work not only extends the Riccati-based neural network approach to the model but also provides a platform for exploring nonlinear wave behavior in shallow-water flows and other hydraulic engineering problems.",
-   "url": "https://doi.org/10.3390/math14213910",
-   "pdf_url": "https://doi.org/10.3390/math14213910",
-   "doi": "10.3390/math14213910",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 57,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "nonlinear wave",
-    "wave propagation"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-10-26",
-   "is_new": false,
-   "bullets": [
-    "Riccati-based symbolic neural network solves a (3+1)D P-type model",
-    "Obtains solitary, periodic and localised pulse travelling-wave solutions"
-   ]
-  },
-  {
    "id": "22c621399a62",
    "title": "On the two-component $b$-family system modeling shallow-water waves of medium amplitude",
    "authors": [
@@ -4890,45 +4880,6 @@
     "Proved local well-posedness, including in critical Besov space",
     "Gave blow-up criterion and finite-time blow-up for certain initial data"
    ]
-  },
-  {
-   "id": "bc246c286d72",
-   "title": "The Akhmediev breather for the Dysthe equation and the unstable manifold of the Stokes wave",
-   "authors": [
-    "David Andrade"
-   ],
-   "author_count": 1,
-   "venue": "arXiv",
-   "date": "2026-11-15",
-   "year": 2026,
-   "abstract": "In this article we define and compute the breather of the Dysthe equation for deep water waves, the analogue of the Akhmediev breather of the nonlinear Schr\\\"odinger equation (NLS). When a single pair of modes is unstable, the unstable manifold of the Stokes wave consists of the Stokes wave and the translates and time shifts of a single solution, the breather. The construction uses only gauge and translation invariance, not integrability or a Hamiltonian structure. We use the parameterisation method to find the breather as a power series whose coefficients follow recursively from linear equations. This is not an asymptotic expansion: the series is the Taylor series of the breather itself. For deep water waves we map the envelope amplification over steepness and group length and give a simple formula, based on the linear stability analysis, that summarises it to within a few per cent. Our results agree well with Euler simulations: the edge of the instability band of the Dysthe equation lies much closer to the onset of growth than that of the NLS, and, away from the onset and below breaking, the crest and height amplifications lie less than 5% below the Euler ones.",
-   "url": "https://doi.org/10.66977/xsci.2611.004q",
-   "pdf_url": "https://arxiv.org/pdf/2611.19707v1",
-   "doi": "10.66977/xsci.2611.004q",
-   "arxiv": "2611.19707",
-   "sources": [
-    "Semantic Scholar",
-    "arXiv",
-    "OpenAlex"
-   ],
-   "score": 57,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
-    "title": "Discovering equations that govern wave breaking evolution using scientific machine learning",
-    "year": 2024
-   },
-   "matched": [
-    "water wave",
-    "deep water"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-16",
-   "in_press": false,
-   "news_date": "2026-11-15",
-   "is_new": false,
-   "bullets": null
   },
   {
    "id": "d3b01657f206",
@@ -4978,6 +4929,43 @@
     "All configurations cloaked both layouts, cutting scattered energy and drift forces",
     "A sloshing resonance mode excited by scattered waves drives the cloaking"
    ]
+  },
+  {
+   "id": "1d49f268950f",
+   "title": "Learning Closures for Wave Breaking from Sparse Observations in the Surf Zone",
+   "authors": [
+    "Mingjin Lou",
+    "Ze Dong"
+   ],
+   "author_count": 2,
+   "venue": "SSRN Electronic Journal",
+   "date": "2026-12-02",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.2139/ssrn.7767098",
+   "pdf_url": "https://doi.org/10.2139/ssrn.7767098",
+   "doi": "10.2139/ssrn.7767098",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 57,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
+    "title": "Discovering boundary equations for wave breaking using machine learning",
+    "year": 2024
+   },
+   "matched": [
+    "wave breaking"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-16",
+   "in_press": false,
+   "news_date": "2026-12-02",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "1154ff31e93a",
@@ -5188,6 +5176,47 @@
    ]
   },
   {
+   "id": "a7deb7e0c937",
+   "title": "Unraveling Nonlinear Wave Dynamics in Hydraulic Engineering: Symbolic Neural Network Solutions for the (31)-Dimensional P-Type Model+",
+   "authors": [
+    "Qi-Yun Sun",
+    "Wen-Feng Feng"
+   ],
+   "author_count": 2,
+   "venue": "Mathematics",
+   "date": "2026-10-26",
+   "year": 2026,
+   "abstract": "In this paper, the nonlinear wave dynamics of the (3+1)-dimensional P-type model are investigated using a symbolic neural-network-based hybrid technique. The model is considered in the context of nonlinear wave propagation, which is of practical importance in different areas. This approach combines the modified generalized Riccati equation mapping method with a neural network structure, where each neuron in the first hidden layer represents a Riccati-based activation function, which allows the construction of new physics-based trial solutions. This approach allows the systematic generation of exact traveling wave solutions in space and time. Solutions including solitary waves, and periodic and localized pulses are obtained, which provide essential insight into the influence of model parameters on wave profiles and evolution in complex media. The dynamics of the waves are illustrated by two-dimensional, three-dimensional, and contour plots, which show the behavior of propagation, localization, and stability. The results demonstrate the method is feasible, efficient, and effective for studying high-dimensional nonlinear systems. This work not only extends the Riccati-based neural network approach to the model but also provides a platform for exploring nonlinear wave behavior in shallow-water flows and other hydraulic engineering problems.",
+   "url": "https://doi.org/10.3390/math14213910",
+   "pdf_url": "https://doi.org/10.3390/math14213910",
+   "doi": "10.3390/math14213910",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 56,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "nonlinear wave",
+    "wave propagation"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-11-22",
+   "in_press": false,
+   "news_date": "2026-10-26",
+   "is_new": false,
+   "bullets": [
+    "Riccati-based symbolic neural network solves a (3+1)D P-type model",
+    "Obtains solitary, periodic and localised pulse travelling-wave solutions"
+   ]
+  },
+  {
    "id": "5da73fd6249e",
    "title": "Acoustic Signature-Based Methodology for Classifying Breaking Waves",
    "authors": [
@@ -5284,6 +5313,45 @@
     "Physics-informed Time-LLM variant built for typhoon significant wave height forecasting",
     "Trained on nine years of hourly data from eleven Chinese buoys"
    ]
+  },
+  {
+   "id": "bc246c286d72",
+   "title": "The Akhmediev breather for the Dysthe equation and the unstable manifold of the Stokes wave",
+   "authors": [
+    "David Andrade"
+   ],
+   "author_count": 1,
+   "venue": "arXiv",
+   "date": "2026-11-15",
+   "year": 2026,
+   "abstract": "In this article we define and compute the breather of the Dysthe equation for deep water waves, the analogue of the Akhmediev breather of the nonlinear Schr\\\"odinger equation (NLS). When a single pair of modes is unstable, the unstable manifold of the Stokes wave consists of the Stokes wave and the translates and time shifts of a single solution, the breather. The construction uses only gauge and translation invariance, not integrability or a Hamiltonian structure. We use the parameterisation method to find the breather as a power series whose coefficients follow recursively from linear equations. This is not an asymptotic expansion: the series is the Taylor series of the breather itself. For deep water waves we map the envelope amplification over steepness and group length and give a simple formula, based on the linear stability analysis, that summarises it to within a few per cent. Our results agree well with Euler simulations: the edge of the instability band of the Dysthe equation lies much closer to the onset of growth than that of the NLS, and, away from the onset and below breaking, the crest and height amplifications lie less than 5% below the Euler ones.",
+   "url": "https://doi.org/10.66977/xsci.2611.004q",
+   "pdf_url": "https://arxiv.org/pdf/2611.19707v1",
+   "doi": "10.66977/xsci.2611.004q",
+   "arxiv": "2611.19707",
+   "sources": [
+    "Semantic Scholar",
+    "arXiv",
+    "OpenAlex"
+   ],
+   "score": 56,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
+    "title": "Discovering equations that govern wave breaking evolution using scientific machine learning",
+    "year": 2024
+   },
+   "matched": [
+    "water wave",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-16",
+   "in_press": false,
+   "news_date": "2026-11-15",
+   "is_new": false,
+   "bullets": null
   },
   {
    "id": "649fec1865d9",
@@ -5631,49 +5699,46 @@
    "bullets": null
   },
   {
-   "id": "dba4863ee7a0",
-   "title": "A Synergistic Assessment of Global Wind and Wave Energy Resources Using Satellite Altimetry",
+   "id": "ad8291973f36",
+   "title": "Rogue waves in the dam-break problem for the Kundu--Eckhaus equation",
    "authors": [
-    "Qian-Qian Li",
-    "Lin Wu",
-    "Li-Feng Bao",
-    "Yong Wang",
-    "Li Yang"
+    "Jia-Min Sun",
+    "Zhen Wang",
+    "Tian-Wei Qiu"
    ],
-   "author_count": 5,
-   "venue": "Journal of Marine Science and Engineering",
-   "date": "2026-11-02",
+   "author_count": 3,
+   "venue": "arXiv",
+   "date": "2026-10-31",
    "year": 2026,
-   "abstract": "The combined exploitation of marine wind and wave energy contributes to addressing pressing energy challenges. Satellite altimetry enables global synergistic assessment of these resources. Here, we utilize the longest altimeter observations available (Jason series, 1993–2024) to assess the spatiotemporal distribution, correlation, variability, and synergy of global wind and wave energy. Altimeter-derived wind speed and significant wave height were validated against buoy data, showing high consistency. Results indicate that wind and wave energy share similar spatiotemporal distributions. The Southern Ocean exhibits the most powerful and persistent resources, with moderate variability and correlation. Other energetic regions, including the Arabian Sea, North Atlantic, and North Pacific, show higher correlation and variability. Maximum covariance analysis (MCA) identified a leading mode of wind–wave co-variability, with a positive correlation between the expansion coefficients (r = 0.72). The result indicates a positive temporal association within the leading mode. The spatial patterns of the leading mode qualitatively resemble features associated with large-scale climate variability, including ENSO-related patterns. However, these similarities do not establish a direct statistical relationship with ENSO or demonstrate a causal climate influence. This study establishes satellite a",
-   "url": "https://doi.org/10.3390/jmse14212048",
-   "pdf_url": "https://www.mdpi.com/2077-1312/14/21/2048/pdf",
-   "doi": "10.3390/jmse14212048",
-   "arxiv": null,
+   "abstract": "We study rogue wave formation in the dam-break problem for the Kundu--Eckhaus equation with deterministic and randomly perturbed box initial data. For the unperturbed real box, the gauge transformation and Galilean invariance relate the intensity evolution to that of the focusing nonlinear Schr\\\"odinger equation. The Kundu--Eckhaus parameter determines the phase, the real shift of the discrete spectrum and the drift velocity. We compare uniform, Gaussian and Laplace perturbations with equal variance and the same correlation scale in the underlying Gaussian field. At the larger perturbation strengths considered, the Laplace perturbations yield larger mean maximum intensities and higher exceedance probabilities for the normalized intensity at the final simulation time, but smaller amplification relative to the initial maximum intensity.",
+   "url": "https://doi.org/10.48550/arxiv.2611.01073",
+   "pdf_url": "https://arxiv.org/pdf/2611.01073v1",
+   "doi": "10.48550/arxiv.2611.01073",
+   "arxiv": "2611.01073",
    "sources": [
-    "Semantic Scholar"
+    "Semantic Scholar",
+    "arXiv",
+    "OpenAlex"
    ],
    "score": 55,
    "similar_to": {
-    "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
-    "title": "Preliminary investigation on statistical properties of extreme waves under unsteady wind",
-    "year": 2021
+    "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
+    "title": "The influence of directional spreading on rogue waves triggered by abrupt depth transitions",
+    "year": 2023
    },
    "matched": [
-    "wave energy",
-    "marine energy",
-    "wind wave",
-    "wave height"
+    "rogue wave"
    ],
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-16",
    "in_press": false,
-   "news_date": "2026-11-02",
+   "news_date": "2026-10-31",
    "is_new": false,
    "bullets": [
-    "Assessed global wind and wave energy from Jason altimetry, 1993–2024",
-    "Southern Ocean strongest; leading wind–wave co-variability mode correlation r = 0.72"
+    "Studied rogue waves in Kundu–Eckhaus dam-break with randomly perturbed box data",
+    "Laplace perturbations gave larger maximum intensities but smaller relative amplification"
    ]
   },
   {
@@ -6903,46 +6968,6 @@
    "bullets": null
   },
   {
-   "id": "20a4867a7326",
-   "title": "Focusing of Nonlinear Wave Groups in the Modular Schamel Equation",
-   "authors": [
-    "M. Flamarion",
-    "E. Pelinovsky"
-   ],
-   "author_count": 2,
-   "venue": "JETP Letters : Journal of Experimental And Theoretical Physics Letters",
-   "date": "2026-12-03",
-   "year": 2026,
-   "abstract": "The Schamel equation, originally introduced in plasma physics, has been extensively studied in connection with solitary waves, their interactions, and soliton-gas dynamics. Recently, a generalized nonlinear Schrödinger equation with a square-root nonlinearity was derived to describe its weakly nonlinear wave packets. In this work, we investigate the competition between dispersive focusing of phase-modulated wave groups and modulational instability. An exact self-similar solution is obtained, and numerical simulations show that strong phase modulation produces higher extreme waves in a shorter time, whereas modulational instability dominates for weak modulation. The critical chirp length, which characterizes the spatial variation of the imposed phase, scales as the inverse fourth root of the wave amplitude, rather than its inverse in the cubic nonlinear Schrödinger equation. Consequently, modulational instability dominates down to much smaller amplitudes. After the first focusing event, the group breaks into interacting packets that continue to generate extreme waves without regular recurrence over the simulated interval.",
-   "url": "https://doi.org/10.1134/s0021364026609759",
-   "pdf_url": "https://link.springer.com/content/pdf/10.1134/S0021364026609759.pdf",
-   "doi": "10.1134/s0021364026609759",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 53,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:0EnyYjriUFMC",
-    "title": "Experimental study on the interactions between wave groups in double-wave-group focusing",
-    "year": 2023
-   },
-   "matched": [
-    "extreme wave",
-    "nonlinear wave",
-    "wave group",
-    "modulational instability"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-16",
-   "in_press": false,
-   "news_date": "2026-12-03",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "aad4dba3fefd",
    "title": "See, Hypothesize, Validate: Multimodal Agentic Framework for Discovering Governing PDEs",
    "authors": [
@@ -7069,45 +7094,6 @@
    "first_seen": "2026-11-22",
    "in_press": true,
    "news_date": "2026-11-22",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "a3add3d48c1b",
-   "title": "Hydrodynamic and geometrical evaluation of the innovative wave line magnet wave energy converter",
-   "authors": [
-    "Hamed Chakaneh Mozaf",
-    "Mahmoud Ghiasi",
-    "Parviz Ghadimi"
-   ],
-   "author_count": 3,
-   "venue": "Energy",
-   "date": "2026-09",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.energy.2026.141671",
-   "pdf_url": null,
-   "doi": "10.1016/j.energy.2026.141671",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 52,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "hydrodynamics"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-16",
-   "in_press": false,
-   "news_date": "2026-09-01",
    "is_new": false,
    "bullets": null
   },
