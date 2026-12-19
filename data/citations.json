@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-18T11:16:31Z",
+ "generated_at": "2026-12-19T10:45:58Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
-  "citing_papers": 300,
-  "links": 442,
-  "self": 29,
+  "citing_papers": 302,
+  "links": 444,
+  "self": 30,
   "collaborator": 80,
-  "independent": 191,
+  "independent": 192,
   "influential": 6,
-  "last_12_months": 138,
-  "countries": 46,
-  "institutions": 364,
+  "last_12_months": 139,
+  "countries": 47,
+  "institutions": 368,
   "venues": 94,
-  "located": 279,
+  "located": 281,
   "papers_covered": 56,
   "papers_with_doi": 56,
   "scholar_citations": 644
@@ -280,7 +280,7 @@
   },
   {
    "month": "2026-06",
-   "count": 14
+   "count": 15
   },
   {
    "month": "2026-07",
@@ -304,7 +304,7 @@
   },
   {
    "month": "2026-12",
-   "count": 16
+   "count": 17
   }
  ],
  "by_year": [
@@ -352,15 +352,15 @@
   },
   {
    "year": 2026,
-   "self": 2,
+   "self": 3,
    "collaborator": 36,
-   "independent": 100
+   "independent": 101
   }
  ],
  "venues": [
   {
    "name": "Ocean Engineering",
-   "count": 65
+   "count": 66
   },
   {
    "name": "The Physics of Fluids",
@@ -402,7 +402,7 @@
  "countries": [
   {
    "code": "CN",
-   "count": 159
+   "count": 160
   },
   {
    "code": "GB",
@@ -475,12 +475,12 @@
    "count": 14
   },
   {
-   "name": "Ocean University of China",
+   "name": "South China University of Technology",
    "count": 12
   },
   {
-   "name": "South China University of Technology",
-   "count": 11
+   "name": "Ocean University of China",
+   "count": 12
   },
   {
    "name": "University of Oxford",
@@ -516,6 +516,11 @@
    "name": "M. Benoît",
    "count": 5,
    "collaborator": false
+  },
+  {
+   "name": "Peng Jin",
+   "count": 5,
+   "collaborator": true
   },
   {
    "name": "Yun-Tian Chen",
@@ -556,11 +561,6 @@
    "name": "H. Wolgamot",
    "count": 4,
    "collaborator": false
-  },
-  {
-   "name": "J. Zang",
-   "count": 4,
-   "collaborator": true
   }
  ],
  "intents": [
@@ -795,6 +795,16 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:hMod-77fHWUC",
+   "title": "Machine learning approximations for fast and accurate prediction of nonlinear four‐wave interactions in spectral wave models",
+   "year": 2026,
+   "venue": "JGR: Machine Learning and Computation",
+   "scholar": 3,
+   "found": 3,
+   "recent": 3,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
    "year": 2026,
@@ -895,16 +905,6 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:hMod-77fHWUC",
-   "title": "Machine learning approximations for fast and accurate prediction of nonlinear four‐wave interactions in spectral wave models",
-   "year": 2026,
-   "venue": "JGR: Machine Learning and Computation",
-   "scholar": 3,
-   "found": 1,
-   "recent": 1,
-   "influential": 0
-  },
-  {
    "id": "dofRHEwAAAAJ:2P1L_qKh6hAC",
    "title": "Fast computation of bound components of free surface gravity waves",
    "year": 2026,
@@ -976,6 +976,22 @@
   }
  ],
  "latest": [
+  {
+   "title": "Artificial intelligence for high-performance wave energy converters: A comprehensive cross-domain review along enabling axes of physics-informed modeling, uncertainty, and validation",
+   "venue": "Ocean Engineering",
+   "date": "2027-03-01",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.130160",
+   "kind": "independent",
+   "authors": [
+    "Ammar Ahmed",
+    "Ali Azam",
+    "Zhi-Chao Shen"
+   ],
+   "n_authors": 8,
+   "cites": [
+    "Machine learning approximations for fast and accurate prediction of nonlinear four‐wave interactions in spectral wave models"
+   ]
+  },
   {
    "title": "Directional wave energy capture by parabolic reflector assisted leeward inlet OWC breakwaters: A review-informed experimental and numerical assessment",
    "venue": "Renewable & Sustainable Energy Reviews",
@@ -1086,22 +1102,6 @@
    "n_authors": 86,
    "cites": [
     "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis"
-   ]
-  },
-  {
-   "title": "Energy-Guided Functional Flow Matching for Soliton Generation",
-   "venue": null,
-   "date": "2026-12-10",
-   "url": "https://www.semanticscholar.org/paper/93a4329cf3960579bfb257b8920b81cfc9e1b5a4",
-   "kind": "independent",
-   "authors": [
-    "Alfredo Padilla-Loyola",
-    "Nicolás Valenzuela",
-    "Álvaro Márquez"
-   ],
-   "n_authors": 4,
-   "cites": [
-    "Generative discovery of partial differential equations by learning from math handbooks"
    ]
   }
  ]
