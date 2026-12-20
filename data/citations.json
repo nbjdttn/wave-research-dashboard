@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:45:58Z",
+ "generated_at": "2026-12-20T10:48:17Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 302,
@@ -8,7 +8,7 @@
   "collaborator": 80,
   "independent": 192,
   "influential": 6,
-  "last_12_months": 139,
+  "last_12_months": 138,
   "countries": 47,
   "institutions": 368,
   "venues": 94,
@@ -735,16 +735,6 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:RHpTSmoSYBkC",
-   "title": "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
-   "year": 2025,
-   "venue": "JGR: Oceans",
-   "scholar": 14,
-   "found": 13,
-   "recent": 5,
-   "influential": 1
-  },
-  {
    "id": "dofRHEwAAAAJ:iH-uZ7U-co4C",
    "title": "Phase manipulation to analyse different types of non-linearity using water waves as a case study",
    "year": 2025,
@@ -753,6 +743,16 @@
    "found": 7,
    "recent": 5,
    "influential": 0
+  },
+  {
+   "id": "dofRHEwAAAAJ:RHpTSmoSYBkC",
+   "title": "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
+   "year": 2025,
+   "venue": "JGR: Oceans",
+   "scholar": 14,
+   "found": 13,
+   "recent": 4,
+   "influential": 1
   },
   {
    "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
