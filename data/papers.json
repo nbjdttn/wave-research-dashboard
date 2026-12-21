@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:40:26Z",
+ "generated_at": "2026-12-21T12:59:46Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,31 +12,31 @@
   "semantic_scholar": {
    "ok": true,
    "added": 297,
-   "checked": "2026-12-21T06:37:25Z"
+   "checked": "2026-12-21T12:56:25Z"
   },
   "arxiv": {
    "ok": true,
    "added": 389,
-   "checked": "2026-12-21T06:38:45Z"
+   "checked": "2026-12-21T12:57:55Z"
   },
   "crossref": {
    "ok": true,
    "added": 443,
-   "checked": "2026-12-21T06:40:14Z"
+   "checked": "2026-12-21T12:59:35Z"
   },
   "openalex": {
    "ok": true,
-   "added": 296,
-   "checked": "2026-12-21T06:40:21Z"
+   "added": 295,
+   "checked": "2026-12-21T12:59:38Z"
   },
   "citing": {
    "ok": true,
    "added": 35,
-   "checked": "2026-12-21T06:40:21Z"
+   "checked": "2026-12-21T12:59:38Z"
   }
  },
  "counts": {
-  "candidates": 1460,
+  "candidates": 1459,
   "kept": 190,
   "citing": 50,
   "new": 14
@@ -519,7 +519,7 @@
    ]
   },
   {
-   "id": "a731fab11f2f",
+   "id": "be182c185cf7",
    "title": "Attenuation of shoaling extreme wave crests by artificial salt marshes",
    "authors": [
     "Zachary Quek",
@@ -530,17 +530,16 @@
     "S. Mendes"
    ],
    "author_count": 6,
-   "venue": "Engineering Archive (engrXiv)",
+   "venue": null,
    "date": "2026-10-26",
    "year": 2026,
    "abstract": "Laboratory experiments in a wave flume investigated the attenuation of shoaling extreme waves by artificial salt marshes placed immediately before an abrupt depth transition. Increasing vegetation density systematically reduced the excess kurtosis of the surface elevation distribution in the intermediate water depth regime. Nonetheless, attenuation exhibits a short saturation regime at low vegetation densities, whereas at very high densities, excess kurtosis decreases significantly across the gauges. However, kurtosis attenuation becomes ineffective as waves approach shallow-water conditions or as second-order nonlinear effects become significant. Furthermore, the highest experimental densities where the kurtosis is tamed exceed typical natural salt marsh stem densities. Thus, in natural settings, salt marshes are likely to provide only partial mitigation of extreme wave statistics in intermediate and shallow water depths, as the wave field retains some hazardous nonlinearity.",
-   "url": "https://doi.org/10.31224/8821",
-   "pdf_url": "https://engrxiv.org/preprint/download/8821/14281/12483",
-   "doi": "10.31224/8821",
+   "url": "https://www.semanticscholar.org/paper/9774f5dac89c76a3645ba359073fef4ca84072f5",
+   "pdf_url": null,
+   "doi": null,
    "arxiv": "2610.36148",
    "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
+    "Semantic Scholar"
    ],
    "score": 80,
    "similar_to": {
@@ -561,14 +560,14 @@
     "dofRHEwAAAAJ:_Qo2XoVZTnwC"
    ],
    "coauthor": null,
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-21",
    "in_press": false,
    "news_date": "2026-10-26",
    "is_new": false,
    "bullets": [
-    "Wave-flume tests of artificial salt marshes before an abrupt depth transition",
-    "Denser vegetation reduced excess kurtosis in intermediate water depth",
-    "Attenuation failed in shallow water; effective densities exceed natural marshes"
+    "Flume tests of artificial salt marshes on shoaling extreme waves",
+    "Denser vegetation cuts kurtosis, but effective densities exceed natural marshes",
+    "Natural marshes only partly mitigate rogue-wave statistics in shallow water"
    ]
   },
   {
