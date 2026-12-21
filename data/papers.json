@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T06:34:13Z",
+ "generated_at": "2026-12-21T06:40:26Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 120
+  "with_bullets": 118
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 297,
-   "checked": "2026-12-21T06:31:16Z"
+   "checked": "2026-12-21T06:37:25Z"
   },
   "arxiv": {
    "ok": true,
    "added": 389,
-   "checked": "2026-12-21T06:32:45Z"
+   "checked": "2026-12-21T06:38:45Z"
   },
   "crossref": {
    "ok": true,
    "added": 443,
-   "checked": "2026-12-21T06:34:02Z"
+   "checked": "2026-12-21T06:40:14Z"
   },
   "openalex": {
    "ok": true,
    "added": 296,
-   "checked": "2026-12-21T06:34:08Z"
+   "checked": "2026-12-21T06:40:21Z"
   },
   "citing": {
    "ok": true,
    "added": 35,
-   "checked": "2026-12-21T06:34:08Z"
+   "checked": "2026-12-21T06:40:21Z"
   }
  },
  "counts": {
   "candidates": 1460,
   "kept": 190,
   "citing": 50,
-  "new": 15
+  "new": 14
  },
  "papers": [
   {
@@ -3706,50 +3706,6 @@
    ]
   },
   {
-   "id": "b85c3a2d0ece",
-   "title": "Validation of Physics-Informed Neural Networks in a One-Dimensional Magnetohydrodynamic Inverse Problem",
-   "authors": [
-    "T. D. Sandnes",
-    "L. Chen",
-    "D. P. Cummins",
-    "C. Davies",
-    "J. Li",
-    "P. Livermore"
-   ],
-   "author_count": 6,
-   "venue": null,
-   "date": "2026-11-30",
-   "year": 2026,
-   "abstract": "Physics-informed neural networks (PINNs) provide a means of solving inverse problems by combining incomplete observations with governing equations to reconstruct the physical state of a system. We test this approach using a one-dimensional system of magnetohydrodynamic (MHD) Burgers'equations, in which counter-propagating Alfv\\'enic fluctuations, driven at one boundary and reflected at the other, interact through nonlinear coupling between the velocity and magnetic fields to produce a continually evolving state. Using magnetic field measurements at a single boundary as the only time-dependent observations, we find that a basic PINN formulation fails to recover the interior dynamics. However, both the velocity and magnetic fields can be accurately reconstructed throughout the domain using a combination of methodological improvements: the SOAP optimiser, a SIREN architecture, dynamic loss-term weighting, and residual-based attention. Each method contributes cumulatively to reconstruction accuracy, with the higher-order optimiser playing a key role. Reconstruction errors increase with the number of driving frequencies and are lowest near the observed boundary. To test reconstruction with fewer constraints, we omit the boundary-condition loss term on the magnetic field gradient, finding that independently trained PINNs consistently converge towards closely matching, low-loss soluti",
-   "url": "https://www.semanticscholar.org/paper/f829e78c7157a994d6fea183b1dd0430b30a805a",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2611.41340",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 61,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "physics-informed"
-   ],
-   "focus": "ai_only",
-   "cites": [],
-   "coauthor": "Jinxuan Li",
-   "first_seen": "2026-12-16",
-   "in_press": false,
-   "news_date": "2026-11-30",
-   "is_new": false,
-   "bullets": [
-    "PINNs tested on a one-dimensional magnetohydrodynamic inverse problem",
-    "Boundary magnetic-field data alone constrain the reconstructed interior state"
-   ]
-  },
-  {
    "id": "56eabdae9490",
    "title": "A novel uncertainty-weighted adaptive parallel active-learning Kriging for reliability assessment of monopile-supported offshore wind turbines",
    "authors": [
@@ -5213,47 +5169,6 @@
     "Energy budget derived for a Doppler-coupled wave-current model in vortex-force form",
     "Exact energy conservation holds, with a wave–current interaction energy term",
     "Decaying waves pass σ − k·s per unit action to unresolved motions"
-   ]
-  },
-  {
-   "id": "68b644249c9b",
-   "title": "A relaxation system approach in Physics-Informed Neural Networks for hyperbolic conservation laws",
-   "authors": [
-    "Jorge F. Urbán",
-    "J. Pons"
-   ],
-   "author_count": 2,
-   "venue": null,
-   "date": "2026-12-14",
-   "year": 2026,
-   "abstract": "We investigate how the choice of numerical dissipation affects the ability of physics-informed neural networks (PINNs) to resolve discontinuous solutions of hyperbolic conservation laws. We develop a unified framework based on relaxation systems in which auxiliary variables approximate either the full physical fluxes or selected stress components, establishing a connection between PINNs and classical approximate Riemann solvers. Local wave-speed estimates determine the relaxation parameters, while a spatially varying relaxation time concentrates dissipation in compressive regions. Within this framework, we also introduce a novel two-dimensional extension of the stress-relaxation system of Bouchut et al. for ideal magnetohydrodynamics. Benchmarks spanning classical and relativistic hydrodynamics and ideal magnetohydrodynamics demonstrate that the proposed methods capture complex wave patterns and sharply resolve shocks and contact discontinuities. The multidimensional tests further reveal the importance of the underlying structure of the relaxation system. In particular, selectively relaxing the pressure and magnetic stress contributions to the physical fluxes improves the resolution of contact discontinuities and vortical structures compared with full flux relaxation, while requiring fewer auxiliary variables. Overall, these results demonstrate that relaxation-based PINNs can a",
-   "url": "https://www.semanticscholar.org/paper/a981d0d66969dfcb48e45cdc81010248f14dbff3",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2612.22003",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 56,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "hydrodynamics",
-    "physics-informed"
-   ],
-   "focus": "domain_ai",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-16",
-   "in_press": false,
-   "news_date": "2026-12-14",
-   "is_new": true,
-   "bullets": [
-    "Relaxation-system PINNs control numerical dissipation for hyperbolic conservation laws",
-    "Spatially varying relaxation concentrates dissipation where solutions steepen into shocks"
    ]
   },
   {
@@ -7174,6 +7089,87 @@
    "first_seen": "2026-12-20",
    "in_press": false,
    "news_date": "2026-11-10",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "2cc8bc93225b",
+   "title": "Rapid prediction of transient surge and swab pressures in deepwater drilling using adaptive physics-informed neural networks",
+   "authors": [
+    "Chi Zhao",
+    "Feifei Zhang",
+    "Yuanyuan Ren",
+    "Junwei Chen",
+    "Wenqiang Lou",
+    "Jianbo Xiang"
+   ],
+   "author_count": 6,
+   "venue": "Ocean Engineering",
+   "date": "2026-11-11",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129250",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0029801826050845/pdf",
+   "doi": "10.1016/j.oceaneng.2026.129250",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "physics-informed"
+   ],
+   "focus": "ai_only",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-21",
+   "in_press": false,
+   "news_date": "2026-11-11",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "20a4867a7326",
+   "title": "Focusing of Nonlinear Wave Groups in the Modular Schamel Equation",
+   "authors": [
+    "M. Flamarion",
+    "E. Pelinovsky"
+   ],
+   "author_count": 2,
+   "venue": "JETP Letters : Journal of Experimental And Theoretical Physics Letters",
+   "date": "2026-12-03",
+   "year": 2026,
+   "abstract": "The Schamel equation, originally introduced in plasma physics, has been extensively studied in connection with solitary waves, their interactions, and soliton-gas dynamics. Recently, a generalized nonlinear Schrödinger equation with a square-root nonlinearity was derived to describe its weakly nonlinear wave packets. In this work, we investigate the competition between dispersive focusing of phase-modulated wave groups and modulational instability. An exact self-similar solution is obtained, and numerical simulations show that strong phase modulation produces higher extreme waves in a shorter time, whereas modulational instability dominates for weak modulation. The critical chirp length, which characterizes the spatial variation of the imposed phase, scales as the inverse fourth root of the wave amplitude, rather than its inverse in the cubic nonlinear Schrödinger equation. Consequently, modulational instability dominates down to much smaller amplitudes. After the first focusing event, the group breaks into interacting packets that continue to generate extreme waves without regular recurrence over the simulated interval.",
+   "url": "https://doi.org/10.1134/s0021364026609759",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1134/S0021364026609759.pdf",
+   "doi": "10.1134/s0021364026609759",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:0EnyYjriUFMC",
+    "title": "Experimental study on the interactions between wave groups in double-wave-group focusing",
+    "year": 2023
+   },
+   "matched": [
+    "extreme wave",
+    "nonlinear wave",
+    "wave group",
+    "modulational instability"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-21",
+   "in_press": false,
+   "news_date": "2026-12-03",
    "is_new": false,
    "bullets": null
   },
