@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T07:10:00Z",
+ "generated_at": "2026-12-21T07:10:00Z",
  "by": "Claude (agent pass)",
- "headline": "Horizon wave and tidal call open to March",
+ "headline": "Leverhulme fellowships open 1 January",
  "items": [
+  {"kind": "funding", "title": "Leverhulme Early Career Fellowships open 1 January", "text": "Trust deadline 18 February; ask your research office now for the faculty's internal deadline.", "url": "#funding/scheme-leverhulme-early-career-fellowships"},
   {"kind": "funding", "title": "Horizon wave and tidal call open until 31 March", "text": "One €43m Innovation Action; approach likely coordinators now with a one-page offer of your contribution.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
-  {"kind": "funding", "title": "RISEnergy: free time at European wave basins and flumes", "text": "Facility access plus travel for up to three months; next call expected spring 2027, about 2 in 3 funded.", "url": "#funding/scheme-risenergy-transnational-access"},
-  {"kind": "paper", "title": "Gap width sets failure risk for adjacent floating bodies", "text": "CFD with active-learning surrogates finds risk lowest at a gap-to-breadth ratio of 0.5 under 100-year seas.", "url": "https://doi.org/10.1061/ajrua6.rueng-2019"},
-  {"kind": "paper", "title": "Flow matching generates KdV soliton solutions", "text": "Energy-guided functional flow matching with neural operators beats diffusion baselines on soliton forecasting.", "url": "https://www.semanticscholar.org/paper/93a4329cf3960579bfb257b8920b81cfc9e1b5a4"}
+  {"kind": "paper", "title": "Directional spreading shapes where breaking energy goes", "text": "Birtman, Babanin and Young's 3D nonlinear simulations yield parameterisations for directional breaking and dissipation.", "url": "https://doi.org/10.1029/2026jc024688"},
+  {"kind": "paper", "title": "Crossing seas: modulational instability of short-crested waves", "text": "Abid, Kharif and Francius's coupled NLS matches Euler and Zakharov results at low steepness, diverging as steepness grows.", "url": "https://doi.org/10.48550/arxiv.2612.25003"}
  ]
 }

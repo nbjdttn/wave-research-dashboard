@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 97
+  "with_bullets": 120
  },
  "window_days": 120,
  "new_days": 10,
@@ -175,7 +175,10 @@
    "in_press": false,
    "news_date": "2026-11-13",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "OpenFOAM numerical tank simulates green water on fixed decks with overset grids",
+    "Velocity-inlet wave generation was more accurate; loads matched analytical solutions"
+   ]
   },
   {
    "id": "7daee1c75d6e",
@@ -320,7 +323,10 @@
    "in_press": false,
    "news_date": "2026-11-03",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "SWOT sea-surface height captured 12 wave fields from iceberg A-76A's break-up",
+    "Waves were linear, intermediate-to-deep water; steepness correlated with time since impact"
+   ]
   },
   {
    "id": "1eff80ef3462",
@@ -407,7 +413,10 @@
    "in_press": false,
    "news_date": "2026-10-29",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Kinetic-equation simulation of decaying capillary turbulence from anisotropic initial states",
+    "A factorised spectrum k^(-17/4)F(φ) forms during evolution"
+   ]
   },
   {
    "id": "a2392d2eb07e",
@@ -746,7 +755,10 @@
    "in_press": false,
    "news_date": "2026-12-04",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "REEF3D::NHFLOW simulates following and opposing wind on regular and JONSWAP waves",
+    "Following winds grow and opposing winds shrink waves, matching Miles–Plant theory"
+   ]
   },
   {
    "id": "29926548cb7d",
@@ -834,7 +846,10 @@
    "in_press": false,
    "news_date": "2026-12-01",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Fully nonlinear 3D simulations of directional breaking propagation and dissipation",
+    "Steepness and directional spreading both shape breaking direction; parameterisations proposed"
+   ]
   },
   {
    "id": "26d4807f44f5",
@@ -1248,7 +1263,10 @@
    "in_press": false,
    "news_date": "2026-12-02",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Neural corrections to Battjes–Janssen breaking tested against field data at three beaches",
+    "Gains over simple corrections were small; a depth-varying breaking index often did better"
+   ]
   },
   {
    "id": "735b8f0072f7",
@@ -1284,7 +1302,10 @@
    "in_press": false,
    "news_date": "2026-12-11",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "New kinetic-equation solver for capillary-wave turbulence on uniform wavevector grids",
+    "Collision integral computed directly on the resonance curve, handling anisotropic spectra"
+   ]
   },
   {
    "id": "bb4a35862e7d",
@@ -1792,7 +1813,10 @@
    "in_press": false,
    "news_date": "2026-12-10",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "WAVEWATCH III forced by ten CMIP6 models projects East Sea wave extremes to 2050",
+    "Extreme-event duration and intensity rise by about 10%, most off eastern Korea"
+   ]
   },
   {
    "id": "4eec30c04b93",
@@ -1833,7 +1857,10 @@
    "in_press": false,
    "news_date": "2026-12-15",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Coupled NLS analysis of modulational instability of short-crested waves from crossing seas",
+    "Agrees with Euler and Zakharov results at low steepness, diverging as steepness grows"
+   ]
   },
   {
    "id": "e704eba21b47",
@@ -2109,7 +2136,10 @@
    "in_press": false,
    "news_date": "2026-10-01",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Point-absorber buoy shape optimised in Aqwa and WEC-Sim for Albany, Western Australia",
+    "A truncated cone raised PTO force over fivefold; volume and mass mattered most"
+   ]
   },
   {
    "id": "1fdb771c3219",
@@ -2244,7 +2274,10 @@
    "in_press": false,
    "news_date": "2026-12-18",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "CFD planar-motion tests of SUBOFF manoeuvring derivatives in uniform flow and regular waves",
+    "Near wave frequency, the heave angular-acceleration derivative rose by up to 71%"
+   ]
   },
   {
    "id": "341d83809e18",
@@ -3103,7 +3136,10 @@
    "in_press": false,
    "news_date": "2026-11-10",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Coupled circulation–wave model of wave–current interaction during Hurricane Arthur",
+    "Langmuir turbulence deepened the cold wake by up to 0.5 °C"
+   ]
   },
   {
    "id": "1ae9b57e44fc",
@@ -3235,7 +3271,10 @@
    "in_press": false,
    "news_date": "2026-12-16",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "OpenFOAM heave forces on a spherical buoy validated against focused-wave flume tests",
+    "Inlet-signal calibration cut wave-elevation error from 6% to below 1.5%"
+   ]
   },
   {
    "id": "531ac497d85f",
@@ -3484,7 +3523,10 @@
    "in_press": false,
    "news_date": "2026-11-23",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Four wave-energy converter types compared for sheltering an eroding southern Indian coast",
+    "Omnidirectional absorbers keep their capture width in erosive monsoon seas"
+   ]
   },
   {
    "id": "eef2af1779fd",
@@ -3568,7 +3610,10 @@
    "in_press": false,
    "news_date": "2026-12-11",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Centrifuge tests of two-way cyclic lateral loading on a 6 m monopile in silty sand",
+    "Cyclic loading stiffened the pile 3–34%; API curves overpredicted soil resistance"
+   ]
   },
   {
    "id": "b9ce18f62b69",
@@ -3699,7 +3744,10 @@
    "in_press": false,
    "news_date": "2026-11-30",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "PINNs tested on a one-dimensional magnetohydrodynamic inverse problem",
+    "Boundary magnetic-field data alone constrain the reconstructed interior state"
+   ]
   },
   {
    "id": "56eabdae9490",
@@ -4317,7 +4365,10 @@
    "in_press": false,
    "news_date": "2026-12-13",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Three years of community validation of SWOT sea-surface height measurements",
+    "KaRIn error is at least twice below requirement at 20–100 km wavelengths"
+   ]
   },
   {
    "id": "866317ee4394",
@@ -5074,7 +5125,10 @@
    "in_press": false,
    "news_date": "2026-11-30",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Subharmonic stability of finite-depth Stokes waves computed up to near-limiting steepness",
+    "Case studies span dimensionless depths from 10 down to 0.5"
+   ]
   },
   {
    "id": "649fec1865d9",
@@ -5197,7 +5251,10 @@
    "in_press": false,
    "news_date": "2026-12-14",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Relaxation-system PINNs control numerical dissipation for hyperbolic conservation laws",
+    "Spatially varying relaxation concentrates dissipation where solutions steepen into shocks"
+   ]
   },
   {
    "id": "2b96493121bd",
@@ -5999,7 +6056,10 @@
    "in_press": false,
    "news_date": "2026-11-30",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Modulational instability of small-amplitude Wilton ripples in deep water analysed rigorously",
+    "Proves two disjoint instability regions on the positive branch"
+   ]
   },
   {
    "id": "e658bcc445da",
@@ -6042,7 +6102,10 @@
    "in_press": false,
    "news_date": "2026-12-14",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "VOF CFD of two independently moored floating bodies in tandem under waves",
+    "Upstream body shields the downstream one; its pitch rises 8%, mooring tension falls 8%"
+   ]
   },
   {
    "id": "db637b99ee1d",
@@ -6082,7 +6145,10 @@
    "in_press": false,
    "news_date": "2026-12-16",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Existence proof for time quasi-periodic 3D gravity water waves in finite depth",
+    "Solutions are global in time and approximate sums of Stokes waves"
+   ]
   },
   {
    "id": "39b2049d4a10",
@@ -7024,7 +7090,10 @@
    "in_press": false,
    "news_date": "2026-09-07",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Lagrangian analysis of how non-breaking waves alter scalar diffusion beneath them",
+    "Wave strain enhances net horizontal diffusion, a mechanism distinct from Stokes drift"
+   ]
   },
   {
    "id": "c891238fd4d3",
