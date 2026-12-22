@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 112
+  "with_bullets": 121
  },
  "window_days": 120,
  "new_days": 10,
@@ -619,7 +619,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Benjamin–Feir Index extended to sloping bottoms via the depth-modified NLS equation",
+    "New semi-empirical BFI adds a shoaling term to depth-modified nonlinear effects"
+   ]
   },
   {
    "id": "4d5cf687121a",
@@ -1220,7 +1223,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Triton-C, a C++ successor to WAVEWATCH III with MPI and SIMD parallelism",
+    "Runs four to six times faster than WW3 on global unstructured meshes"
+   ]
   },
   {
    "id": "ab4dd22d01aa",
@@ -1623,7 +1629,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "UNet++–ConvLSTM emulator of SWAN nearshore wave fields with offshore boundary spectra",
+    "Reproduced typhoon wave heights with r = 0.97, over 100 times faster"
+   ]
   },
   {
    "id": "ef54b65460b8",
@@ -1990,7 +1999,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Physics-informed DeepONet for nonlinear nearshore wave propagation, trained on potential-flow data",
+    "Fourier features and cross-connections markedly reduced prediction error"
+   ]
   },
   {
    "id": "e704eba21b47",
@@ -3406,7 +3418,10 @@
    "in_press": false,
    "news_date": "2026-11-15",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Boundary-element model of a U-shaped OWC with porous barrier over a stepped seabed",
+    "Shows an efficiency minimum near k₀h ≈ 3.6 and near-unity efficiency elsewhere"
+   ]
   },
   {
    "id": "c696196dcf9e",
@@ -3874,7 +3889,9 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "CFD of irregular waves interacting with a monopile in finite water depth"
+   ]
   },
   {
    "id": "b9ce18f62b69",
@@ -4492,7 +4509,10 @@
    "in_press": false,
    "news_date": "2026-12-15",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Chaos-theory analysis of young wind waves measured at 0.68–7.68 m fetch",
+    "Wave dynamics shift from stochastic to low-dimensional nonlinear behaviour with fetch"
+   ]
   },
   {
    "id": "1a8f458d17ed",
@@ -4830,7 +4850,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Fully nonlinear potential-flow simulations of irregular waves over a 1:50 slope",
+    "Captures beyond-second-order statistics offshore and mid-depth; departures appear near breaking"
+   ]
   },
   {
    "id": "867f983d23df",
@@ -4878,7 +4901,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Residual-distribution scheme for the wave action balance equation on unstructured grids",
+    "Consistent, positive and unconditionally stable, without spectral or directional limiters"
+   ]
   },
   {
    "id": "28d27e38102a",
