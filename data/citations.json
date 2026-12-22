@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-21T12:56:22Z",
+ "generated_at": "2026-12-22T06:54:01Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
-  "citing_papers": 302,
-  "links": 444,
+  "citing_papers": 304,
+  "links": 447,
   "self": 30,
-  "collaborator": 80,
+  "collaborator": 82,
   "independent": 192,
   "influential": 6,
-  "last_12_months": 138,
-  "countries": 47,
-  "institutions": 368,
-  "venues": 94,
-  "located": 281,
+  "last_12_months": 140,
+  "countries": 46,
+  "institutions": 365,
+  "venues": 96,
+  "located": 282,
   "papers_covered": 56,
   "papers_with_doi": 56,
   "scholar_citations": 655
@@ -260,7 +260,7 @@
   },
   {
    "month": "2026-01",
-   "count": 14
+   "count": 15
   },
   {
    "month": "2026-02",
@@ -304,7 +304,7 @@
   },
   {
    "month": "2026-12",
-   "count": 17
+   "count": 18
   }
  ],
  "by_year": [
@@ -353,7 +353,7 @@
   {
    "year": 2026,
    "self": 3,
-   "collaborator": 36,
+   "collaborator": 38,
    "independent": 101
   }
  ],
@@ -402,22 +402,22 @@
  "countries": [
   {
    "code": "CN",
-   "count": 160
+   "count": 161
   },
   {
    "code": "GB",
-   "count": 57
+   "count": 58
   },
   {
    "code": "FR",
    "count": 22
   },
   {
-   "code": "AU",
-   "count": 18
+   "code": "HK",
+   "count": 19
   },
   {
-   "code": "HK",
+   "code": "AU",
    "count": 18
   },
   {
@@ -475,20 +475,20 @@
    "count": 14
   },
   {
+   "name": "Ocean University of China",
+   "count": 13
+  },
+  {
    "name": "South China University of Technology",
    "count": 12
   },
   {
-   "name": "Ocean University of China",
-   "count": 12
-  },
-  {
    "name": "University of Oxford",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Hong Kong Polytechnic University",
-   "count": 10
+   "count": 11
   }
  ],
  "authors": [
@@ -498,14 +498,14 @@
    "collaborator": false
   },
   {
+   "name": "T. Adcock",
+   "count": 7,
+   "collaborator": true
+  },
+  {
    "name": "Hao Xu",
    "count": 6,
    "collaborator": false
-  },
-  {
-   "name": "T. Adcock",
-   "count": 6,
-   "collaborator": true
   },
   {
    "name": "Hao-Yu Ding",
@@ -605,6 +605,16 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
+   "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
+   "year": 2025,
+   "venue": "Applied Ocean Research",
+   "scholar": 12,
+   "found": 12,
+   "recent": 12,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
    "year": 2025,
@@ -625,22 +635,22 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
-   "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
-   "year": 2025,
-   "venue": "Applied Ocean Research",
-   "scholar": 12,
-   "found": 11,
-   "recent": 11,
-   "influential": 0
-  },
-  {
    "id": "dofRHEwAAAAJ:d1gkVwhDpl0C",
    "title": "Field measurement of nonlinear changes to large gravity wave groups",
    "year": 2019,
    "venue": "Journal of Fluid Mechanics",
    "scholar": 23,
    "found": 20,
+   "recent": 8,
+   "influential": 1
+  },
+  {
+   "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
+   "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
+   "year": 2024,
+   "venue": "Coastal Engineering",
+   "scholar": 22,
+   "found": 17,
    "recent": 8,
    "influential": 1
   },
@@ -673,16 +683,6 @@
    "found": 25,
    "recent": 7,
    "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
-   "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
-   "year": 2024,
-   "venue": "Coastal Engineering",
-   "scholar": 22,
-   "found": 16,
-   "recent": 7,
-   "influential": 1
   },
   {
    "id": "dofRHEwAAAAJ:9ZlFYXVOiuMC",
@@ -775,6 +775,16 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:hMod-77fHWUC",
+   "title": "Machine learning approximations for fast and accurate prediction of nonlinear four‐wave interactions in spectral wave models",
+   "year": 2026,
+   "venue": "JGR: Machine Learning and Computation",
+   "scholar": 4,
+   "found": 4,
+   "recent": 4,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:UebtZRa9Y70C",
    "title": "Quantitative prediction of the freak wave occurrence probability in co-propagating mixed waves",
    "year": 2023,
@@ -791,16 +801,6 @@
    "venue": "Applied Ocean Research",
    "scholar": 10,
    "found": 7,
-   "recent": 3,
-   "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:hMod-77fHWUC",
-   "title": "Machine learning approximations for fast and accurate prediction of nonlinear four‐wave interactions in spectral wave models",
-   "year": 2026,
-   "venue": "JGR: Machine Learning and Computation",
-   "scholar": 4,
-   "found": 3,
    "recent": 3,
    "influential": 0
   },
@@ -1041,6 +1041,23 @@
    ]
   },
   {
+   "title": "On modeling the scattering of highly nonlinear transient water waves due to surface-piercing cylinder, Part I: Formulations and verifications",
+   "venue": "Engineering Analysis With Boundary Elements",
+   "date": "2027-02-01",
+   "url": "https://doi.org/10.1016/j.enganabound.2026.107269",
+   "kind": "collaborator",
+   "authors": [
+    "Qian-Yue Chen",
+    "Jing-Hua Wang",
+    "Dai-Meng Shang"
+   ],
+   "n_authors": 4,
+   "cites": [
+    "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
+    "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation"
+   ]
+  },
+  {
    "title": "Model-free online optimization of power de-rating for two-turbine wake mitigation",
    "venue": "Renewable Energy",
    "date": "2027-02-01",
@@ -1086,22 +1103,6 @@
    "n_authors": 6,
    "cites": [
     "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions"
-   ]
-  },
-  {
-   "title": "Regional Validation of the Surface Water and Ocean Topography Mission from a Global Community",
-   "venue": null,
-   "date": "2026-12-13",
-   "url": "https://www.semanticscholar.org/paper/37eb1aa6fa2689fa125e378671259360cf8ad1f5",
-   "kind": "independent",
-   "authors": [
-    "Jin-Bo Wang",
-    "A. Pascual",
-    "M. Saraceno"
-   ],
-   "n_authors": 86,
-   "cites": [
-    "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis"
    ]
   }
  ]
