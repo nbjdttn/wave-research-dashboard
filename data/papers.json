@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T06:58:37Z",
+ "generated_at": "2026-12-22T12:45:09Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 121
+  "with_bullets": 120
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-22T06:54:04Z"
+   "checked": "2026-12-22T12:40:07Z"
   },
   "arxiv": {
    "ok": true,
    "added": 390,
-   "checked": "2026-12-22T06:55:32Z"
+   "checked": "2026-12-22T12:41:39Z"
   },
   "crossref": {
    "ok": true,
-   "added": 449,
-   "checked": "2026-12-22T06:58:26Z"
+   "added": 451,
+   "checked": "2026-12-22T12:44:50Z"
   },
   "openalex": {
    "ok": true,
-   "added": 291,
-   "checked": "2026-12-22T06:58:29Z"
+   "added": 290,
+   "checked": "2026-12-22T12:45:01Z"
   },
   "citing": {
    "ok": true,
    "added": 35,
-   "checked": "2026-12-22T06:58:29Z"
+   "checked": "2026-12-22T12:45:01Z"
   }
  },
  "counts": {
-  "candidates": 1463,
+  "candidates": 1464,
   "kept": 191,
   "citing": 51,
-  "new": 20
+  "new": 21
  },
  "papers": [
   {
@@ -935,6 +935,48 @@
     "Derived two-way coupled wave–mean flow model including wave-wave interactions",
     "Inviscid model conserves wave action, energy and momentum exactly"
    ]
+  },
+  {
+   "id": "25932e301498",
+   "title": "ASSESSING LONG-TERM TRENDS IN NEARSHORE WAVES USING HINDCAST DATA AND MACHINE LEARNING",
+   "authors": [
+    "Navid Tahvildari",
+    "Ali Shahabi"
+   ],
+   "author_count": 2,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "Understanding long-term trends in nearshore wave conditions is essential for resilient engineering design in the coastal zone. Continuous long-term data is available from buoys that are sparse and deployed in offshore waters. Thus, the buoy data, when and where available, primarily represents storms, not nearshore wave climate which stems from nonlinear wave interaction that are strong in shallow waters, wave transformation and breaking in interaction with local bathymetry. Several prior studies have used buoys data and hindcast wave data in deep waters to study trends in the wave climate in the U.S. Yet, the long-term trend in wave climatology in shallow U.S. waters remains much less explored. This study investigates wave climate trends using multi-decadal hindcast datasets such as the Department of Energy and the U.S. Army Corps of Engineers' Wave Information System (WIS) archives. First, hindcast data will be compared with wave buoy data to ensure fidelity of the dataset in deep water conditions. Second, long-term trends in wave characteristics (significant wave height, peak frequency, wave direction) are quantified using machine learning techniques, including Random Forest, Long Short-Term Memory (LSTM) networks. These models capture nonlinear dependencies and attributions among wave characteristics and climate parameters. Third, uncertainty in the detected trends and proba",
+   "url": "https://doi.org/10.9753/icce.v39.waves.84",
+   "pdf_url": "https://doi.org/10.9753/icce.v39.waves.84",
+   "doi": "10.9753/icce.v39.waves.84",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 75,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
+    "title": "Discovering equations that govern wave breaking evolution using scientific machine learning",
+    "year": 2024
+   },
+   "matched": [
+    "nonlinear wave interaction",
+    "nonlinear wave",
+    "water wave",
+    "wave height",
+    "deep water",
+    "wave climate"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-22",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": true,
+   "bullets": null
   },
   {
    "id": "79eff9a90b80",
@@ -1972,11 +2014,12 @@
    "year": 2026,
    "abstract": "To overcome mesh dependency and numerical instability in conventional nearshore wave models, this study proposes Wave2D-DeepONet, a Physics-Informed Neural Network (PINN) built upon the DeepONet. The model outputs are the free-surface elevation \\eta(x,\\ t) and velocity potential \\phi(x,\\ z,\\ t) in the domain. The inputs are integrated in two subnetworks: (1) the Branch Net for the free-surface elevation time series inputs at the model boundary \\eta(x_0,\\ t), and (2) the Trunk Net processes the spatio-temporal coordinates (x,\\ z,\\ t) of the outputs. Owing to the automatic differentiation of neural networks, all required spatial and temporal derivatives can be obtained directly, which facilitates the incorporation of physical constraints. These constraints of nonlinear water wave include Laplace's equation together with the kinematic, dynamic, and bottom boundary conditions, and they are enforced during the learning process. The training and testing datasets are generated using the Boundary Element Method within a Fully Nonlinear Potential Flow model. To further enhance representational capacity, Fourier Feature Encoding and Cross-Connection modules are incorporated into the architecture. As a result, Wave2D-DeepONet accurately reproduces the propagation of a single periodic wave. Moreover, the incorporation of Fourier Feature Encoding and Cross-Connection reduce significantly th",
    "url": "https://doi.org/10.9753/icce.v39.waves.27",
-   "pdf_url": null,
+   "pdf_url": "https://doi.org/10.9753/icce.v39.waves.27",
    "doi": "10.9753/icce.v39.waves.27",
    "arxiv": null,
    "sources": [
-    "Crossref"
+    "Crossref",
+    "OpenAlex"
    ],
    "score": 69,
    "similar_to": {
@@ -4082,7 +4125,7 @@
    "authors": [
     "Yaouba Amadou",
     "Mora Joseph",
-    "Douvagaï Douvagaï",
+    "Douvagaï",
     "Abikoa Brigitte",
     "Mustafa İnç",
     "Siti S. Abas",
@@ -4823,11 +4866,12 @@
    "year": 2026,
    "abstract": "This study presents a detailed numerical investigation into the spatial evolution of wave statistics for strongly nonlinear surface waves propagating over a sloping seabed. The work aims to improve the understanding of how non-Gaussian wave behavior evolves from deep to shallow water, including the breaking region--an area still lacking a universally applicable statistical model. Using the fully nonlinear potential flow (FNPF) solver Whispers3D, the authors simulate laboratory experiments conducted at Imperial College London (London, UK). These experiments, originally reported by Bellos et al. (2024), involved irregular waves with varying nonlinearities propagating over a 1:50 planar slope. The simulations implement JONSWAP spectra with peak enhancement factor gamma = 2.5 and explore several sea states with increasing wave steepness. To ensure statistical convergence, each simulation includes 20 random phase realizations, providing robust datasets for statistical analysis. Probabilities of exceedance up to Q = 0.0001 can be determined, thus obtaining information on extreme wave statistics. The model effectively reproduces the observed wave fields and captures the complex interactions of shoaling, refraction, and depth-induced breaking. Results show that nonlinear effects beyond second order are accurately represented offshore and in mid-depth regions. However, discrepancies ari",
    "url": "https://doi.org/10.9753/icce.v39.waves.63",
-   "pdf_url": null,
+   "pdf_url": "https://doi.org/10.9753/icce.v39.waves.63",
    "doi": "10.9753/icce.v39.waves.63",
    "arxiv": null,
    "sources": [
-    "Crossref"
+    "Crossref",
+    "OpenAlex"
    ],
    "score": 58,
    "similar_to": {
@@ -7159,49 +7203,6 @@
    "bullets": [
     "Lagrangian analysis of how non-breaking waves alter scalar diffusion beneath them",
     "Wave strain enhances net horizontal diffusion, a mechanism distinct from Stokes drift"
-   ]
-  },
-  {
-   "id": "c891238fd4d3",
-   "title": "Heaving wave energy converter–partial wave-absorbing caisson breakwater system: Frequency-dependent partitioning of incident wave energy",
-   "authors": [
-    "Yuhan Wang",
-    "Adrian Wing-Keung Law"
-   ],
-   "author_count": 2,
-   "venue": "Physics of Fluids",
-   "date": "2026-11-01",
-   "year": 2026,
-   "abstract": "The coupled hydrodynamics of an integrated system comprising a heaving wave energy converter (WEC) and a partial wave-absorbing caisson breakwater (PWCB) is systematically investigated from the perspective of incident wave-energy partitioning. A three-dimensional linear potential-flow model is developed to evaluate wave energy capture, wave reflection, perforated-wall dissipation, and wave loads acting on the WEC. Numerical convergence and wave-energy conservation are verified, and the model is further assessed through comparison with published limiting-case results. Subsequently, the proposed concept is compared with several related PWCB configurations, followed by a parametric study on the perforated curtain wall, WEC arrangement, and caisson geometry. The results show that the integrated system is governed by a frequency-dependent partition of incident wave energy among wave energy capture, wave reflection, and perforated-wall dissipation. At low frequencies, where perforated-wall dissipation remains weak, capture-reflection competition dominates, whereas dissipation becomes increasingly important at higher frequencies, leading to transitions among different energy-partition regimes. Chamber-induced wave concentration strengthens the hydrodynamic excitation of the WEC near the low-frequency capture peak, while the perforated curtain wall provides an additional dissipation pa",
-   "url": "https://doi.org/10.1063/5.0357294",
-   "pdf_url": null,
-   "doi": "10.1063/5.0357294",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 52,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave load",
-    "wave energy",
-    "hydrodynamics",
-    "wave field"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-18",
-   "in_press": false,
-   "news_date": "2026-11-01",
-   "is_new": false,
-   "bullets": [
-    "Modelled heaving WEC integrated with perforated caisson breakwater using potential flow",
-    "Energy partition shifts from capture-reflection competition to dissipation at higher frequencies"
    ]
   },
   {
