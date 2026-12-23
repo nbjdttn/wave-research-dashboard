@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T07:20:00Z",
+ "generated_at": "2026-12-23T07:10:00Z",
  "by": "Claude (agent pass)",
  "headline": "Leverhulme fellowships open 1 January",
  "items": [
   {"kind": "funding", "title": "Leverhulme Early Career Fellowships open 1 January", "text": "Trust deadline 18 February; ask your research office now for the faculty's internal deadline.", "url": "#funding/scheme-leverhulme-early-career-fellowships"},
-  {"kind": "funding", "title": "Horizon wave and tidal call open until 31 March", "text": "One €43m Innovation Action; approach likely coordinators now with a one-page offer of your contribution.", "url": "#funding/eu-HORIZON-CL5-2027-02-D3-09"},
-  {"kind": "paper", "title": "Benjamin–Feir Index extended to sloping bottoms", "text": "Lyu and Mori add a shoaling term to a depth-modified BFI for freak-wave probability over changing topography.", "url": "https://doi.org/10.9753/icce.v39.waves.76"},
-  {"kind": "paper", "title": "Triton-C: a C++ successor to WAVEWATCH III", "text": "Honegger, Abdolali and Roland report four to six times WW3's speed on global unstructured meshes.", "url": "https://doi.org/10.9753/icce.v39.waves.72"}
+  {"kind": "funding", "title": "Royal Society International Exchanges open 14 January", "text": "Closes 11 March; up to £3,000 for a visit of up to three months, decisions by 30 June.", "url": "#funding/scheme-royal-society-international-exchanges"},
+  {"kind": "paper", "title": "Kalman-filter wave reconstruction from four probes", "text": "ten Hacken, Mohaghegh and Alam pair an ensemble Kalman filter with corrected dispersion, cutting steep-sea error by up to 32%.", "url": "https://www.semanticscholar.org/paper/9fc9b75d15b973a3cef87f962ecd536bf69e0447"},
+  {"kind": "paper", "title": "Oblique solitary waves running along sloped banks", "text": "Chen, Heller and Briganti's SWASH runs find reflection changes around a 15° sidewall slope.", "url": "https://doi.org/10.1016/j.joes.2026.100814"}
  ]
 }

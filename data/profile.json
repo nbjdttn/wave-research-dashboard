@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T06:52:31Z",
- "checked_at": "2026-12-23T06:52:31Z",
+ "generated_at": "2026-12-23T07:00:49Z",
+ "checked_at": "2026-12-23T07:00:49Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -62,8 +62,8 @@
   "open_access": 49,
   "with_doi": 56,
   "source": "Google Scholar",
-  "as_of": "2026-12-22",
-  "scholar_live": false,
+  "as_of": "2026-12-23",
+  "scholar_live": true,
   "openalex": {
    "works_count": 84,
    "cited_by_count": 627,
@@ -148,7 +148,7 @@
     "count": 294
    }
   ],
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "interests": [
    "Ocean Engineering",
    "Rogue wave",
@@ -677,14 +677,14 @@
    "last_year": 2025
   },
   {
-   "name": "Merten Stender",
+   "name": "M. Stender",
    "count": 1,
    "citations": 42,
    "first_year": 2025,
    "last_year": 2025
   },
   {
-   "name": "Norbert Hoffmann",
+   "name": "Norbert P. Hoffmann",
    "count": 1,
    "citations": 42,
    "first_year": 2025,
@@ -836,7 +836,7 @@
  "countries": [
   {
    "code": "GB",
-   "count": 53
+   "count": 54
   },
   {
    "code": "CN",
@@ -848,7 +848,7 @@
   },
   {
    "code": "DK",
-   "count": 6
+   "count": 7
   },
   {
    "code": "NL",
@@ -886,11 +886,11 @@
  "institutions": [
   {
    "name": "University of Oxford",
-   "count": 50
+   "count": 51
   },
   {
    "name": "University of Manchester",
-   "count": 17
+   "count": 18
   },
   {
    "name": "The University of Western Australia",
@@ -905,15 +905,15 @@
    "count": 7
   },
   {
+   "name": "Technical University of Denmark",
+   "count": 7
+  },
+  {
    "name": "South China University of Technology",
    "count": 6
   },
   {
    "name": "Delft University of Technology",
-   "count": 6
-  },
-  {
-   "name": "Technical University of Denmark",
    "count": 6
   },
   {
@@ -961,7 +961,7 @@
    "count": 2
   },
   {
-   "name": "University of Bergen",
+   "name": "University of Edinburgh",
    "count": 2
   }
  ],
@@ -972,10 +972,10 @@
    "authors": [
     "Lucas Gerken Starepravo",
     "Georgios Fourtakas",
-    "Steven Lind",
-    "Ajay B. Harish",
+    "Steven J. Lind",
+    "Ajay Bangalore Harish",
     "Tianning Tang",
-    "J.R.C. King"
+    "Jack R.C. King"
    ],
    "authors_truncated": false,
    "me_index": 4,
@@ -1232,7 +1232,7 @@
     "Jialun Chen",
     "Thomas A. A. Adcock",
     "Ronald Clark",
-    "Q. L. Liu",
+    "Qingxiang Liu",
     "Tianning Tang"
    ],
    "authors_truncated": false,
@@ -1375,13 +1375,13 @@
    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
    "authors": [
     "Svenja Ehlers",
-    "Norbert Hoffmann",
+    "Norbert P. Hoffmann",
     "Tianning Tang",
     "Adrian H. Callaghan",
     "Rui Cao",
     "Enrique M. Padilla",
     "Yuxin Fang",
-    "Merten Stender"
+    "M. Stender"
    ],
    "authors_truncated": false,
    "me_index": 2,
@@ -1490,7 +1490,7 @@
    "url": "https://doi.org/10.1016/j.oceaneng.2025.120510",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:_Qo2XoVZTnwC",
    "oa_url": "https://doi.org/10.1016/j.oceaneng.2025.120510",
-   "abstract": "This paper investigates the influence of non-linear wave loads on the response and design of a monopile supported DTU 10 MW offshore wind turbine during extreme conditions. Morison’s equation with linear wave theory is compared to an experimental based Stokes-type approach and the Rainey force model, both currently considered state-of-the-art. These comparisons show that models incorporating non-linearity significantly impact structural response due to higher harmonic loading coinciding with natural periods. The Stokes-type model method is shown to predict the largest loading and response. These models are compared to the widely used constrained wave approach, showing that significant differences are predicted for steel and geotechnical design checks. This suggests that the industry standard approach may be inappropriate for the design of monopile structures against extreme wave loads. • Dynamic response of a monopile supported offshore wind turbine is analysed. • State-of-the-art non-linear wave load models are considered. • Consisting of a Stokes-type experimental approach and Rainey analytical method. • Comparisons are made with widely used linear models and current industry practice. • Significant differences are predicted in terms of extreme loading and response.",
+   "abstract": "This paper investigates the influence of non-linear wave loads on the response and design of a monopile supported DTU 10 MW offshore wind turbine during extreme conditions. Morison’s equation with linear wave theory is compared to an experimental based Stokes-type approach and the Rainey force model, both currently considered state-of-the-art. These comparisons show that models incorporating non-linearity significantly impact structural response due to higher harmonic loading coinciding with natural periods. The Stokes-type model method is shown to predict the largest loading and response. These models are compared to the widely used constrained wave approach, showing that significant differences are predicted for steel and geotechnical design checks. This suggests that the industry standard approach may be inappropriate for the design of monopile structures against extreme wave loads.",
    "institutions": [
     "University of Oxford"
    ],
@@ -1682,7 +1682,7 @@
    "url": "https://doi.org/10.1016/j.apor.2025.104790",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:YFjsv_pBGBYC",
    "oa_url": "https://doi.org/10.1016/j.apor.2025.104790",
-   "abstract": "This study investigates nonlinear wave loading on monopile-like offshore structures subjected to steep, intermediate-depth focused wave groups—conditions representative of offshore wind turbine environments. Physical model tests in a wave flume were conducted to isolate and analyse first- and higher-order force components via decomposition techniques, made possible by repeating tests at different initial phase angles. A Stokes-type fitting of nonlinear force harmonics based on the linear component is improved by generalising the analytical formulation to arbitrary order. The new formulation is now limited only by the separability of individual harmonics used in the fitting. The Stokes approach effectively captures key harmonic features, preserving phase information more robustly than the nonlinear Transformed-FNV (T-FNV) force model, particularly at higher wave steepnesses. Nonetheless, the T-FNV model captures the fundamental force behaviour. To assess structural response under complex nonlinear loading, a simplified damped oscillator model is used. Dynamic response analysis reveals that the secondary load cycle contributes negligibly to the overall response in adequately damped structures. In contrast, slam loads impart sharp impulses to the system. Although damping mechanisms effectively dissipate this energy at the system’s first eigenfrequency and lower modes, reduced damping efficiency at very high frequencies allows a small residual response to emerge. These findings support the use of computationally efficient nonlinear modelling approaches in wind turbine foundations and structural design, affirming that secondary nonlinearities and impulsive effects can be safely neglected for inertia-dominated loading and compact monopile geometries, with adequate damping, without compromising response accuracy. • Nonlinear wave loads have the potential to excite resonance in offshore wind turbines. • Stokes-type fitting accurately reconstructs highly nonlinear wave loading • The nonlinear T-FNV model performs well at moderate wave steepness. • Secondary load cycles and slam loads have negligible influence on structural response.",
+   "abstract": "This study investigates nonlinear wave loading on monopile-like offshore structures subjected to steep, intermediate-depth focused wave groups—conditions representative of offshore wind turbine environments. Physical model tests in a wave flume were conducted to isolate and analyse first- and higher-order force components via decomposition techniques, made possible by repeating tests at different initial phase angles. A Stokes-type fitting of nonlinear force harmonics based on the linear component is improved by generalising the analytical formulation to arbitrary order. The new formulation is now limited only by the separability of individual harmonics used in the fitting. The Stokes approach effectively captures key harmonic features, preserving phase information more robustly than the nonlinear Transformed-FNV (T-FNV) force model, particularly at higher wave steepnesses. Nonetheless, the T-FNV model captures the fundamental force behaviour. To assess structural response under complex nonlinear loading, a simplified damped oscillator model is used. Dynamic response analysis reveals that the secondary load cycle contributes negligibly to the overall response in adequately damped structures. In contrast, slam loads impart sharp impulses to the system. Although damping mechanisms effectively dissipate this energy at the system’s first eigenfrequency and lower modes, reduced damping efficiency at very high frequencies allows a small residual response to emerge. These findings support the use of computationally efficient nonlinear modelling approaches in wind turbine foundations and structural design, affirming that secondary nonlinearities and impulsive effects can be safely neglected for inertia-dominated loading and compact monopile geometries, with adequate damping, without compromising response accuracy.",
    "institutions": [
     "The University of Western Australia",
     "University of Bath",
@@ -1853,12 +1853,16 @@
     "Lanzhou University of Technology",
     "Shanghai Jiao Tong University",
     "Southern University of Science and Technology",
+    "Technical University of Denmark",
     "The University of Melbourne",
+    "University of Edinburgh",
+    "University of Manchester",
     "University of Oxford"
    ],
    "countries": [
     "AU",
     "CN",
+    "DK",
     "GB"
    ],
    "type": "journal",
@@ -2329,7 +2333,7 @@
    "doi": "10.1063/5.0190701",
    "url": "https://doi.org/10.1063/5.0190701",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:9ZlFYXVOiuMC",
-   "oa_url": "https://pubs.aip.org/aip/pof/article-pdf/doi/10.1063/5.0190701/19719610/037125_1_5.0190701.pdf",
+   "oa_url": "https://ora.ox.ac.uk/objects/uuid:72f8e4c1-2973-4164-84c2-5f92fabf1899/files/s2v23vw21m",
    "abstract": "Current is considered to be a crucial environmental factor in producing extreme waves. The study of nonlinear characteristics in wave–current interactions has been explored, but the role of currents in the more complex interaction processes of double-wave-group focusing is not yet known. Based on our previous research about the nonlinear interactions between wave groups, the impact of uniform current on nonlinear characteristics of double-wave-group focusing is to be investigated in this paper. A fully nonlinear numerical model using the high-order spectral method is developed to simulate various currents interacting with focused bimodal waves. Three ranges of variation exist: strongly opposing current, weakly opposing current, and following current. Unlike the conclusion in the unimodal waves, the asymmetries of the wave crest and that of the wave envelope influenced by currents are not synchronous, which is explained by the changes in the asymmetry of the secondary crests received energy from the currents, in addition to those of the magnitude of the maximum crest and the adjacent secondary crests. When opposing currents enhance to a certain level, a dynamic equilibrium between the energy of waves and currents would be achieved, in which the proportion of the linear components to their own is almost equivalent to that in the non-current state, revealing that the majority of nonlinearity generated by wave–current interaction is blocked at that time. These findings can promote an understanding of nonlinear characteristics due to wave–current interactions.",
    "institutions": [
     "South China University of Technology",
@@ -2498,11 +2502,12 @@
    "doi": "10.1063/5.0201617",
    "url": "https://doi.org/10.1063/5.0201617",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:L8Ckcad2t8MC",
-   "oa_url": "https://pubs.aip.org/aip/pof/article-pdf/doi/10.1063/5.0201617/19889836/047132_1_5.0201617.pdf",
+   "oa_url": "https://research.manchester.ac.uk/en/publications/6c706904-6dc6-4d78-b9d3-e05481873a44",
    "abstract": "The linear superposition of the individual wave groups underestimates the bimodal waves, as it overlooks the interactions between these wave groups, which is thought to be connected to the generation of extreme waves. Continuing our previous work [Zhou et al., “Experimental study on the interactions between wave groups in double-wave-group focusing,” Phys. Fluids 35(3), 037118 (2023)], the energy transfer in the spatial evolution of double-wave-group focusing is highlighted based on a fully nonlinear numerical wave tank with the high-order spectral method. The findings reveal that a sea state with a narrower intermodal distance or an uneven distribution of the bimodal spectrum tends to induce larger waves. The third-order nonlinear interaction is primarily triggered by the transient wave focusing, as opposed to a prolonged evolution like the behavior of even-order components. The configurations of the sea state exert varying impacts on the evolution of harmonical energy, with the most potent nonlinearity observed away from the actual focused position, the nonlinear energy amplified relative to the initial state, and the energy redistributed after wave focus. The study also uncovers that during the wave focus and defocus process, waves experience an irreversible energy exchange, with frequencies shifting from higher to lower, likely due to second-order harmonics. These discoveries broaden our comprehension of the nonlinear characteristics inherent in the interaction between the swell and wind-sea waves.",
    "institutions": [
     "Hong Kong Polytechnic University",
     "South China University of Technology",
+    "State Key Laboratory of Subtropical Building Science",
     "University of Oxford"
    ],
    "countries": [
@@ -3062,7 +3067,7 @@
    "doi": "10.1103/physrevfluids.8.054803",
    "url": "https://doi.org/10.1103/physrevfluids.8.054803",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:8k81kl-MbHgC",
-   "oa_url": "http://link.aps.org/pdf/10.1103/PhysRevFluids.8.054803",
+   "oa_url": "https://link.aps.org/pdf/10.1103/PhysRevFluids.8.054803",
    "abstract": "The paper compares four existing wave breaking models applied in the modified non-linear Schquotodinger equation and examines their potential extension to waves with a continuous spectrum. The authors propose a modification to the breaking model by Kato and Oikawa (1995) in order to model breaking in focused wave groups. The modified model also predicts breaking in perturbed plane waves well.",
    "institutions": [
     "Delft University of Technology",
@@ -3679,9 +3684,13 @@
    "url": "https://doi.org/10.1115/1.0000763v",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:qjMakFHDy7sC",
    "oa_url": null,
-   "abstract": null,
-   "institutions": [],
-   "countries": [],
+   "abstract": "Versions of the non-linear Schr\\\\\"{o}dinger equation are frequently used for modelling the non-linear propagation of water waves. In this paper, we compare two models against the results of fully non-linear numerical simulations in terms of deterministic wave groups and the waves statistics of random irregular waves. We consider uni-directional versions of the non-linear Schr\\\\\"{o}dinger equation of Dysthe et al. with the hybrid model of Trulsen et al. The model of Trulsen et al. is shown to have clear advantages in all situations considered including modelling wave crest statistics for highly non-linear cases. The model of Trulsen et al. can capture the envelope shape at the non-linear focus up to wave steepness of \\$A\\_{max}k_0=0.18\\$, whereas the Dysthe et al. model tends to underestimate the envelope peak. The model of Trulsen et al. can also capture the spectral evolution precisely when compared with the fully nonlinear solver. However, for very broad bandwidths this model does start to break down, presumably due to the inherent limitation of the envelope representation of water waves. This, in turn, leads to a small, non-physical, leakage of energy in non-linear simulations, although, this leakage is much smaller than for the version with approximated 5th order linear dispersion relationship.",
+   "institutions": [
+    "University of Oxford"
+   ],
+   "countries": [
+    "GB"
+   ],
    "type": "conference",
    "themes": [
     "physics"
@@ -4173,35 +4182,35 @@
    "h_index": 16,
    "i10_index": 29,
    "outputs": 77,
-   "scholar": false,
+   "scholar": true,
    "oa_citations": 627,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
-   "ok": false,
-   "checked": "2026-12-23T06:52:31Z",
-   "note": "scholar.google.com: HTTP 403 for https://scholar.google.com/citations",
-   "last_success": "2026-12-22T07:02:13Z"
+   "ok": true,
+   "checked": "2026-12-23T07:00:49Z",
+   "note": "78 items",
+   "last_success": "2026-12-23T07:00:49Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2026-12-23T06:52:31Z",
+   "checked": "2026-12-23T07:00:49Z",
    "note": "46 works",
-   "last_success": "2026-12-23T06:52:31Z"
+   "last_success": "2026-12-23T07:00:49Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2026-12-23T06:52:31Z",
+   "checked": "2026-12-23T07:00:49Z",
    "note": "",
-   "last_success": "2026-12-23T06:52:31Z"
+   "last_success": "2026-12-23T07:00:49Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2026-12-23T06:52:31Z",
+   "checked": "2026-12-23T07:00:49Z",
    "note": "57 records cached",
-   "last_success": "2026-12-23T06:52:31Z"
+   "last_success": "2026-12-23T07:00:49Z"
   }
  }
 }

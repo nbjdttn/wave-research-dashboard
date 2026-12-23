@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 119
+  "with_bullets": 122
  },
  "window_days": 120,
  "new_days": 10,
@@ -556,7 +556,10 @@
    "in_press": false,
    "news_date": "2026-11-28",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Ensemble Kalman filter with corrected linear dispersion reconstructs waves from sparse probes",
+    "Dispersion correction cut high-steepness reconstruction error by 26–32%"
+   ]
   },
   {
    "id": "a731fab11f2f",
@@ -1020,7 +1023,9 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Multi-decadal US nearshore wave trends assessed from WIS hindcasts checked against buoys"
+   ]
   },
   {
    "id": "79eff9a90b80",
@@ -6021,7 +6026,10 @@
    "in_press": false,
    "news_date": "2026-12-01",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "SWASH simulations of oblique solitary waves running along sloped sidewalls",
+    "Reflection behaviour changes around a critical sidewall slope of about 15°"
+   ]
   },
   {
    "id": "0cbc3355759e",
