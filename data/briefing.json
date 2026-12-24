@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T07:10:00Z",
+ "generated_at": "2026-12-24T07:10:00Z",
  "by": "Claude (agent pass)",
  "headline": "Leverhulme fellowships open 1 January",
  "items": [
-  {"kind": "funding", "title": "Leverhulme Early Career Fellowships open 1 January", "text": "Trust deadline 18 February; ask your research office now for the faculty's internal deadline.", "url": "#funding/scheme-leverhulme-early-career-fellowships"},
+  {"kind": "funding", "title": "Leverhulme Early Career Fellowships open 1 January", "text": "Trust deadline 18 February; ask your research office for the faculty's internal deadline.", "url": "#funding/scheme-leverhulme-early-career-fellowships"},
   {"kind": "funding", "title": "Royal Society International Exchanges open 14 January", "text": "Closes 11 March; up to £3,000 for a visit of up to three months, decisions by 30 June.", "url": "#funding/scheme-royal-society-international-exchanges"},
-  {"kind": "paper", "title": "Kalman-filter wave reconstruction from four probes", "text": "ten Hacken, Mohaghegh and Alam pair an ensemble Kalman filter with corrected dispersion, cutting steep-sea error by up to 32%.", "url": "https://www.semanticscholar.org/paper/9fc9b75d15b973a3cef87f962ecd536bf69e0447"},
-  {"kind": "paper", "title": "Oblique solitary waves running along sloped banks", "text": "Chen, Heller and Briganti's SWASH runs find reflection changes around a 15° sidewall slope.", "url": "https://doi.org/10.1016/j.joes.2026.100814"}
+  {"kind": "paper", "title": "A breather for the Dysthe equation", "text": "Andrade constructs it without integrability; Dysthe's instability edge sits far closer to Euler simulations than NLS's.", "url": "https://doi.org/10.66977/xsci.2611.004q"},
+  {"kind": "paper", "title": "Difference-frequency waves drive large floating-platform pitch", "text": "1:70 tank tests show second-order forcing exciting pitch near a 24 s natural period in 100-year seas.", "url": "https://doi.org/10.26748/ksoe.2026.073"}
  ]
 }

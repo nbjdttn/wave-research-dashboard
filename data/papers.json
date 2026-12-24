@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 115
+  "with_bullets": 123
  },
  "window_days": 120,
  "new_days": 10,
@@ -223,7 +223,10 @@
    "in_press": false,
    "news_date": "2026-12-08",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Nested spectral model separates local wind and boundary swell in the Bay of Bengal",
+    "Excluding boundary waves cut Cyclone Phailin's early peak height from 5.37 to 4.88 m"
+   ]
   },
   {
    "id": "7daee1c75d6e",
@@ -403,7 +406,10 @@
    "in_press": false,
    "news_date": "2026-12-12",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Three-wave merging of capillary waves examined on discrete wavenumber grids",
+    "Inertial-range width of the cascade scales with steepness as μ^(8/3)"
+   ]
   },
   {
    "id": "57decc6fa265",
@@ -1382,7 +1388,10 @@
    "in_press": false,
    "news_date": "2026-12-17",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "24-year MIKE 21 SW hindcast at 1,543 nearshore points along the Cork coast",
+    "Straight-line separation distance tested as a first-order descriptor of wave-height differences"
+   ]
   },
   {
    "id": "bb4a35862e7d",
@@ -3410,7 +3419,10 @@
    "in_press": false,
    "news_date": "2026-11-15",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Akhmediev-type breather constructed for the Dysthe equation by the parameterisation method",
+    "Dysthe's instability edge lies far closer to Euler simulations than NLS's"
+   ]
   },
   {
    "id": "c696196dcf9e",
@@ -4332,7 +4344,10 @@
    "in_press": false,
    "news_date": "2026-12-14",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "1:70 tank tests of a floating small-modular-reactor platform in 10- and 100-year seas",
+    "Second-order difference-frequency forcing drove large pitch near its 24 s natural period"
+   ]
   },
   {
    "id": "dc2e9d792f4f",
@@ -4416,7 +4431,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Fully nonlinear Boussinesq models tested on shoaling and breaking against CFD and BEM",
+    "FUNWAVE schemes struggled to reproduce shoaling of steep waves up to breaking"
+   ]
   },
   {
    "id": "eb9cc7666a46",
@@ -4636,7 +4654,10 @@
    "in_press": false,
    "news_date": "2026-12-13",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Flow3D model of wave runup on stepped concrete revetments validated against lab tests",
+    "Wave period controls runup more than wave height; new empirical equations proposed"
+   ]
   },
   {
    "id": "867f983d23df",
@@ -6145,7 +6166,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "1.76 million synthetic time series test spectrum-to-time-series discretisation choices",
+    "Random phases give widely varying maximum heights for identical 1 m spectra"
+   ]
   },
   {
    "id": "1a8f458d17ed",
