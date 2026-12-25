@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:06:33Z",
+ "generated_at": "2026-12-25T07:18:24Z",
  "counts": {
   "scanned": {
    "ukri_open": 126,
@@ -5661,31 +5661,31 @@
   "ukri": {
    "ok": true,
    "count": 126,
-   "checked": "2026-12-25T07:06:33Z",
-   "last_success": "2026-12-25T07:06:33Z"
+   "checked": "2026-12-25T07:18:24Z",
+   "last_success": "2026-12-25T07:18:24Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-25T07:06:33Z",
-   "last_success": "2026-12-25T07:06:33Z"
+   "checked": "2026-12-25T07:18:24Z",
+   "last_success": "2026-12-25T07:18:24Z"
   },
   "eu": {
    "ok": false,
    "count": 109,
-   "checked": "2026-12-25T07:06:33Z",
+   "checked": "2026-12-25T07:18:24Z",
    "last_success": "2026-12-24T12:29:05Z",
-   "note": "api.tech.ec.europa.eu: ReadTimeout: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=60)"
+   "note": "api.tech.ec.europa.eu: HTTP 504 for https://api.tech.ec.europa.eu/search-api/prod/rest/search"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-25T07:06:33Z"
+   "checked": "2026-12-25T07:18:24Z"
   }
  },
  "ai": {
   "enabled": false,
-  "key_present": false,
+  "key_present": true,
   "mode": "hand",
   "model": "claude-opus-5-5",
   "calls_this_run": 0,

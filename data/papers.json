@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:59:43Z",
+ "generated_at": "2026-12-25T07:18:24Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,31 +12,31 @@
   "semantic_scholar": {
    "ok": true,
    "added": 299,
-   "checked": "2026-12-25T06:54:08Z"
+   "checked": "2026-12-25T07:10:58Z"
   },
   "arxiv": {
    "ok": true,
    "added": 392,
-   "checked": "2026-12-25T06:55:37Z"
+   "checked": "2026-12-25T07:12:16Z"
   },
   "crossref": {
    "ok": true,
-   "added": 441,
-   "checked": "2026-12-25T06:59:38Z"
+   "added": 438,
+   "checked": "2026-12-25T07:18:19Z"
   },
   "openalex": {
    "ok": false,
    "note": "api.openalex.org: HTTP 429 for https://api.openalex.org/works",
-   "checked": "2026-12-25T06:59:38Z"
+   "checked": "2026-12-25T07:18:19Z"
   },
   "citing": {
    "ok": true,
-   "added": 40,
-   "checked": "2026-12-25T06:59:38Z"
+   "added": 39,
+   "checked": "2026-12-25T07:18:19Z"
   }
  },
  "counts": {
-  "candidates": 1172,
+  "candidates": 1168,
   "kept": 190,
   "citing": 50,
   "new": 47
@@ -2089,12 +2089,12 @@
    "id": "e704eba21b47",
    "title": "Towards conditional low-frequency response design waves for floating offshore wind turbine applications",
    "authors": [
-    "D. Lande-Sudall",
-    "P. Stansby"
+    "D.R. Lande-Sudall",
+    "P.K. Stansby"
    ],
    "author_count": 2,
    "venue": "Applied Ocean Research",
-   "date": "2026-11-01",
+   "date": "2026-11",
    "year": 2026,
    "abstract": null,
    "url": "https://doi.org/10.1016/j.apor.2026.105292",
@@ -2102,6 +2102,7 @@
    "doi": "10.1016/j.apor.2026.105292",
    "arxiv": null,
    "sources": [
+    "Crossref",
     "Semantic Scholar"
    ],
    "score": 69,
@@ -6594,46 +6595,6 @@
    "bullets": null
   },
   {
-   "id": "350a7bb36646",
-   "title": "Joint Optimization for Micro-Siting and Collector System of Floating Wind and Wave Energy Considering Stochastic Displacements Under Combined Wind-Wave-Current Loads",
-   "authors": [
-    "Zhiquan Zhang",
-    "Haolong Wu",
-    "Yang Fu",
-    "Zhenkun Li"
-   ],
-   "author_count": 4,
-   "venue": "IEEE Transactions on Sustainable Energy",
-   "date": "2026-10",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1109/tste.2026.3670616",
-   "pdf_url": null,
-   "doi": "10.1109/tste.2026.3670616",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 51,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "wind wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Zitan Zhang",
-   "first_seen": "2026-12-24",
-   "in_press": false,
-   "news_date": "2026-10-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "60b093f73c83",
    "title": "Data-driven and physics-guided hindcasting of measured wave spectra",
    "authors": [
@@ -7261,6 +7222,46 @@
    "first_seen": "2026-12-24",
    "in_press": false,
    "news_date": "2026-11-10",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "3a70ed667096",
+   "title": "A low-fidelity-supervised physics-informed neural operator warm-start framework for accelerating hydrofoil URANS simulations",
+   "authors": [
+    "Huacheng Mei",
+    "Yuhuan Ma",
+    "Yuchen Ding",
+    "Cong Wang"
+   ],
+   "author_count": 4,
+   "venue": "Ocean Engineering",
+   "date": "2026-12",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129199",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129199",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 50,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "physics-informed",
+    "neural operator"
+   ],
+   "focus": "ai_only",
+   "cites": [],
+   "coauthor": "Yuxiang Ma",
+   "first_seen": "2026-12-25",
+   "in_press": false,
+   "news_date": "2026-12-01",
    "is_new": false,
    "bullets": null
   },
