@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-24T12:24:42Z",
+ "generated_at": "2026-12-25T06:54:05Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
-  "citing_papers": 304,
-  "links": 447,
+  "citing_papers": 305,
+  "links": 448,
   "self": 30,
   "collaborator": 82,
-  "independent": 192,
+  "independent": 193,
   "influential": 6,
-  "last_12_months": 140,
-  "countries": 46,
-  "institutions": 365,
-  "venues": 96,
-  "located": 282,
+  "last_12_months": 141,
+  "countries": 47,
+  "institutions": 371,
+  "venues": 97,
+  "located": 284,
   "papers_covered": 56,
   "papers_with_doi": 56,
   "scholar_citations": 655
@@ -304,7 +304,7 @@
   },
   {
    "month": "2026-12",
-   "count": 18
+   "count": 19
   }
  ],
  "by_year": [
@@ -354,7 +354,7 @@
    "year": 2026,
    "self": 3,
    "collaborator": 38,
-   "independent": 101
+   "independent": 102
   }
  ],
  "venues": [
@@ -367,15 +367,15 @@
    "count": 25
   },
   {
+   "name": "Journal of Fluid Mechanics",
+   "count": 14
+  },
+  {
    "name": "Coastal Engineering",
    "count": 14
   },
   {
    "name": "arXiv",
-   "count": 13
-  },
-  {
-   "name": "Journal of Fluid Mechanics",
    "count": 13
   },
   {
@@ -402,11 +402,11 @@
  "countries": [
   {
    "code": "CN",
-   "count": 161
+   "count": 163
   },
   {
    "code": "GB",
-   "count": 58
+   "count": 59
   },
   {
    "code": "FR",
@@ -441,11 +441,11 @@
    "count": 9
   },
   {
-   "code": "SG",
-   "count": 8
+   "code": "JP",
+   "count": 9
   },
   {
-   "code": "JP",
+   "code": "SG",
    "count": 8
   }
  ],
@@ -467,16 +467,16 @@
    "count": 18
   },
   {
+   "name": "Ocean University of China",
+   "count": 14
+  },
+  {
    "name": "Guangdong Ocean University",
    "count": 14
   },
   {
    "name": "Technical University of Denmark",
    "count": 14
-  },
-  {
-   "name": "Ocean University of China",
-   "count": 13
   },
   {
    "name": "South China University of Technology",
@@ -695,6 +695,16 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:JV2RwH3_ST0C",
+   "title": "Observations of the seiche that shook the world",
+   "year": 2025,
+   "venue": "Nature Communications",
+   "scholar": 14,
+   "found": 10,
+   "recent": 7,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:2osOgNQ5qMEC",
    "title": "Spatial evolution of the kurtosis of steep unidirectional random waves",
    "year": 2020,
@@ -721,16 +731,6 @@
    "venue": "Coastal Engineering",
    "scholar": 22,
    "found": 17,
-   "recent": 6,
-   "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:JV2RwH3_ST0C",
-   "title": "Observations of the seiche that shook the world",
-   "year": 2025,
-   "venue": "Nature Communications",
-   "scholar": 14,
-   "found": 9,
    "recent": 6,
    "influential": 0
   },
