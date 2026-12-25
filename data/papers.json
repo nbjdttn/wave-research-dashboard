@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 89
+  "with_bullets": 120
  },
  "window_days": 120,
  "new_days": 10,
@@ -130,7 +130,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Couples WaveWatch III spectra to FUNWAVE-TVD to model infragravity flooding",
+    "Demonstrated on an Atlantic barrier coast and a Pacific reef"
+   ]
   },
   {
    "id": "ab4dd22d01aa",
@@ -360,7 +363,11 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Empirical model trained on SWAN estimates typhoon wave height and period",
+    "Matches SWAN for historical typhoons at far lower computational cost",
+    "Across Wakayama scenarios, overtopping volume generally rises with maximum wave height"
+   ]
   },
   {
    "id": "961b7d16a67e",
@@ -501,7 +508,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Uses REEF3D::NHFLOW for both coastal propagation and near-field structure interaction",
+    "One non-hydrostatic model replaces coupling a wave model to a CFD tank"
+   ]
   },
   {
    "id": "0e33a868ab4d",
@@ -545,7 +555,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "code_saturne and REEF3D::CFD simulate breaking waves hitting a cylinder on a slope",
+    "Both solvers match measured surface elevations and breaking-wave forces"
+   ]
   },
   {
    "id": "06b9a04ee23f",
@@ -585,7 +598,11 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Infrared stereo cameras reconstruct 3D wave surfaces by day and night",
+    "Tested in a lab, then at a Sea of Okhotsk tower",
+    "Captured small waves riding a primary wave at linear-dispersion celerity"
+   ]
   },
   {
    "id": "cc4224dd96db",
@@ -1047,7 +1064,11 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Field gauges and models examine infragravity generation during Hurricane Laura, Louisiana",
+    "Bound long waves dominated at high water; 2D models beat 1D",
+    "Breakwaters cut short-wave energy but locally amplified infragravity waves"
+   ]
   },
   {
    "id": "fe53980056a5",
@@ -1328,7 +1349,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Flume tests of nonlinear waves on following currents, compared with wave theories",
+    "Currents raised the Ursell number; theories diverge under strong currents and breaking"
+   ]
   },
   {
    "id": "888a4ddf3a27",
@@ -1507,7 +1531,10 @@
    "in_press": false,
    "news_date": "2026-12-02",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Learned breaking closures tested against radar and drone field estimates of loss",
+    "Neural correction barely beat simple fits; depth-varying breaking index often won"
+   ]
   },
   {
    "id": "bb4a35862e7d",
@@ -1640,7 +1667,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "New depth-integrated model uses quadratic elements in two layers of water column",
+    "Dispersion error below 1% up to kh 28.6; handles sheared currents"
+   ]
   },
   {
    "id": "e4e7678113e2",
@@ -1870,7 +1900,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Saddle point approximations for surface-elevation PDF tails in nonlinear seas",
+    "First explicit leading factor for the positive tail at third order"
+   ]
   },
   {
    "id": "3d4b0d8de08e",
@@ -2047,7 +2080,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "ADCP data and a Boussinesq model assess infragravity waves offshore Hadera, Israel",
+    "IG height reached 0.8 m in storms, roughly quadratic in short-wave height"
+   ]
   },
   {
    "id": "e704eba21b47",
@@ -2176,7 +2212,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Flume tests of solitary and cnoidal waves on rigid and elastic cylinders",
+    "Elastic cylinders deflected most near crest passage, then oscillated"
+   ]
   },
   {
    "id": "c80d03c17bb1",
@@ -2220,7 +2259,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Prototype-scale tests and OpenFOAM model of waves through Rhizophora mangrove roots",
+    "Attenuation falls with depth, rises with relative wave height and steepness"
+   ]
   },
   {
    "id": "448d53371386",
@@ -2435,7 +2477,11 @@
    "in_press": false,
    "news_date": "2026-12-01",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Third-order HOS simulations diagnose nonlinear dispersion and bound waves in short-crested seas",
+    "Free-wave frequency rises 0.32% at peak, near third-order theory",
+    "A two-lag propagator removes about half of linear theory's 90 s error"
+   ]
   },
   {
    "id": "341d83809e18",
@@ -2748,7 +2794,11 @@
    "in_press": false,
    "news_date": "2026-12-15",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Coupled NLS analysis of modulational instability in crossing short-crested seas",
+    "One class reduces exactly to scalar NLS; growth rate angle-independent",
+    "Agrees with Euler and Zakharov at low steepness; fails beyond 70° crossing"
+   ]
   },
   {
    "id": "38e09d258962",
@@ -2874,7 +2924,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "CFD of irregular waves on plane and barred beaches tracks energy flux",
+    "Skewness and asymmetry become important before and during breaking"
+   ]
   },
   {
    "id": "6f08490638b2",
@@ -2918,7 +2971,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "PIV with bubble imaging measures nearshore breaking-wave velocities in a large flume",
+    "Dynamic mode decomposition estimates turbulence in breaking, runup and backwash"
+   ]
   },
   {
    "id": "c5ea1bc29ebf",
@@ -3265,7 +3321,11 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Field data off Newport, Oregon track infragravity energy across a steep reef",
+    "Free IG flux stays conserved; bound flux grows and releases at reef",
+    "IG energy tracks swell more than sea; simple parameterization proposed"
+   ]
   },
   {
    "id": "13092eaf4b67",
@@ -3303,7 +3363,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "PTV and ADV track clay to fine sand under breaking waves",
+    "Data will extend Basilisk particle models with surface tension"
+   ]
   },
   {
    "id": "98335e63fef4",
@@ -3571,7 +3634,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "REEF3D::NHFLOW simulates wave-induced longshore currents, validated against lab tests",
+    "Applied to a 4 km Estonian coast under storm and synthetic waves"
+   ]
   },
   {
    "id": "0597e32f578f",
@@ -3784,7 +3850,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "SPH simulations of a floating breakwater under focused breaking waves, six moorings",
+    "Slack moorings saw breaking forces well above nonbreaking; taut moorings barely higher"
+   ]
   },
   {
    "id": "d5023a304008",
@@ -3829,7 +3898,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Two lab datasets analysed for frequency-dependent wave dissipation by emergent vegetation",
+    "Short-wave attenuation rises with frequency; second harmonic damped less for long waves"
+   ]
   },
   {
    "id": "b689785849b2",
@@ -3868,7 +3940,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Conductivity probe measures air concentration and bubble count in a plunging breaker",
+    "Air concentration shows a dual-peak vertical profile, two mixing zones"
+   ]
   },
   {
    "id": "683a991006ae",
@@ -4511,7 +4586,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Full-scale surrogate mangroves tested under regular and random waves in TCOMS basin",
+    "Drag coefficients from attenuation cross-checked against direct force measurements"
+   ]
   },
   {
    "id": "1154ff31e93a",
@@ -5182,7 +5260,11 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Boussinesq parameter study predicts when nearshore waves become undular bores",
+    "Undulations appear once Ursell number exceeds about 32, below breaking steepness",
+    "Long swell and tsunami-like waves enter bore regime over gentle reef slopes"
+   ]
   },
   {
    "id": "1a8f458d17ed",
@@ -5399,7 +5481,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Coupled surge-wave-tide model checked against 324 flume tests of overtopping and overflow",
+    "Overtopping within 10%; a 0.6 factor fixes overestimated surge overflow"
+   ]
   },
   {
    "id": "39b2049d4a10",
@@ -6041,7 +6126,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Extends BinWaves to unstructured, non-stationary fully spectral wave downscaling on GPUs",
+    "Built a California database of nearly 3 million simulated years"
+   ]
   },
   {
    "id": "2bc8152f4575",
@@ -6417,7 +6505,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "New calibration-free vegetation dissipation in MIKE SW, tested on Tropical Storm Lee",
+    "Vegetation dominated dissipation; new formula beat a fixed coefficient"
+   ]
   },
   {
    "id": "68ec0f2c9b36",
@@ -6664,7 +6755,10 @@
    "in_press": false,
    "news_date": "2026-11-23",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Derives weakly nonlinear Whitham modulation equations for the modified Gardner equation",
+    "DSW fitting predicts edge speeds; pseudospectral simulations confirm leading solitary amplitude"
+   ]
   },
   {
    "id": "96cd578d54e1",
@@ -6746,7 +6840,10 @@
    "in_press": false,
    "news_date": "2026-12-19",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Reviews added resistance and seakeeping of very large crude carriers in waves",
+    "Resistance peaks when wavelength nears ship length; Gulf of Guinea data lacking"
+   ]
   },
   {
    "id": "67f551784ee2",
@@ -6790,7 +6887,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Flume tests of irregular waves over artificial seaweed at three densities",
+    "Short-period waves attenuated more; energy loss rose exponentially with density"
+   ]
   },
   {
    "id": "90fe28ee2dec",

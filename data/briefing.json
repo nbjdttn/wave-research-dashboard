@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T07:10:00Z",
+ "generated_at": "2026-12-25T08:10:00Z",
  "by": "Claude (agent pass)",
- "headline": "Leverhulme fellowships open 1 January",
+ "headline": "Leverhulme opens 1 January; ONR deadline extended",
  "items": [
   {"kind": "funding", "title": "Leverhulme Early Career Fellowships open 1 January", "text": "Trust deadline 18 February; ask your research office for the faculty's internal deadline.", "url": "#funding/scheme-leverhulme-early-career-fellowships"},
+  {"kind": "deadline", "title": "ONR Long Range BAA extended to 31 March", "text": "Full proposals under N0001425SB001 now accepted until 23:59 EST on 31 March 2027, not 31 December.", "url": "#funding/scheme-onr-global"},
   {"kind": "funding", "title": "Royal Society International Exchanges open 14 January", "text": "Closes 11 March; up to £3,000 for a visit of up to three months, decisions by 30 June.", "url": "#funding/scheme-royal-society-international-exchanges"},
-  {"kind": "paper", "title": "A breather for the Dysthe equation", "text": "Andrade constructs it without integrability; Dysthe's instability edge sits far closer to Euler simulations than NLS's.", "url": "https://doi.org/10.66977/xsci.2611.004q"},
-  {"kind": "paper", "title": "Difference-frequency waves drive large floating-platform pitch", "text": "1:70 tank tests show second-order forcing exciting pitch near a 24 s natural period in 100-year seas.", "url": "https://doi.org/10.26748/ksoe.2026.073"}
+  {"kind": "paper", "title": "Coupled NLS maps crossing-sea instability of short-crested waves", "text": "One instability class reduces exactly to scalar NLS; predictions match Euler and Zakharov at low steepness, failing beyond 70° crossing.", "url": "https://www.semanticscholar.org/paper/a71354c0ba201033880a45fb8e14084314e34d9d"}
  ]
 }

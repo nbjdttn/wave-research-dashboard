@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:59:43Z",
+ "generated_at": "2026-12-25T07:06:33Z",
  "counts": {
   "scanned": {
    "ukri_open": 126,
@@ -2079,7 +2079,7 @@
    "status": "rolling",
    "bucket": "rolling",
    "opens": "2024-10-01",
-   "closes": "2026-12-31",
+   "closes": "2027-03-31",
    "closes_note": null,
    "award": {},
    "eu": null,
@@ -2106,7 +2106,7 @@
     "fit_score": 74,
     "fit_label": "strong",
     "why_fit": "ONR funds ocean wave physics and forecasting, so your rogue-wave and spectral-modelling work is credible.",
-    "concerns": "The current BAA closes 31 December 2026; the successor's terms and award sizes are unconfirmed.",
+    "concerns": "The current BAA closes 31 March 2027; the successor's terms and award sizes are unconfirmed.",
     "recommend": true,
     "recommend_reason": "It is a light, Science-Director-led route to US seed or travel funding in your core area.",
     "focus": "domain",
@@ -2121,7 +2121,7 @@
     "round": {
      "status": "rolling",
      "opens": "2024-10-01",
-     "closes": "2026-12-31",
+     "closes": "2027-03-31",
      "closes_time": null,
      "stage": "Optional white paper, then full proposal via Grants.gov",
      "other_dates": [
@@ -2130,7 +2130,7 @@
        "date": "2023-10-02"
       }
      ],
-     "notes": "Deadline is 23:59 EST, which is 04:59 UK on 1 January 2027; a successor BAA is likely."
+     "notes": "Deadline is 23:59 EST, which is 04:59 UK on 1 April 2027."
     },
     "award_summary": {
      "amount": "Not stated; varies by topic",
@@ -5661,31 +5661,31 @@
   "ukri": {
    "ok": true,
    "count": 126,
-   "checked": "2026-12-25T06:59:43Z",
-   "last_success": "2026-12-25T06:59:43Z"
+   "checked": "2026-12-25T07:06:33Z",
+   "last_success": "2026-12-25T07:06:33Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-25T06:59:43Z",
-   "last_success": "2026-12-25T06:59:43Z"
+   "checked": "2026-12-25T07:06:33Z",
+   "last_success": "2026-12-25T07:06:33Z"
   },
   "eu": {
    "ok": false,
    "count": 109,
-   "checked": "2026-12-25T06:59:43Z",
+   "checked": "2026-12-25T07:06:33Z",
    "last_success": "2026-12-24T12:29:05Z",
-   "note": "api.tech.ec.europa.eu: HTTP 504 for https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+   "note": "api.tech.ec.europa.eu: ReadTimeout: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=60)"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-25T06:59:43Z"
+   "checked": "2026-12-25T07:06:33Z"
   }
  },
  "ai": {
   "enabled": false,
-  "key_present": true,
+  "key_present": false,
   "mode": "hand",
   "model": "claude-opus-5-5",
   "calls_this_run": 0,
