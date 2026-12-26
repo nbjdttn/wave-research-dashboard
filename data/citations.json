@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:52:23Z",
+ "generated_at": "2026-12-26T07:01:48Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 305,
@@ -15,7 +15,7 @@
   "located": 284,
   "papers_covered": 56,
   "papers_with_doi": 56,
-  "scholar_citations": 655
+  "scholar_citations": 656
  },
  "by_month": [
   {
@@ -579,7 +579,7 @@
    "title": "Generative discovery of partial differential equations by learning from math handbooks",
    "year": 2025,
    "venue": "Nature Communications",
-   "scholar": 31,
+   "scholar": 27,
    "found": 32,
    "recent": 30,
    "influential": 1
@@ -699,7 +699,7 @@
    "title": "Observations of the seiche that shook the world",
    "year": 2025,
    "venue": "Nature Communications",
-   "scholar": 14,
+   "scholar": 15,
    "found": 10,
    "recent": 7,
    "influential": 0
@@ -749,7 +749,7 @@
    "title": "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
    "year": 2025,
    "venue": "JGR: Oceans",
-   "scholar": 16,
+   "scholar": 17,
    "found": 13,
    "recent": 4,
    "influential": 1
@@ -769,7 +769,7 @@
    "title": "RTide: Automating the tidal response method",
    "year": 2025,
    "venue": "JGR: Machine Learning and Computation",
-   "scholar": 13,
+   "scholar": 14,
    "found": 7,
    "recent": 4,
    "influential": 0

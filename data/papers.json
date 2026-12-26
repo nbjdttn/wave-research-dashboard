@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 117
+  "with_bullets": 130
  },
  "window_days": 120,
  "new_days": 10,
@@ -903,7 +903,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "OpenFOAM and OlaFOAM simulate wind-forced wave growth, checked against flume tests",
+    "Simulated wind amplification was only about 1%; lab waves broke further upstream"
+   ]
   },
   {
    "id": "29926548cb7d",
@@ -1821,7 +1824,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Field data and models track infragravity waves over Louisiana saltmarshes in hurricanes",
+    "Large infragravity waves travel farther through marsh than short waves, reaching levees"
+   ]
   },
   {
    "id": "bb4a35862e7d",
@@ -2689,7 +2695,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "125 flume tests repeat five spectra with 25 random seeds each",
+    "Measures how wave sequence alone changes overtopping on composite vertical breakwaters"
+   ]
   },
   {
    "id": "a12b56e8ed8f",
@@ -3019,7 +3028,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "New Hamiltonian high-order shallow-water model from Luke's variational principle",
+    "Accurately simulates solitary waves shoaling on a beach and reflecting from walls"
+   ]
   },
   {
    "id": "69d140898702",
@@ -3193,7 +3205,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Bayesian extreme value analysis of wave heights with depth- and fetch-limited priors",
+    "Physically informed priors markedly reduced uncertainty in extreme wave estimates"
+   ]
   },
   {
    "id": "341d83809e18",
@@ -3827,7 +3842,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "OpenFOAM model resolves individual saltmarsh stems in front of a dike",
+    "Vegetation lowered wave-induced dike forces by about 15%"
+   ]
   },
   {
    "id": "4e613a7c8f43",
@@ -3869,7 +3887,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Ports the BOSZ Boussinesq model to Kokkos for CPUs and GPUs",
+    "Speedups of 3-4x on CPUs and 25-30x on GPUs"
+   ]
   },
   {
    "id": "6287c745bcc4",
@@ -3913,7 +3934,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "HurryWave models waves across KNMI's 9,000-year synthetic North Sea storm set",
+    "Captures overall variability but underestimates extreme wave heights and periods"
+   ]
   },
   {
    "id": "c5ea1bc29ebf",
@@ -4142,7 +4166,10 @@
    "in_press": false,
    "news_date": "2026-11-20",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Buoys, surveys and Boussinesq modelling analyse December 2023 Southern California swell",
+    "Harbour resonance at 16-21 minutes amplified infragravity waves; 25 m shoreline retreat"
+   ]
   },
   {
    "id": "c696196dcf9e",
@@ -4222,7 +4249,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Flume tests compare measured wave height-to-stroke ratios with linear wavemaker theory",
+    "Agrees at small kh; deviates at higher kh and amplitude"
+   ]
   },
   {
    "id": "ae7461647f12",
@@ -4858,7 +4888,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "ADCPs and nested SWASH models study long waves in an African bay",
+    "Long waves of 7-12 cm and 70-130 s periods, reproduced by SWASH"
+   ]
   },
   {
    "id": "13092eaf4b67",
@@ -5493,7 +5526,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "OpenFOAM simulates breaking over a Scripps Beach profile with engineered reefs",
+    "Reefs near breaker depth change break point and overturn geometry most"
+   ]
   },
   {
    "id": "151640a32c72",
@@ -5536,7 +5572,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "ADCIRC-SWAN forcing drives OpenFOAM models of brill sill-breakwaters at Parris Island",
+    "Planned runs vary crest height, spacing and porosity across storm return periods"
+   ]
   },
   {
    "id": "b689785849b2",

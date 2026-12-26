@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T06:52:22Z",
- "checked_at": "2026-12-26T06:52:22Z",
+ "generated_at": "2026-12-26T07:01:46Z",
+ "checked_at": "2026-12-26T07:01:46Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -38,16 +38,16 @@
   }
  },
  "metrics": {
-  "citations": 655,
-  "citations_recent": 648,
+  "citations": 656,
+  "citations_recent": 649,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
   "i10_index_recent": 29,
   "recent_since": 2021,
   "outputs": 77,
-  "journal_articles": 43,
-  "conference_papers": 20,
+  "journal_articles": 44,
+  "conference_papers": 19,
   "preprints": 4,
   "citations_this_year": 294,
   "citations_last_year": 155,
@@ -62,8 +62,8 @@
   "open_access": 49,
   "with_doi": 56,
   "source": "Google Scholar",
-  "as_of": "2026-12-24",
-  "scholar_live": false,
+  "as_of": "2026-12-26",
+  "scholar_live": true,
   "openalex": {
    "works_count": 85,
    "cited_by_count": 631,
@@ -107,8 +107,8 @@
   }
  },
  "scholar_snapshot": {
-  "citations": 655,
-  "citations_recent": 648,
+  "citations": 656,
+  "citations_recent": 649,
   "h_index": 16,
   "h_index_recent": 16,
   "i10_index": 29,
@@ -148,7 +148,7 @@
     "count": 294
    }
   ],
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-26",
   "interests": [
    "Ocean Engineering",
    "Rogue wave",
@@ -166,8 +166,8 @@
    "Adrian Callaghan",
    "Yan Li",
    "Samuel Draycott",
-   "Yuntian Chen",
    "Wouter Mostert",
+   "Yuntian Chen",
    "Yuxiang Ma"
   ]
  },
@@ -264,8 +264,8 @@
   },
   {
    "year": 2026,
-   "journal": 5,
-   "conference": 4,
+   "journal": 6,
+   "conference": 3,
    "preprint": 1,
    "thesis": 0,
    "other": 0
@@ -298,21 +298,21 @@
    "id": "physics",
    "label": "Nonlinear wave physics & breaking",
    "count": 22,
-   "citations": 149,
-   "journal": 13
+   "citations": 152,
+   "journal": 14
   },
   {
    "id": "spectral",
    "label": "Spectral wave modelling",
    "count": 3,
    "citations": 7,
-   "journal": 2
+   "journal": 3
   },
   {
    "id": "tides",
    "label": "Tides, sea level & coastal",
    "count": 18,
-   "citations": 90,
+   "citations": 93,
    "journal": 5
   },
   {
@@ -326,8 +326,8 @@
    "id": "ml",
    "label": "Scientific machine learning",
    "count": 28,
-   "citations": 210,
-   "journal": 12
+   "citations": 209,
+   "journal": 13
   }
  ],
  "theme_labels": {
@@ -343,7 +343,7 @@
   {
    "name": "Thomas Adcock",
    "count": 56,
-   "citations": 463,
+   "citations": 466,
    "first_year": 2019,
    "last_year": 2026
   },
@@ -357,14 +357,14 @@
   {
    "name": "Thomas Monahan",
    "count": 18,
-   "citations": 90,
+   "citations": 93,
    "first_year": 2023,
    "last_year": 2025
   },
   {
    "name": "Stephen Roberts",
    "count": 16,
-   "citations": 54,
+   "citations": 57,
    "first_year": 2023,
    "last_year": 2025
   },
@@ -462,7 +462,7 @@
   {
    "name": "Yuntian Chen",
    "count": 4,
-   "citations": 36,
+   "citations": 32,
    "first_year": 2024,
    "last_year": 2025
   },
@@ -504,14 +504,14 @@
   {
    "name": "Rui Cao",
    "count": 3,
-   "citations": 76,
+   "citations": 74,
    "first_year": 2024,
    "last_year": 2025
   },
   {
    "name": "Jinxuan Li",
    "count": 3,
-   "citations": 58,
+   "citations": 54,
    "first_year": 2023,
    "last_year": 2025
   },
@@ -560,7 +560,7 @@
   {
    "name": "Adrian Callaghan",
    "count": 2,
-   "citations": 73,
+   "citations": 71,
    "first_year": 2025,
    "last_year": 2025
   },
@@ -672,56 +672,56 @@
   {
    "name": "Enrique M. Padilla",
    "count": 1,
-   "citations": 42,
+   "citations": 44,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "M. Stender",
    "count": 1,
-   "citations": 42,
+   "citations": 44,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Norbert P. Hoffmann",
    "count": 1,
-   "citations": 42,
+   "citations": 44,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Svenja Ehlers",
    "count": 1,
-   "citations": 42,
+   "citations": 44,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Yuxin Fang",
    "count": 1,
-   "citations": 42,
+   "citations": 44,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Dongxiao Zhang",
    "count": 1,
-   "citations": 31,
+   "citations": 27,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Hao Jun Xu",
    "count": 1,
-   "citations": 31,
+   "citations": 27,
    "first_year": 2025,
    "last_year": 2025
   },
   {
    "name": "Mengge Du",
    "count": 1,
-   "citations": 31,
+   "citations": 27,
    "first_year": 2025,
    "last_year": 2025
   },
@@ -785,7 +785,7 @@
   {
    "name": "Physical Review Fluids",
    "count": 3,
-   "citations": 60
+   "citations": 62
   },
   {
    "name": "Ocean Engineering",
@@ -795,7 +795,7 @@
   {
    "name": "JGR: Machine Learning and Computation",
    "count": 2,
-   "citations": 17
+   "citations": 18
   },
   {
    "name": "Journal of Ocean Engineering and Marine Energy",
@@ -805,12 +805,12 @@
   {
    "name": "Nature Communications",
    "count": 2,
-   "citations": 45
+   "citations": 42
   },
   {
    "name": "JGR: Oceans",
    "count": 2,
-   "citations": 20
+   "citations": 21
   },
   {
    "name": "Proceedings of the Royal Society A",
@@ -828,9 +828,9 @@
    "citations": 3
   },
   {
-   "name": "Journal of Offshore Mechanics and Arctic Engineering",
+   "name": "Journal of Offshore Mechanics and Arctic Engineering, e70027",
    "count": 1,
-   "citations": 11
+   "citations": 0
   }
  ],
  "countries": [
@@ -1227,7 +1227,7 @@
   },
   {
    "id": "dofRHEwAAAAJ:RGFaLdJalmkC",
-   "title": "Enforcing energy conservation in ML-based approximations of nonlinear four-wave interactions",
+   "title": "Enforcing Energy Conservation in ML‐Based Approximations of Nonlinear Four‐Wave Interactions",
    "authors": [
     "Jialun Chen",
     "Thomas A. A. Adcock",
@@ -1240,7 +1240,7 @@
    "role": "last",
    "year": 2026,
    "date": "2026-06-07",
-   "venue": "OMAE — Ocean, Offshore & Arctic Engineering Conference",
+   "venue": "Journal of Offshore Mechanics and Arctic Engineering, e70027",
    "venue_detail": null,
    "citations": 0,
    "citations_source": "scholar",
@@ -1259,7 +1259,7 @@
     "CN",
     "GB"
    ],
-   "type": "conference",
+   "type": "journal",
    "themes": [
     "physics",
     "spectral",
@@ -1390,7 +1390,7 @@
    "date": "2025-09-02",
    "venue": "Physical Review Fluids",
    "venue_detail": "10 (9), 094901",
-   "citations": 42,
+   "citations": 44,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1103/ytyy-pvys",
@@ -1439,7 +1439,7 @@
    "date": "2025-11-21",
    "venue": "Nature Communications",
    "venue_detail": "16 (1), 10255",
-   "citations": 31,
+   "citations": 27,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1038/s41467-025-65114-2",
@@ -1519,7 +1519,7 @@
    "date": "2025-03",
    "venue": "JGR: Oceans",
    "venue_detail": "130 (3), e2024JC021533",
-   "citations": 16,
+   "citations": 17,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1029/2024jc021533",
@@ -1538,6 +1538,42 @@
     "physics",
     "tides",
     "ml"
+   ]
+  },
+  {
+   "id": "dofRHEwAAAAJ:JV2RwH3_ST0C",
+   "title": "Observations of the seiche that shook the world",
+   "authors": [
+    "Thomas Monahan",
+    "Tianning Tang",
+    "Stephen Roberts",
+    "Thomas A. A. Adcock"
+   ],
+   "authors_truncated": false,
+   "me_index": 1,
+   "role": "middle",
+   "year": 2025,
+   "date": "2025-06-03",
+   "venue": "Nature Communications",
+   "venue_detail": "16 (1), 4777",
+   "citations": 15,
+   "citations_source": "scholar",
+   "origin": "scholar",
+   "doi": "10.1038/s41467-025-59851-7",
+   "url": "https://doi.org/10.1038/s41467-025-59851-7",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:JV2RwH3_ST0C",
+   "oa_url": "https://www.nature.com/articles/s41467-025-59851-7.pdf",
+   "abstract": "On September 16th, 2023, an anomalous 10.88 mHz seismic signal was observed globally, persisting for 9 days. One month later an identical signal appeared, lasting for another week. Several studies have theorized that these signals were produced by seiches which formed after two landslide-generated mega-tsunamis in an East Greenland fjord. This theory is supported by seismic inversions, and analytical and numerical modeling, but no direct observations have been made. Here, we present primary observations of this phenomenon using data from the Surface Water Ocean Topography mission. By ruling out other oceanographic processes, we validate the seiche theory of previous authors and independently estimate its initial amplitude at 7.9 m using Bayesian machine learning and seismic data. This study demonstrates the value of satellite altimetry for studying fast oceanic processes and extreme events, while also highlighting the need for specialized methods to address the altimetric data’s limitations, namely temporal sparsity. These data and approaches will help in understanding future unseen extremes driven by climate change.",
+   "institutions": [
+    "University of Manchester",
+    "University of Oxford"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "type": "journal",
+   "themes": [
+    "tides"
    ]
   },
   {
@@ -1586,42 +1622,6 @@
    ]
   },
   {
-   "id": "dofRHEwAAAAJ:JV2RwH3_ST0C",
-   "title": "Observations of the seiche that shook the world",
-   "authors": [
-    "Thomas Monahan",
-    "Tianning Tang",
-    "Stephen Roberts",
-    "Thomas A. A. Adcock"
-   ],
-   "authors_truncated": false,
-   "me_index": 1,
-   "role": "middle",
-   "year": 2025,
-   "date": "2025-06-03",
-   "venue": "Nature Communications",
-   "venue_detail": "16 (1), 4777",
-   "citations": 14,
-   "citations_source": "scholar",
-   "origin": "scholar",
-   "doi": "10.1038/s41467-025-59851-7",
-   "url": "https://doi.org/10.1038/s41467-025-59851-7",
-   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:JV2RwH3_ST0C",
-   "oa_url": "https://www.nature.com/articles/s41467-025-59851-7.pdf",
-   "abstract": "On September 16th, 2023, an anomalous 10.88 mHz seismic signal was observed globally, persisting for 9 days. One month later an identical signal appeared, lasting for another week. Several studies have theorized that these signals were produced by seiches which formed after two landslide-generated mega-tsunamis in an East Greenland fjord. This theory is supported by seismic inversions, and analytical and numerical modeling, but no direct observations have been made. Here, we present primary observations of this phenomenon using data from the Surface Water Ocean Topography mission. By ruling out other oceanographic processes, we validate the seiche theory of previous authors and independently estimate its initial amplitude at 7.9 m using Bayesian machine learning and seismic data. This study demonstrates the value of satellite altimetry for studying fast oceanic processes and extreme events, while also highlighting the need for specialized methods to address the altimetric data’s limitations, namely temporal sparsity. These data and approaches will help in understanding future unseen extremes driven by climate change.",
-   "institutions": [
-    "University of Manchester",
-    "University of Oxford"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "type": "journal",
-   "themes": [
-    "tides"
-   ]
-  },
-  {
    "id": "dofRHEwAAAAJ:M3NEmzRMIkIC",
    "title": "RTide: Automating the tidal response method",
    "authors": [
@@ -1637,7 +1637,7 @@
    "date": "2025-05-23",
    "venue": "JGR: Machine Learning and Computation",
    "venue_detail": null,
-   "citations": 13,
+   "citations": 14,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1029/2024jh000525",
@@ -4208,39 +4208,39 @@
   },
   {
    "date": "2026-12-26",
-   "citations": 655,
+   "citations": 656,
    "h_index": 16,
    "i10_index": 29,
    "outputs": 77,
-   "scholar": false,
+   "scholar": true,
    "oa_citations": 631,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
-   "ok": false,
-   "checked": "2026-12-26T06:52:22Z",
-   "note": "scholar.google.com: HTTP 403 for https://scholar.google.com/citations",
-   "last_success": "2026-12-24T07:02:24Z"
+   "ok": true,
+   "checked": "2026-12-26T07:01:46Z",
+   "note": "78 items",
+   "last_success": "2026-12-26T07:01:46Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2026-12-26T06:52:22Z",
+   "checked": "2026-12-26T07:01:46Z",
    "note": "46 works",
-   "last_success": "2026-12-26T06:52:22Z"
+   "last_success": "2026-12-26T07:01:46Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2026-12-26T06:52:22Z",
+   "checked": "2026-12-26T07:01:46Z",
    "note": "",
-   "last_success": "2026-12-26T06:52:22Z"
+   "last_success": "2026-12-26T07:01:46Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2026-12-26T06:52:22Z",
+   "checked": "2026-12-26T07:01:46Z",
    "note": "57 records cached",
-   "last_success": "2026-12-26T06:52:22Z"
+   "last_success": "2026-12-26T07:01:46Z"
   }
  }
 }
