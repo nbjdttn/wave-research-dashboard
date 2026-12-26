@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:57:04Z",
+ "generated_at": "2026-12-26T11:44:28Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,31 +12,31 @@
   "semantic_scholar": {
    "ok": true,
    "added": 298,
-   "checked": "2026-12-26T06:52:25Z"
+   "checked": "2026-12-26T11:39:56Z"
   },
   "arxiv": {
    "ok": true,
    "added": 391,
-   "checked": "2026-12-26T06:53:51Z"
+   "checked": "2026-12-26T11:41:27Z"
   },
   "crossref": {
    "ok": true,
    "added": 437,
-   "checked": "2026-12-26T06:56:55Z"
+   "checked": "2026-12-26T11:44:14Z"
   },
   "openalex": {
    "ok": true,
-   "added": 286,
-   "checked": "2026-12-26T06:57:00Z"
+   "added": 285,
+   "checked": "2026-12-26T11:44:21Z"
   },
   "citing": {
    "ok": true,
    "added": 36,
-   "checked": "2026-12-26T06:57:00Z"
+   "checked": "2026-12-26T11:44:21Z"
   }
  },
  "counts": {
-  "candidates": 1448,
+  "candidates": 1447,
   "kept": 190,
   "citing": 50,
   "new": 47
@@ -1945,7 +1945,7 @@
    "score": 71,
    "similar_to": {
     "id": "dofRHEwAAAAJ:RGFaLdJalmkC",
-    "title": "Enforcing energy conservation in ML-based approximations of nonlinear four-wave interactions",
+    "title": "Enforcing Energy Conservation in ML‐Based Approximations of Nonlinear Four‐Wave Interactions",
     "year": 2026
    },
    "matched": [
@@ -2816,7 +2816,7 @@
    ],
    "author_count": 8,
    "venue": "Journal of Geophysical Research: Oceans",
-   "date": "2026-10-01",
+   "date": "2026-10-07",
    "year": 2026,
    "abstract": "Upper‐ocean processes play a pivotal role in the development of tropical cyclones (TCs) through their modulation of sea surface temperatures, and consequently, air‐sea fluxes and the large‐scale storm environment. While most fully‐coupled Earth system models represent key processes such as vertical mixing, few incorporate the effect of surface ocean waves. Here, using a regionally refined configuration of the Energy Exascale Earth System Model that can explicitly resolve TCs over the North Atlantic, we conduct simulations to understand how the inclusion of waves may modulate storms in the model by running a configuration where the ocean component is coupled to WAVEWATCH III. Compared to the simulation without waves, TCs are weaker and their activity is reduced in the simulation with waves, especially over the TC main development region. Analysis indicates that a relatively larger positive vertical wind shear bias, which results from a larger cold SST bias and hence, a stronger North Atlantic subtropical high, is likely responsible. Further, an examination of TC cold wakes revealed that the magnitude of storm‐induced SST cooling is reduced in the simulation with waves relative to the simulation without waves, despite evidence of stronger TC‐induced upper‐ocean mixing in the former. This can be attributed to the “background state” effect of waves, which is to produce climatologic",
    "url": "https://doi.org/10.1029/2026jc024459",
@@ -2842,7 +2842,7 @@
    "coauthor": null,
    "first_seen": "2026-12-26",
    "in_press": false,
-   "news_date": "2026-10-01",
+   "news_date": "2026-10-07",
    "is_new": false,
    "bullets": [
     "Coupled WAVEWATCH III into regionally refined E3SM over North Atlantic",
@@ -6556,7 +6556,7 @@
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:RGFaLdJalmkC",
-    "title": "Enforcing energy conservation in ML-based approximations of nonlinear four-wave interactions",
+    "title": "Enforcing Energy Conservation in ML‐Based Approximations of Nonlinear Four‐Wave Interactions",
     "year": 2026
    },
    "matched": [
