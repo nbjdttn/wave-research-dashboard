@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T12:15:05Z",
+ "generated_at": "2026-12-26T06:57:04Z",
  "counts": {
   "scanned": {
    "ukri_open": 126,
-   "ukri_past": 525,
+   "ukri_past": 524,
    "eu": 109,
    "schemes": 39
   },
-  "screened": 481,
+  "screened": 480,
   "read": 83,
   "selected": 36,
   "filtered": 45,
@@ -5661,26 +5661,26 @@
   "ukri": {
    "ok": true,
    "count": 126,
-   "checked": "2026-12-25T12:15:05Z",
-   "last_success": "2026-12-25T12:15:05Z"
+   "checked": "2026-12-26T06:57:04Z",
+   "last_success": "2026-12-26T06:57:04Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-25T12:15:05Z",
-   "last_success": "2026-12-25T12:15:05Z"
+   "checked": "2026-12-26T06:57:04Z",
+   "last_success": "2026-12-26T06:57:04Z"
   },
   "eu": {
    "ok": false,
    "count": 109,
-   "checked": "2026-12-25T12:15:05Z",
+   "checked": "2026-12-26T06:57:04Z",
    "last_success": "2026-12-24T12:29:05Z",
-   "note": "api.tech.ec.europa.eu: HTTP 504 for https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+   "note": "api.tech.ec.europa.eu: ReadTimeout: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=60)"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-25T12:15:05Z"
+   "checked": "2026-12-26T06:57:04Z"
   }
  },
  "ai": {

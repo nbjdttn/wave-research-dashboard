@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T12:10:36Z",
- "checked_at": "2026-12-25T12:10:36Z",
+ "generated_at": "2026-12-26T06:52:22Z",
+ "checked_at": "2026-12-26T06:52:22Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -103,7 +103,7 @@
      "count": 295
     }
    ],
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-26"
   }
  },
  "scholar_snapshot": {
@@ -4205,32 +4205,42 @@
    "scholar": false,
    "oa_citations": 631,
    "oa_h_index": 15
+  },
+  {
+   "date": "2026-12-26",
+   "citations": 655,
+   "h_index": 16,
+   "i10_index": 29,
+   "outputs": 77,
+   "scholar": false,
+   "oa_citations": 631,
+   "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
    "ok": false,
-   "checked": "2026-12-25T12:10:36Z",
+   "checked": "2026-12-26T06:52:22Z",
    "note": "scholar.google.com: HTTP 403 for https://scholar.google.com/citations",
    "last_success": "2026-12-24T07:02:24Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2026-12-25T12:10:36Z",
+   "checked": "2026-12-26T06:52:22Z",
    "note": "46 works",
-   "last_success": "2026-12-25T12:10:36Z"
+   "last_success": "2026-12-26T06:52:22Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2026-12-25T12:10:36Z",
+   "checked": "2026-12-26T06:52:22Z",
    "note": "",
-   "last_success": "2026-12-25T12:10:36Z"
+   "last_success": "2026-12-26T06:52:22Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2026-12-25T12:10:36Z",
+   "checked": "2026-12-26T06:52:22Z",
    "note": "57 records cached",
-   "last_success": "2026-12-25T12:10:36Z"
+   "last_success": "2026-12-26T06:52:22Z"
   }
  }
 }
