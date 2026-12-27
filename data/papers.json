@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 127
+  "with_bullets": 129
  },
  "window_days": 120,
  "new_days": 10,
@@ -1958,7 +1958,10 @@
    "in_press": false,
    "news_date": "2026-12-23",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Evaluates wave-gauge arrays and analysis methods for estimating directional wave spectra",
+    "Targets multidirectional model tests of ships and offshore structures"
+   ]
   },
   {
    "id": "bb4a35862e7d",
@@ -4386,7 +4389,11 @@
    "in_press": true,
    "news_date": "2026-12-27",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "SWAN hindcast, 1980–2022, maps Baltic Sea mean wave directions and their changes",
+    "Annual mean direction varies on 2.0–4.3 year time scales",
+    "Directions rotated up to 20°, raising severe-wave odds in northern Baltic proper"
+   ]
   },
   {
    "id": "98335e63fef4",

@@ -1,11 +1,31 @@
 {
- "generated_at": "2026-12-26T07:20:00Z",
+ "generated_at": "2026-12-27T07:15:00Z",
  "by": "Claude (agent pass)",
  "headline": "Leverhulme fellowships open 1 January",
  "items": [
-  {"kind": "funding", "title": "Leverhulme Early Career Fellowships open 1 January", "text": "Trust deadline 18 February; ask your research office for the faculty's internal deadline.", "url": "#funding/scheme-leverhulme-early-career-fellowships"},
-  {"kind": "deadline", "title": "ONR Long Range BAA extended to 31 March", "text": "Full proposals under N0001425SB001 now accepted until 23:59 EST on 31 March 2027, not 31 December.", "url": "#funding/scheme-onr-global"},
-  {"kind": "funding", "title": "Royal Society International Exchanges open 14 January", "text": "Closes 11 March; up to £3,000 for a visit of up to three months, decisions by 30 June.", "url": "#funding/scheme-royal-society-international-exchanges"},
-  {"kind": "paper", "title": "Physical priors tighten Bayesian estimates of extreme wave heights", "text": "Depth-limited breaking and fetch-limited growth enter as informed priors, markedly reducing uncertainty in extreme significant wave height estimates.", "url": "https://doi.org/10.9753/icce.v39.waves.68"}
+  {
+   "kind": "funding",
+   "title": "Leverhulme Early Career Fellowships open 1 January",
+   "text": "Trust deadline 18 February; ask your research office for the faculty's internal deadline.",
+   "url": "#funding/scheme-leverhulme-early-career-fellowships"
+  },
+  {
+   "kind": "deadline",
+   "title": "ONR Long Range BAA extended to 31 March",
+   "text": "Full proposals under N0001425SB001 now accepted until 23:59 EST on 31 March 2027, not 31 December.",
+   "url": "#funding/scheme-onr-global"
+  },
+  {
+   "kind": "funding",
+   "title": "Royal Society International Exchanges open 14 January",
+   "text": "Closes 11 March; up to £3,000 for a visit of up to three months, decisions by 30 June.",
+   "url": "#funding/scheme-royal-society-international-exchanges"
+  },
+  {
+   "kind": "paper",
+   "title": "Hoyt distribution describes monopile inertial loads in spread seas",
+   "text": "Zhai, Klahn and Christensen's stochastic framework gives resultant force and mudline moment distributions, validated against a fully nonlinear model.",
+   "url": "https://doi.org/10.1016/j.coastaleng.2026.105155"
+  }
  ]
 }
