@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:56:50Z",
+ "generated_at": "2026-12-27T11:49:56Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 300,
-   "checked": "2026-12-27T06:52:29Z"
+   "checked": "2026-12-27T11:46:33Z"
   },
   "arxiv": {
    "ok": true,
    "added": 392,
-   "checked": "2026-12-27T06:53:57Z"
+   "checked": "2026-12-27T11:48:04Z"
   },
   "crossref": {
    "ok": true,
-   "added": 437,
-   "checked": "2026-12-27T06:56:37Z"
+   "added": 436,
+   "checked": "2026-12-27T11:49:44Z"
   },
   "openalex": {
    "ok": true,
-   "added": 287,
-   "checked": "2026-12-27T06:56:44Z"
+   "added": 285,
+   "checked": "2026-12-27T11:49:50Z"
   },
   "citing": {
    "ok": true,
-   "added": 34,
-   "checked": "2026-12-27T06:56:44Z"
+   "added": 35,
+   "checked": "2026-12-27T11:49:50Z"
   }
  },
  "counts": {
-  "candidates": 1450,
+  "candidates": 1448,
   "kept": 189,
   "citing": 49,
-  "new": 45
+  "new": 46
  },
  "papers": [
   {
@@ -2663,12 +2663,12 @@
    "id": "e704eba21b47",
    "title": "Towards conditional low-frequency response design waves for floating offshore wind turbine applications",
    "authors": [
-    "D.R. Lande-Sudall",
-    "P.K. Stansby"
+    "D. Lande-Sudall",
+    "P. Stansby"
    ],
    "author_count": 2,
    "venue": "Applied Ocean Research",
-   "date": "2026-11",
+   "date": "2026-11-01",
    "year": 2026,
    "abstract": null,
    "url": "https://doi.org/10.1016/j.apor.2026.105292",
@@ -2676,7 +2676,6 @@
    "doi": "10.1016/j.apor.2026.105292",
    "arxiv": null,
    "sources": [
-    "Crossref",
     "Semantic Scholar"
    ],
    "score": 69,
@@ -6361,53 +6360,6 @@
    "bullets": null
   },
   {
-   "id": "2b96493121bd",
-   "title": "Compact FFT-based machine-learning model for efficient short-range forecasting of unidirectional waves",
-   "authors": [
-    "Omar ELSAYED",
-    "Benjamin Bouscasse",
-    "Guillaume Ducrozet"
-   ],
-   "author_count": 3,
-   "venue": "Ocean Engineering",
-   "date": "2026-11-12",
-   "year": 2026,
-   "abstract": "This paper presents a lightweight data-driven framework for phase-resolved forecasting of unidirectional irregular waves from a single wave probe. The measured surface elevation is represented using a Sliding Fast Fourier Transform (SFFT), so that the forecast is performed on localized modal amplitudes and phases rather than identifying wave components. A compact neural correction, with fewer than one hundred trainable parameters, learns frequency-dependent corrections to the linear transport of these modal quantities. The model uses a Softmax kernel to weight past SFFT windows and includes physically interpretable inputs such as steepness and phase-dynamics features. The method is validated on wave-tank measurements over multiple sea states and forecast horizons. For short-range forecasts up to approximately 1.5 λ p and 2 T p , the model achieves an average surface similarity parameter error of about 0.15. A causal averaging (overlap-and-add) is used as time-domain post-processing step to combine overlapping forecast windows into a continuous signal, reducing window-boundary discontinuities without feeding predictions back into the model. Additional controlled HOS tests over steepness values ϵ = 0.01 to 0.05 show that the learned correction remains bounded in non-breaking conditions, with H s -normalized forecast errors remaining below about 0.10 up to ϵ = 0.04 . Ablation resu",
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.128954",
-   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0029801826047888/pdf",
-   "doi": "10.1016/j.oceaneng.2026.128954",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 56,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:_FxGoFyzp5QC",
-    "title": "A machine learning model for wave prediction based on support vector machine",
-    "year": 2022
-   },
-   "matched": [
-    "wave tank",
-    "sea state",
-    "phase resolved",
-    "irregular wave",
-    "machine learning",
-    "data-driven"
-   ],
-   "focus": "domain_ai",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-26",
-   "in_press": false,
-   "news_date": "2026-11-12",
-   "is_new": false,
-   "bullets": [
-    "Sliding-FFT model with under 100 parameters forecasts waves from one probe",
-    "Tank tests: surface similarity error about 0.15 up to 2 Tp",
-    "HOS tests: Hs-normalised errors below 0.10 up to steepness 0.04"
-   ]
-  },
-  {
    "id": "3724f6b8f8a3",
    "title": "Energy conservation and wave-decay transfers in an Eulerian-Doppler wave-current model",
    "authors": [
@@ -6491,6 +6443,54 @@
    "bullets": [
     "Full-scale surrogate mangroves tested under regular and random waves in TCOMS basin",
     "Drag coefficients from attenuation cross-checked against direct force measurements"
+   ]
+  },
+  {
+   "id": "2b96493121bd",
+   "title": "Compact FFT-based machine-learning model for efficient short-range forecasting of unidirectional waves",
+   "authors": [
+    "Omar Elsayed",
+    "Benjamin Bouscasse",
+    "Guillaume Ducrozet"
+   ],
+   "author_count": 3,
+   "venue": "Ocean Engineering",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": "This paper presents a lightweight data-driven framework for phase-resolved forecasting of unidirectional irregular waves from a single wave probe. The measured surface elevation is represented using a Sliding Fast Fourier Transform (SFFT), so that the forecast is performed on localized modal amplitudes and phases rather than identifying wave components. A compact neural correction, with fewer than one hundred trainable parameters, learns frequency-dependent corrections to the linear transport of these modal quantities. The model uses a Softmax kernel to weight past SFFT windows and includes physically interpretable inputs such as steepness and phase-dynamics features. The method is validated on wave-tank measurements over multiple sea states and forecast horizons. For short-range forecasts up to approximately 1.5 λ p and 2 T p , the model achieves an average surface similarity parameter error of about 0.15. A causal averaging (overlap-and-add) is used as time-domain post-processing step to combine overlapping forecast windows into a continuous signal, reducing window-boundary discontinuities without feeding predictions back into the model. Additional controlled HOS tests over steepness values ϵ = 0.01 to 0.05 show that the learned correction remains bounded in non-breaking conditions, with H s -normalized forecast errors remaining below about 0.10 up to ϵ = 0.04 . Ablation resu",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.128954",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0029801826047888/pdf",
+   "doi": "10.1016/j.oceaneng.2026.128954",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "score": 56,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_FxGoFyzp5QC",
+    "title": "A machine learning model for wave prediction based on support vector machine",
+    "year": 2022
+   },
+   "matched": [
+    "wave tank",
+    "sea state",
+    "phase resolved",
+    "irregular wave",
+    "machine learning",
+    "data-driven"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-26",
+   "in_press": true,
+   "news_date": "2026-12-26",
+   "is_new": true,
+   "bullets": [
+    "Sliding-FFT model with under 100 parameters forecasts waves from one probe",
+    "Tank tests: surface similarity error about 0.15 up to 2 Tp",
+    "HOS tests: Hs-normalised errors below 0.10 up to steepness 0.04"
    ]
   },
   {
