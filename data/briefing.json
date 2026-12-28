@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:15:00Z",
+ "generated_at": "2026-12-28T07:20:00Z",
  "by": "Claude (agent pass)",
  "headline": "Leverhulme fellowships open 1 January",
  "items": [
@@ -23,9 +23,9 @@
   },
   {
    "kind": "paper",
-   "title": "Hoyt distribution describes monopile inertial loads in spread seas",
-   "text": "Zhai, Klahn and Christensen's stochastic framework gives resultant force and mudline moment distributions, validated against a fully nonlinear model.",
-   "url": "https://doi.org/10.1016/j.coastaleng.2026.105155"
+   "title": "Certified neural networks compute nonlinear gravity-capillary waves",
+   "text": "PINNs reach near-machine-precision residuals, recover Stokes, Crapper and Wilton waves, and find new high-amplitude candidates, certified by interval arithmetic.",
+   "url": "https://doi.org/10.48550/arxiv.2611.07395"
   }
  ]
 }

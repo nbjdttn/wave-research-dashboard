@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:53:43Z",
+ "generated_at": "2026-12-28T07:02:10Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 306,
@@ -15,7 +15,7 @@
   "located": 285,
   "papers_covered": 56,
   "papers_with_doi": 56,
-  "scholar_citations": 656
+  "scholar_citations": 657
  },
  "by_month": [
   {
