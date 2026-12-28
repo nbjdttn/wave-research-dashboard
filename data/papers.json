@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:59:41Z",
+ "generated_at": "2026-12-28T14:18:54Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
@@ -12,27 +12,27 @@
   "semantic_scholar": {
    "ok": true,
    "added": 299,
-   "checked": "2026-12-28T06:53:46Z"
+   "checked": "2026-12-28T14:12:49Z"
   },
   "arxiv": {
    "ok": true,
    "added": 392,
-   "checked": "2026-12-28T06:55:13Z"
+   "checked": "2026-12-28T14:15:18Z"
   },
   "crossref": {
    "ok": true,
    "added": 437,
-   "checked": "2026-12-28T06:59:31Z"
+   "checked": "2026-12-28T14:18:41Z"
   },
   "openalex": {
    "ok": true,
    "added": 286,
-   "checked": "2026-12-28T06:59:35Z"
+   "checked": "2026-12-28T14:18:46Z"
   },
   "citing": {
    "ok": true,
    "added": 34,
-   "checked": "2026-12-28T06:59:35Z"
+   "checked": "2026-12-28T14:18:46Z"
   }
  },
  "counts": {
@@ -500,7 +500,8 @@
    "doi": "10.9753/icce.v39.waves.55",
    "arxiv": null,
    "sources": [
-    "Semantic Scholar"
+    "Semantic Scholar",
+    "OpenAlex"
    ],
    "score": 85,
    "similar_to": {
