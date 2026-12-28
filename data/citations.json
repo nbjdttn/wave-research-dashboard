@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-27T11:46:30Z",
+ "generated_at": "2026-12-28T06:53:43Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
-  "citing_papers": 305,
-  "links": 448,
+  "citing_papers": 306,
+  "links": 449,
   "self": 30,
   "collaborator": 82,
-  "independent": 193,
+  "independent": 194,
   "influential": 6,
   "last_12_months": 141,
   "countries": 47,
-  "institutions": 371,
-  "venues": 97,
-  "located": 284,
+  "institutions": 373,
+  "venues": 98,
+  "located": 285,
   "papers_covered": 56,
   "papers_with_doi": 56,
   "scholar_citations": 656
@@ -260,7 +260,7 @@
   },
   {
    "month": "2026-01",
-   "count": 15
+   "count": 16
   },
   {
    "month": "2026-02",
@@ -354,7 +354,7 @@
    "year": 2026,
    "self": 3,
    "collaborator": 38,
-   "independent": 102
+   "independent": 103
   }
  ],
  "venues": [
@@ -615,16 +615,6 @@
    "influential": 0
   },
   {
-   "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
-   "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
-   "year": 2025,
-   "venue": "Ocean Engineering",
-   "scholar": 19,
-   "found": 17,
-   "recent": 11,
-   "influential": 0
-  },
-  {
    "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
    "title": "The influence of directional spreading on rogue waves triggered by abrupt depth transitions",
    "year": 2023,
@@ -632,6 +622,16 @@
    "scholar": 22,
    "found": 17,
    "recent": 11,
+   "influential": 0
+  },
+  {
+   "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+   "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+   "year": 2025,
+   "venue": "Ocean Engineering",
+   "scholar": 19,
+   "found": 17,
+   "recent": 10,
    "influential": 0
   },
   {
@@ -735,6 +735,16 @@
    "influential": 0
   },
   {
+   "id": "dofRHEwAAAAJ:M3NEmzRMIkIC",
+   "title": "RTide: Automating the tidal response method",
+   "year": 2025,
+   "venue": "JGR: Machine Learning and Computation",
+   "scholar": 14,
+   "found": 8,
+   "recent": 5,
+   "influential": 0
+  },
+  {
    "id": "dofRHEwAAAAJ:iH-uZ7U-co4C",
    "title": "Phase manipulation to analyse different types of non-linearity using water waves as a case study",
    "year": 2025,
@@ -761,16 +771,6 @@
    "venue": "Physics of Fluids",
    "scholar": 13,
    "found": 13,
-   "recent": 4,
-   "influential": 0
-  },
-  {
-   "id": "dofRHEwAAAAJ:M3NEmzRMIkIC",
-   "title": "RTide: Automating the tidal response method",
-   "year": 2025,
-   "venue": "JGR: Machine Learning and Computation",
-   "scholar": 14,
-   "found": 7,
    "recent": 4,
    "influential": 0
   },

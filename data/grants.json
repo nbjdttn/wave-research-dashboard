@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T11:49:56Z",
+ "generated_at": "2026-12-28T06:59:41Z",
  "counts": {
   "scanned": {
    "ukri_open": 126,
-   "ukri_past": 523,
+   "ukri_past": 522,
    "eu": 109,
    "schemes": 39
   },
@@ -5661,26 +5661,25 @@
   "ukri": {
    "ok": true,
    "count": 126,
-   "checked": "2026-12-27T11:49:56Z",
-   "last_success": "2026-12-27T11:49:56Z"
+   "checked": "2026-12-28T06:59:41Z",
+   "last_success": "2026-12-28T06:59:41Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-27T11:49:56Z",
-   "last_success": "2026-12-27T11:49:56Z"
+   "checked": "2026-12-28T06:59:41Z",
+   "last_success": "2026-12-28T06:59:41Z"
   },
   "eu": {
-   "ok": false,
+   "ok": true,
    "count": 109,
-   "checked": "2026-12-27T11:49:56Z",
-   "last_success": "2026-12-24T12:29:05Z",
-   "note": "api.tech.ec.europa.eu: HTTP 504 for https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+   "checked": "2026-12-28T06:59:41Z",
+   "last_success": "2026-12-28T06:59:41Z"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-27T11:49:56Z"
+   "checked": "2026-12-28T06:59:41Z"
   }
  },
  "ai": {
