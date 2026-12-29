@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 129
+  "with_bullets": 130
  },
  "window_days": 120,
  "new_days": 10,
@@ -7084,7 +7084,10 @@
    "in_press": false,
    "news_date": "2026-11-20",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Submarine-cable DAS off Sicily records a Mediterranean secondary microseism episode",
+    "Shelf bathymetry refracts the wavefield, shifting its apparent direction from model sources"
+   ]
   },
   {
    "id": "bec115650f3d",

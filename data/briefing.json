@@ -1,19 +1,13 @@
 {
- "generated_at": "2026-12-28T07:20:00Z",
+ "generated_at": "2026-12-29T07:15:00Z",
  "by": "Claude (agent pass)",
- "headline": "Leverhulme fellowships open 1 January",
+ "headline": "Leverhulme fellowships open on Friday",
  "items": [
   {
    "kind": "funding",
    "title": "Leverhulme Early Career Fellowships open 1 January",
    "text": "Trust deadline 18 February; ask your research office for the faculty's internal deadline.",
    "url": "#funding/scheme-leverhulme-early-career-fellowships"
-  },
-  {
-   "kind": "deadline",
-   "title": "ONR Long Range BAA extended to 31 March",
-   "text": "Full proposals under N0001425SB001 now accepted until 23:59 EST on 31 March 2027, not 31 December.",
-   "url": "#funding/scheme-onr-global"
   },
   {
    "kind": "funding",
@@ -23,9 +17,15 @@
   },
   {
    "kind": "paper",
-   "title": "Certified neural networks compute nonlinear gravity-capillary waves",
-   "text": "PINNs reach near-machine-precision residuals, recover Stokes, Crapper and Wilton waves, and find new high-amplitude candidates, certified by interval arithmetic.",
-   "url": "https://doi.org/10.48550/arxiv.2611.07395"
+   "title": "Real-variable equation tracks deep-water waves through focusing",
+   "text": "Simson's canonical transformation gives a unidirectional equation recovering third-order Stokes waves, Dysthe and breathers, and following Euler at moderate steepness.",
+   "url": "https://doi.org/10.1017/jfm.2026.12307"
+  },
+  {
+   "kind": "paper",
+   "title": "DeepONet surrogate predicts SWAN bulk wave parameters",
+   "text": "At Duck, North Carolina it runs four orders of magnitude faster, with 1.91% relative error in wave height.",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.127866"
   }
  ]
 }
