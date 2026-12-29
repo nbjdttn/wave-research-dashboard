@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T14:18:54Z",
+ "generated_at": "2026-12-29T06:58:02Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 130
+  "with_bullets": 129
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 299,
-   "checked": "2026-12-28T14:12:49Z"
+   "checked": "2026-12-29T06:52:34Z"
   },
   "arxiv": {
-   "ok": true,
-   "added": 392,
-   "checked": "2026-12-28T14:15:18Z"
+   "ok": false,
+   "note": "export.arxiv.org: HTTP 429 for https://export.arxiv.org/api/query",
+   "checked": "2026-12-29T06:54:02Z"
   },
   "crossref": {
    "ok": true,
-   "added": 437,
-   "checked": "2026-12-28T14:18:41Z"
+   "added": 440,
+   "checked": "2026-12-29T06:57:52Z"
   },
   "openalex": {
    "ok": true,
-   "added": 286,
-   "checked": "2026-12-28T14:18:46Z"
+   "added": 293,
+   "checked": "2026-12-29T06:57:57Z"
   },
   "citing": {
    "ok": true,
-   "added": 34,
-   "checked": "2026-12-28T14:18:46Z"
+   "added": 35,
+   "checked": "2026-12-29T06:57:57Z"
   }
  },
  "counts": {
-  "candidates": 1448,
+  "candidates": 1090,
   "kept": 189,
   "citing": 49,
-  "new": 45
+  "new": 42
  },
  "papers": [
   {
@@ -307,7 +307,7 @@
     "Crossref",
     "OpenAlex"
    ],
-   "score": 92,
+   "score": 93,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
     "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
@@ -428,57 +428,6 @@
    ]
   },
   {
-   "id": "7daee1c75d6e",
-   "title": "On Modelling the Scattering of Highly Nonlinear Transient Water Waves Due to Surface-Piercing Cylinder. Part I: Formulations and Verifications",
-   "authors": [
-    "Qian-Yue Chen",
-    "Jing-Hua Wang",
-    "Dai-Meng Shang",
-    "Xian-Long Lin"
-   ],
-   "author_count": 4,
-   "venue": "arXiv",
-   "date": "2026-11-02",
-   "year": 2026,
-   "abstract": "The presence of extreme ocean waves poses substantial threats to the safety of marine engineering applications and navigational activities. Accurate prediction of the nonlinear wave loads on offshore structures in large-diameter cylindrical configuration, such as monopile wind turbines and platform columns, requires a robust solution to the high-order wave diffraction problem. This paper introduces a novel, highly nonlinear time-domain numerical pseudo-spectrum model based on potential flow theory. By leveraging the Fredholm integral equation of the second kind and Legendre polynomials, a distinct efficient solver for computing the velocity potential on the cylinder surface and vertical velocity at free surface is developed. The present method is verified by comparing with a direct approach based on Fourier transform and established theoretical models for simulating the scattering of small steepness uniform waves. The convergence and computational efficiency of the present method is also demonstrated. The validation of the new model for simulating highly nonlinear transient water waves will be reported in Part II. The proposed model provides a powerful and efficient new framework for analyzing high-order nonlinear wave diffraction and hydrodynamic loads, with significant implications for both scientific research and the engineering design of coastal and offshore structures.",
-   "url": "https://www.semanticscholar.org/paper/94da2e0e82b8497282b07e3887075872283486e0",
-   "pdf_url": "https://arxiv.org/pdf/2611.02369v1",
-   "doi": null,
-   "arxiv": "2611.02369",
-   "sources": [
-    "Semantic Scholar",
-    "arXiv"
-   ],
-   "score": 87,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
-    "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
-    "year": 2025
-   },
-   "matched": [
-    "nonlinear wave",
-    "water wave",
-    "ocean wave",
-    "wave load",
-    "monopile",
-    "free surface"
-   ],
-   "focus": "domain",
-   "cites": [
-    "dofRHEwAAAAJ:YFjsv_pBGBYC",
-    "dofRHEwAAAAJ:aqlVkmm33-oC"
-   ],
-   "coauthor": "Jinghua Wang",
-   "first_seen": "2026-12-18",
-   "in_press": false,
-   "news_date": "2026-11-02",
-   "is_new": false,
-   "bullets": [
-    "Developed fully nonlinear pseudo-spectral potential-flow model for cylinder wave diffraction",
-    "Verified against Fourier-based and theoretical solutions; efficient and convergent"
-   ]
-  },
-  {
    "id": "a2f2aee19c0f",
    "title": "FROM WAVE MODEL TO NUMERICAL WAVE TANK - BRIDGING LENGTH SCALES WITH REEF3D::NHFLOW",
    "authors": [
@@ -496,7 +445,7 @@
    "year": 2026,
    "abstract": "NHFLOW is a non-hydrostatic coastal wave model that solves the three-dimensional Navier-Stokes equations. It captures phase-resolved wave phenomena including diffraction, refraction, shoaling, and breaking. Built around shock-capturing and conservative discretization methods, NHFLOW exhibits high numerical stability even for steep and breaking waves. High-order flux reconstruction combined with a pressure correction scheme ensures good dispersion properties, and full MPI parallelization allows efficient simulations over large coastal areas. Its capabilities have been validated for both experimental and real-world cases, focusing on wave modeling over horizontal domains extending several kilometers. In contrast, high-resolution computational fluid dynamics (CFD) models, often termed numerical wave tanks (NWTs), simulate near-field wave hydrodynamics around structures using two-phase interface-capturing methods such as level set or volume-of-fluid approaches. Many coastal engineering applications require coupling between large-scale wave fields and near-field hydrodynamics, motivating the development of strategies to provide realistic wave boundary conditions from wave models to NWTs. This contribution presents a novel multi-scale approach: NHFLOW is used to simulate both large-scale wave propagation and near-field wave-structure interactions within a single model. Building on pr",
    "url": "https://doi.org/10.9753/icce.v39.waves.55",
-   "pdf_url": "https://doi.org/10.9753/icce.v39.waves.55",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14890/14161",
    "doi": "10.9753/icce.v39.waves.55",
    "arxiv": null,
    "sources": [
@@ -719,6 +668,195 @@
    ]
   },
   {
+   "id": "1eff80ef3462",
+   "title": "Higher-Harmonic Vertical Wave Forces on a Fixed Axisymmetric Body with the Waterline on a Cylindrical or Conical Section",
+   "authors": [
+    "Aritra Kumar Saha",
+    "Jia-Lin Han",
+    "M. Murai"
+   ],
+   "author_count": 3,
+   "venue": "Journal of Marine Science and Engineering",
+   "date": "2026-12-06",
+   "year": 2026,
+   "abstract": "For offshore structures whose waterplane area varies with the free-surface elevation, the vertical wave force can contain higher harmonics that linear diffraction analysis does not represent. In this study, the vertical force on a fixed, axisymmetric cylinder–cone model was measured in deep-water regular waves at eight periods (wavelength-to-diameter ratio λ/D = 3.02–8.09) with nine amplitudes each. The still waterline was placed either on the vertical cylinder or on a cone inclined at 40° from the vertical. For the cylindrical waterline, the first harmonic carried a median of 98.5–99.8% of the force variance at all periods except the shortest. For the conical waterline, the first-harmonic force decreased at intermediate wavelengths, and the second harmonic carried up to 47% of the force variance. This second-harmonic force was reproduced with a median deviation of 12% by a two-term force model, linear in the second-harmonic and quadratic in the first-harmonic wave amplitude, in which the quadratic term showed the larger contribution. At λ/D = 4.89, the third-harmonic force for the conical waterline increased approximately with the cube of the first-harmonic amplitude. A matrix model with nine amplitude inputs reproduced all tests exactly, but its coefficients changed by a median of 23–128% when the wave cycles were resampled, compared with 2–24% for three inputs, and its leave",
+   "url": "https://doi.org/10.3390/jmse14232362",
+   "pdf_url": "https://www.mdpi.com/2077-1312/14/23/2362/pdf",
+   "doi": "10.3390/jmse14232362",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar",
+    "OpenAlex"
+   ],
+   "score": 82,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
+    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
+    "year": 2024
+   },
+   "matched": [
+    "wave load",
+    "wave force",
+    "vertical cylinder",
+    "free surface",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-26",
+   "in_press": false,
+   "news_date": "2026-12-06",
+   "is_new": false,
+   "bullets": [
+    "Vertical wave forces measured on a fixed cylinder–cone body in regular waves",
+    "With a conical waterline, the second harmonic carried up to 47% of force variance",
+    "A two-term model reproduced the second-harmonic force within 12% median deviation"
+   ]
+  },
+  {
+   "id": "7daee1c75d6e",
+   "title": "On Modelling the Scattering of Highly Nonlinear Transient Water Waves Due to Surface-Piercing Cylinder. Part I: Formulations and Verifications",
+   "authors": [
+    "Qian-Yue Chen",
+    "Jing-Hua Wang",
+    "Dai-Meng Shang",
+    "Xian-Long Lin"
+   ],
+   "author_count": 4,
+   "venue": null,
+   "date": "2026-11-02",
+   "year": 2026,
+   "abstract": "The presence of extreme ocean waves poses substantial threats to the safety of marine engineering applications and navigational activities. Accurate prediction of the nonlinear wave loads on offshore structures in large-diameter cylindrical configuration, such as monopile wind turbines and platform columns, requires a robust solution to the high-order wave diffraction problem. This paper introduces a novel, highly nonlinear time-domain numerical pseudo-spectrum model based on potential flow theory. By leveraging the Fredholm integral equation of the second kind and Legendre polynomials, a distinct efficient solver for computing the velocity potential on the cylinder surface and vertical velocity at free surface is developed. The present method is verified by comparing with a direct approach based on Fourier transform and established theoretical models for simulating the scattering of small steepness uniform waves. The convergence and computational efficiency of the present method is also demonstrated. The validation of the new model for simulating highly nonlinear transient water waves will be reported in Part II. The proposed model provides a powerful and efficient new framework for analyzing high-order nonlinear wave diffraction and hydrodynamic loads, with significant implications for both scientific research and the engineering design of coastal and offshore structures.",
+   "url": "https://www.semanticscholar.org/paper/94da2e0e82b8497282b07e3887075872283486e0",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.02369",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 82,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
+    "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
+    "year": 2025
+   },
+   "matched": [
+    "nonlinear wave",
+    "water wave",
+    "ocean wave",
+    "wave load",
+    "monopile",
+    "free surface"
+   ],
+   "focus": "domain",
+   "cites": [
+    "dofRHEwAAAAJ:YFjsv_pBGBYC",
+    "dofRHEwAAAAJ:aqlVkmm33-oC"
+   ],
+   "coauthor": "Jinghua Wang",
+   "first_seen": "2026-12-18",
+   "in_press": false,
+   "news_date": "2026-11-02",
+   "is_new": false,
+   "bullets": [
+    "Developed fully nonlinear pseudo-spectral potential-flow model for cylinder wave diffraction",
+    "Verified against Fourier-based and theoretical solutions; efficient and convergent"
+   ]
+  },
+  {
+   "id": "83c838ac6081",
+   "title": "Operator learning for predicting bulk wave parameters of spectral wave models",
+   "authors": [
+    "Shukai Cai",
+    "Sourav Dutta",
+    "Mark Loveland",
+    "Eirik Valseth",
+    "Peter Rivera-Casillas",
+    "Corey Trahan",
+    "Clint Dawson"
+   ],
+   "author_count": 7,
+   "venue": "Ocean Engineering",
+   "date": "2026-10",
+   "year": 2026,
+   "abstract": "The impact of wave-induced forcing on the mean water level and nearshore currents is typically modeled through excess momentum fluxes, also known as radiation stresses, and their spatial gradients. Accurate storm surge prediction requires coupled circulation and wave models, but the high computational cost of numerical wave models limits their temporal resolution. In this work, we explore a proof-of-concept application of Deep Operator Networks (DeepONets) as a surrogate for the Simulating WAves Nearshore (SWAN) numerical wave model. Unlike grid-dependent surrogate models, DeepONets learn the underlying continuous operator, and thus, can provide highly efficient prediction while enabling discretization-invariant inference. The proposed surrogate model is evaluated using two distinct 1-D and 2-D steady-state numerical examples with variable boundary wave conditions and wind fields. When applied to a realistic numerical example of steady-state wave simulation in Duck, NC, the DeepONet surrogate improves computational efficiency by four orders of magnitude. Furthermore, the model demonstrates consistently high accuracy in predicting the significant wave height and the x- and y- components of the radiation stress gradient, by achieving relative L 2 errors bounded by 1.91%, 10.98%, and 6.88%, respectively, across all unseen test scenarios.",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.127866",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0029801826037005/pdf",
+   "doi": "10.1016/j.oceaneng.2026.127866",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "score": 81,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:hMod-77fHWUC",
+    "title": "Machine learning approximations for fast and accurate prediction of nonlinear four‐wave interactions in spectral wave models",
+    "year": 2026
+   },
+   "matched": [
+    "spectral wave model",
+    "storm surge",
+    "wave height",
+    "wave model",
+    "surrogate model"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-29",
+   "in_press": false,
+   "news_date": "2026-10-01",
+   "is_new": false,
+   "bullets": [
+    "Trained DeepONet surrogate for SWAN on 1-D and 2-D steady cases",
+    "Duck, NC case: four orders of magnitude faster computation",
+    "Relative L2 errors: wave height 1.91%, radiation stress gradients 10.98%, 6.88%"
+   ]
+  },
+  {
+   "id": "d4caba8355c6",
+   "title": "Merging process for capillary waves in finite systems and energy cascade",
+   "authors": [
+    "A. Korotkevich"
+   ],
+   "author_count": 1,
+   "venue": null,
+   "date": "2026-12-12",
+   "year": 2026,
+   "abstract": "We consider merging of two capillary waves into one -- one of two leading capillary waves interaction processes, which is responsible for the famous Zakharov-Filonenko direct energy cascade, special case of Kolmogorov-Zakharov wave turbulence cascade, known since middle of 1960s. On a discrete grid of wavenumbers, natural for finite laboratory basins and numerical simulations, resonant three-wave processes of nonlinear interactions -- merging of two waves into one and decay of a wave into pair of waves, are realized only due to nonlinear broadening of the resonant curve. We examine how average steepness $\\mu$ of the surface, characteristic nonlinearity measure in the system, influences the realization of these processes for the Kolmogorov-Zakharov cascade. It is shown, that the dynamic range of wavenumbers for inertial interval of the cascade is finite and scales with the steepness as $\\sim\\mu^{8/3}$.",
+   "url": "https://www.semanticscholar.org/paper/9d4f8f77cde01583b3cc410a268ab8866c66e629",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2612.19536",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 81,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+    "year": 2021
+   },
+   "matched": [
+    "wave turbulence",
+    "turbulence",
+    "nonlinear interaction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-29",
+   "in_press": false,
+   "news_date": "2026-12-12",
+   "is_new": false,
+   "bullets": [
+    "Three-wave merging of capillary waves examined on discrete wavenumber grids",
+    "Inertial-range width of the cascade scales with steepness as μ^(8/3)"
+   ]
+  },
+  {
    "id": "cfa249873e62",
    "title": "NUMERICAL STUDY OF STATISTICS EVOLUTION FOR STRONGLY NONLINEAR WAVES OVER A SLOPING BOTTOM",
    "authors": [
@@ -766,53 +904,6 @@
    "bullets": [
     "Fully nonlinear potential-flow simulations of irregular waves over a 1:50 slope",
     "Captures beyond-second-order statistics offshore and mid-depth; departures appear near breaking"
-   ]
-  },
-  {
-   "id": "f5596521b5cb",
-   "title": "NUMERICAL SIMULATION AND EXPERIMENTAL STUDY ON WAVE AMPLIFICATION BY TURBULENT WIND",
-   "authors": [
-    "Hikaru Shitara",
-    "Kosuke Sasaki",
-    "Renma Hirano",
-    "Yudai Aoki",
-    "Akihiro Chiba",
-    "R. Nakamura"
-   ],
-   "author_count": 6,
-   "venue": "Coastal Engineering Proceedings",
-   "date": "2026-12-21",
-   "year": 2026,
-   "abstract": "This study employed OpenFOAM(R) and OlaFOAM(R) to simulate a wave propagation over water flume and to evaluate the interaction between wind and waves during the growth process of wind-waves. In addition, the validity of the numerical results was verified by compared with experimental results. The model scale was set to 1/40 based on Froude similarity, mesh consisting of 2.5 million cells, had a resolution of Delta_y = 0.05 m and Delta_z = 0.02 m, with the refined region near initial water level having cell dimensions half that size. Wind velocities and wave conditions are set as follows: inflow wind velocities of Vair = 0 m/s and 5 m/s, regular stokes I wave, wave height of 0.16 m, wave period of 1.570 s, and a single paddle. The significant wave height was calculated from the wave elevation data obtained in both the experiments and the simulations, and the results were evaluated based on the amplification ratio of the significant wave height. As a result of wave breaking, the amplification ratio was less than 1 downstream of the breaking point. The amplification ratio due to wind conditions was limited to about 0.01 in the simulation, whereas in the experiment, wave breaking occurred further upstream. As a result, the simulation results implied that it could catch the effects of wind on waves, however, it is necessary to investigate these effects as an increase of cases in num",
-   "url": "https://doi.org/10.9753/icce.v39.waves.28",
-   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14863/14134",
-   "doi": "10.9753/icce.v39.waves.28",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 81,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:blknAaTinKkC",
-    "title": "Experimental design and analysis of the evolution of unidirectional wind wave interaction",
-    "year": 2025
-   },
-   "matched": [
-    "wave breaking",
-    "wind wave",
-    "wave height",
-    "wave propagation"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-26",
-   "in_press": false,
-   "news_date": "2026-12-21",
-   "is_new": true,
-   "bullets": [
-    "OpenFOAM and OlaFOAM simulate wind-forced wave growth, checked against flume tests",
-    "Simulated wind amplification was only about 1%; lab waves broke further upstream"
    ]
   },
   {
@@ -865,49 +956,6 @@
     "U-Net bias correction of WAVEWATCH III wave height, western North Pacific",
     "Overall RMSE reduced from 0.37 to 0.24 m",
     "Above 6 m, RMSE and bias cut 22% and 46%"
-   ]
-  },
-  {
-   "id": "c08b6c1ad997",
-   "title": "Spatiotemporal Reconstruction of Ocean Wave Fields from Sparse Measurement Probes",
-   "authors": [
-    "Lars ten Hacken",
-    "Fazlolah Mohaghegh",
-    "M. R. Alam"
-   ],
-   "author_count": 3,
-   "venue": null,
-   "date": "2026-11-28",
-   "year": 2026,
-   "abstract": "Phase-resolved reconstruction estimates ocean wave fields from sparse local measurements. We couple Linear Wave Theory with a corrected dispersion relation (LWT-CDR) to a stochastic Ensemble Kalman Filter (EnKF) with covariance localization, adaptive inflation, and spectral filtering. Nonlinear HOS-Ocean simulations provide synthetic references for unidirectional JONSWAP seas with $T_p=8$ s and steepness $\\varepsilon=0.025$-$0.10$. We examine probe number, spacing, motion, measurement noise, assimilation interval, and open boundaries. With four probes over $10\\lambda_p$, assimilated every $T_p/16$, late-time RMSE normalized by empirical $H_s$ is $0.0750\\pm0.0035$ at $\\varepsilon=0.10$ in the periodic domain (mean and population standard deviation over 18 realizations). A separate open-boundary synthetic test gives $0.0640\\pm0.0032$ under different noise and boundary conditions. CDR reduces the high-steepness error by $25.9\\%$ and $32.1\\%$, respectively, relative to uncorrected linear propagation. Counter-wave probes remain close to fixed-probe performance, whereas co-moving probes near peak group velocity degrade most. Single-thread reconstruction runs approximately $309\\times$ and $156\\times$ faster than real time, respectively. These results show that a linear model with corrected dispersion provides a favorable accuracy-efficiency trade-off for phase-resolved reconstruction ",
-   "url": "https://www.semanticscholar.org/paper/9fc9b75d15b973a3cef87f962ecd536bf69e0447",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2612.19104",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 80,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "ocean wave",
-    "phase resolved",
-    "wave field"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-25",
-   "in_press": false,
-   "news_date": "2026-11-28",
-   "is_new": false,
-   "bullets": [
-    "Ensemble Kalman filter with corrected linear dispersion reconstructs waves from sparse probes",
-    "Dispersion correction cut high-steepness reconstruction error by 26–32%"
    ]
   },
   {
@@ -1741,6 +1789,49 @@
    "bullets": null
   },
   {
+   "id": "1d49f268950f",
+   "title": "Learning closures for wave breaking from sparse observations in the surf zone",
+   "authors": [
+    "Mingjin Lou",
+    "Ze Dong"
+   ],
+   "author_count": 2,
+   "venue": "SSRN Electronic Journal",
+   "date": "2026-12-02",
+   "year": 2026,
+   "abstract": "Wave heights landward of a sandbar depend on both the incident waves and the energy lost as they cross the bar, making these effects difficult to separate using wave height alone. We review observations that distinguish these effects and test breaking models trained on simulated wave heights against field estimates of loss. We evaluate the models using radar observations from three storms at Sylt and Duck and pressure records from six eligible drone hovers at Torrey Pines. With measured peak periods and the initial training suite, the neural correction to the Battjes-Janssen law reduced mean absolute error against landward radar estimates of loss by 0.12 to 0.15 kW/m relative to a smooth correction with three coefficients. Its advantage over a 13-coefficient polynomial with interaction terms was below 0.012 kW/m in every storm. All three 95% intervals from resampling 12 h blocks included zero, and changing the training suite reversed the ranking in some storms. A prescribed breaking index that varies with relative depth outperformed the network in both Duck storms. At Torrey Pines, when the measured wave height at the seaward pressure gauge set the boundary, the same index gave the smallest error in the wave energy flux drop between the two gauges and in the flux at the shoreward gauge alone, for both period definitions. These comparisons show how flexible baselines and measure",
+   "url": "https://doi.org/10.2139/ssrn.7767098",
+   "pdf_url": "https://doi.org/10.2139/ssrn.7767098",
+   "doi": "10.2139/ssrn.7767098",
+   "arxiv": "2612.19113",
+   "sources": [
+    "Semantic Scholar",
+    "OpenAlex"
+   ],
+   "score": 72,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
+    "title": "Discovering boundary equations for wave breaking using machine learning",
+    "year": 2024
+   },
+   "matched": [
+    "wave breaking",
+    "wave energy",
+    "wave height"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-26",
+   "in_press": false,
+   "news_date": "2026-12-02",
+   "is_new": false,
+   "bullets": [
+    "Neural corrections to Battjes–Janssen breaking tested against field data at three beaches",
+    "Gains over simple corrections were small; a depth-varying breaking index often did better"
+   ]
+  },
+  {
    "id": "fc7907e899a9",
    "title": "ATTENUATION OF INFRAGRAVITY WAVES BY SALTMARSHES DURING TROPICAL CYCLONES",
    "authors": [
@@ -2024,49 +2115,6 @@
    ]
   },
   {
-   "id": "1d49f268950f",
-   "title": "Learning closures for wave breaking from sparse observations in the surf zone",
-   "authors": [
-    "Mingjin Lou",
-    "Ze Dong"
-   ],
-   "author_count": 2,
-   "venue": "SSRN Electronic Journal",
-   "date": "2026-12-02",
-   "year": 2026,
-   "abstract": "Wave heights landward of a sandbar depend on both the incident waves and the energy lost as they cross the bar, making these effects difficult to separate using wave height alone. We review observations that distinguish these effects and test breaking models trained on simulated wave heights against field estimates of loss. We evaluate the models using radar observations from three storms at Sylt and Duck and pressure records from six eligible drone hovers at Torrey Pines. With measured peak periods and the initial training suite, the neural correction to the Battjes-Janssen law reduced mean absolute error against landward radar estimates of loss by 0.12 to 0.15 kW/m relative to a smooth correction with three coefficients. Its advantage over a 13-coefficient polynomial with interaction terms was below 0.012 kW/m in every storm. All three 95% intervals from resampling 12 h blocks included zero, and changing the training suite reversed the ranking in some storms. A prescribed breaking index that varies with relative depth outperformed the network in both Duck storms. At Torrey Pines, when the measured wave height at the seaward pressure gauge set the boundary, the same index gave the smallest error in the wave energy flux drop between the two gauges and in the flux at the shoreward gauge alone, for both period definitions. These comparisons show how flexible baselines and measure",
-   "url": "https://doi.org/10.2139/ssrn.7767098",
-   "pdf_url": "https://doi.org/10.2139/ssrn.7767098",
-   "doi": "10.2139/ssrn.7767098",
-   "arxiv": "2612.19113",
-   "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
-   ],
-   "score": 71,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
-    "title": "Discovering boundary equations for wave breaking using machine learning",
-    "year": 2024
-   },
-   "matched": [
-    "wave breaking",
-    "wave energy",
-    "wave height"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-26",
-   "in_press": false,
-   "news_date": "2026-12-02",
-   "is_new": false,
-   "bullets": [
-    "Neural corrections to Battjes–Janssen breaking tested against field data at three beaches",
-    "Gains over simple corrections were small; a depth-varying breaking index often did better"
-   ]
-  },
-  {
    "id": "aa0f74991723",
    "title": "A NEW 2D HORIZONTAL FREE-SURFACE-FLOW MODEL WITH HIGHER-ORDER ELEMENTS",
    "authors": [
@@ -2252,45 +2300,6 @@
    ]
   },
   {
-   "id": "735b8f0072f7",
-   "title": "Simulation of capillary wave kinetics in a turbulent state",
-   "authors": [
-    "E. Kochurin",
-    "A. Korotkevich"
-   ],
-   "author_count": 2,
-   "venue": "arXiv.org",
-   "date": "2026-12-11",
-   "year": 2026,
-   "abstract": "This work numerically investigates the kinetics of nonlinear capillary waves in the turbulent regime of motion. Despite the significant advances in the theory of weak turbulence, direct verification of kinetic equations remains an open problem for most systems. This is due, on the one hand, to the incompatibility of existing approaches (for example, the Resio-Tracy algorithm and its modifications, which use uneven logarithmic frequency grids) with the uniform grids of wave vectors used in direct numerical modeling, and, on the other hand, to the influence of the discreteness of the step in wavenumbers $Δk$ (finite-size effects). The paper presents and verifies a new numerical algorithm for solving the kinetic equation for capillary waves propagating on the two-dimensional surface of a three-dimensional fluid, which uses a uniform lattice of wave vectors with an arbitrary step $Δk$ in each direction. The algorithm is based on the calculation of the collision integral directly on the resonant interaction curve. Time integration is performed using the Runge-Kutta-Fehlberg method of 4/5 order with an adaptive time step and splitting by physical processes (dissipation and pumping of energy). This approach allows for the calculation of anisotropic and non-stationary distributions of wave action. The developed algorithm reproduces the theoretical Zakharov-Filonenko spectrum with high ",
-   "url": "https://doi.org/10.48550/arxiv.2612.18493",
-   "pdf_url": "https://arxiv.org/pdf/2612.18493",
-   "doi": "10.48550/arxiv.2612.18493",
-   "arxiv": "2612.18493",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 70,
-   "similar_to": null,
-   "matched": [
-    "kinetic equation",
-    "wave action",
-    "turbulence",
-    "resonant interaction"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-28",
-   "in_press": false,
-   "news_date": "2026-12-11",
-   "is_new": false,
-   "bullets": [
-    "New kinetic-equation solver for capillary-wave turbulence on uniform wavevector grids",
-    "Collision integral computed directly on the resonance curve, handling anisotropic spectra"
-   ]
-  },
-  {
    "id": "4eec30c04b93",
    "title": "Modulational instabilities of short-crested waves due to crossing seas in deep water",
    "authors": [
@@ -2332,6 +2341,53 @@
    "bullets": [
     "Coupled NLS analysis of modulational instability of short-crested waves from crossing seas",
     "Agrees with Euler and Zakharov results at low steepness, diverging as steepness grows"
+   ]
+  },
+  {
+   "id": "d45258e39ac2",
+   "title": "INFRA-GRAVITY WAVE STUDY FOR A NEW FLOATING TERMINAL",
+   "authors": [
+    "Yang Zhang",
+    "B. Paparis",
+    "A. Bayram",
+    "Daniela Ostrovsky"
+   ],
+   "author_count": 4,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "An integrated field measurement and numerical modeling study of Infra-gravity (IG) waves was conducted for a proposed floating terminal and port complex offshore of Hadera, Israel. Two ADCPs were deployed for two months at offshore (20m depth) and nearshore (8m) locations to collect wave data, with particular emphasis on IG waves. Measured data showed that IG wave heights increase with short wave energy and become significant during storm events, reaching approximately 0.8m at the nearshore station during the largest recorded storm. The observed relationship between IG and short-wave height was found to be close to quadratic, consistent with bound long wave theory. A phase-resolving Boussinesq wave model was developed to simulate IG wave generation, propagation, and transformation within the study area. The model employed a customized frequency-dependent filter layer in the surf zone to represent the short-wave breaking and runup processes to improve model efficiency and stability while retaining the long-wave physics. Calibration and validation against the field measurements demonstrated good agreement for both IG wave heights and spectral characteristics. The validated model was subsequently applied to evaluate IG wave conditions within the proposed port basin and around the floating terminal. Wave transmission beneath the floating terminal was explicitly considered in the si",
+   "url": "https://doi.org/10.9753/icce.v39.papers.37",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14819/14090",
+   "doi": "10.9753/icce.v39.papers.37",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 70,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:mVmsd5A6BfQC",
+    "title": "An investigation of high-order harmonics in the pressure field around a vertical cylinder in steep wave conditions",
+    "year": 2024
+   },
+   "matched": [
+    "wave breaking",
+    "wave energy",
+    "wave height",
+    "wave impact",
+    "wave model",
+    "wave climate"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-25",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": true,
+   "bullets": [
+    "ADCP data and a Boussinesq model assess infragravity waves offshore Hadera, Israel",
+    "IG height reached 0.8 m in storms, roughly quadratic in short-wave height"
    ]
   },
   {
@@ -2523,94 +2579,48 @@
    ]
   },
   {
-   "id": "d45258e39ac2",
-   "title": "INFRA-GRAVITY WAVE STUDY FOR A NEW FLOATING TERMINAL",
+   "id": "8cd63f4337ae",
+   "title": "UNCERTAINTIES OF WAVE OVERTOPPING ON COMPOSITE VERTICAL BREAKWATERS",
    "authors": [
-    "Yang Zhang",
-    "B. Paparis",
-    "A. Bayram",
-    "Daniela Ostrovsky"
+    "C. Cecioni",
+    "A. Romano",
+    "Matteo Centorami",
+    "G. Bellotti"
    ],
    "author_count": 4,
    "venue": "Coastal Engineering Proceedings",
    "date": "2026-12-21",
    "year": 2026,
-   "abstract": "An integrated field measurement and numerical modeling study of Infra-gravity (IG) waves was conducted for a proposed floating terminal and port complex offshore of Hadera, Israel. Two ADCPs were deployed for two months at offshore (20m depth) and nearshore (8m) locations to collect wave data, with particular emphasis on IG waves. Measured data showed that IG wave heights increase with short wave energy and become significant during storm events, reaching approximately 0.8m at the nearshore station during the largest recorded storm. The observed relationship between IG and short-wave height was found to be close to quadratic, consistent with bound long wave theory. A phase-resolving Boussinesq wave model was developed to simulate IG wave generation, propagation, and transformation within the study area. The model employed a customized frequency-dependent filter layer in the surf zone to represent the short-wave breaking and runup processes to improve model efficiency and stability while retaining the long-wave physics. Calibration and validation against the field measurements demonstrated good agreement for both IG wave heights and spectral characteristics. The validated model was subsequently applied to evaluate IG wave conditions within the proposed port basin and around the floating terminal. Wave transmission beneath the floating terminal was explicitly considered in the si",
-   "url": "https://doi.org/10.9753/icce.v39.papers.37",
-   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14819/14090",
-   "doi": "10.9753/icce.v39.papers.37",
+   "abstract": "Composite vertical breakwaters are commonly used in deep waters to protect harbors, and their design must ensure safety by minimizing wave overtopping. Wave overtopping has been widely studied through physical models, field measurements, and numerical simulations, with empirical formulas and guidance manuals developed from large datasets. Among these methods, physical modeling is considered highly reliable but costly, often limiting tests to a single realization per sea state. However, for a given incident target wave energy spectrum, an infinite number of free-surface elevation time series can be generated, by randomly varying the starting phases of each harmonic components of the spectrum. The different wave sequences generated by the same target sea spectrum, can significantly affect overtopping measurements introducing uncertainty. This study presents a 2D physical modeling campaign conducted at Roma Tre University to assess the uncertainty in overtopping predictions for vertical composite breakwaters in deep water. A total of 125 tests were performed, covering five different incident wave energy spectra and varying the relative freeboard parameter R*between 0.75 and 1.5. For each spectrum, 25 tests were conducted using different random seeds. Measurements included mean overtopping discharge, percentage of overtopping waves, individual overtopping volumes, and pressure on t",
+   "url": "https://doi.org/10.9753/icce.v39.structures.31",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/15129/14400",
+   "doi": "10.9753/icce.v39.structures.31",
    "arxiv": null,
    "sources": [
     "Semantic Scholar"
    ],
    "score": 69,
    "similar_to": {
-    "id": "dofRHEwAAAAJ:mVmsd5A6BfQC",
-    "title": "An investigation of high-order harmonics in the pressure field around a vertical cylinder in steep wave conditions",
-    "year": 2024
+    "id": "dofRHEwAAAAJ:9yKSN-GCB0IC",
+    "title": "Application of phase decomposition to the analysis of random time series from wave basin tests",
+    "year": 2019
    },
    "matched": [
-    "wave breaking",
     "wave energy",
-    "wave height",
-    "wave impact",
-    "wave model",
-    "wave climate"
+    "free surface",
+    "sea state",
+    "deep water"
    ],
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-25",
+   "first_seen": "2026-12-29",
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
    "bullets": [
-    "ADCP data and a Boussinesq model assess infragravity waves offshore Hadera, Israel",
-    "IG height reached 0.8 m in storms, roughly quadratic in short-wave height"
-   ]
-  },
-  {
-   "id": "800af4f2f0b6",
-   "title": "SADDLE POINT APPROACHES TO THE PROBABILITY DENSITY OF SURFACE ELEVATIONS IN NONLINEAR SEAS",
-   "authors": [
-    "D. Fuhrman",
-    "Mathias Klahn",
-    "Yan-Yan Zhai"
-   ],
-   "author_count": 3,
-   "venue": "Coastal Engineering Proceedings",
-   "date": "2026-12-21",
-   "year": 2026,
-   "abstract": "The probability density function (PDF) of surface elevation in irregular seas is a fundamental descriptor of ocean wave statistics. At leading order the distribution is Gaussian, while nonlinear effects introduce skewness (at second order) and kurtosis (at third order). Recent work has shown that a closed-form solution exists at second order, whereas higher-order expansions satisfy a new ordinary differential equation with asymptotic solutions available for the extreme tails. However, these formulations were generally unable to determine the leading factor in the positive tail. In this study, we revisit the nonlinear PDFs using saddle point approximations. A new perturbation-based approach is developed to systematically expand the saddle points, allowing accurate evaluation of the asymptotic tail contributions. At third order, this method isolates the correct physical saddle point and yields, for the first time, an explicit expression for the leading factor in the positive tail. This result clarifies the role of kurtosis in governing extreme surface elevations and provides a more rigorous description than previous approximations. The methodology can be extended to the negative tail and to higher-order PDFs, offering a pathway toward unified nonlinear PDFs. Comparisons with numerical and experimental data will also be presented, highlighting the potential of this framework for i",
-   "url": "https://doi.org/10.9753/icce.v39.waves.75",
-   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14910/14181",
-   "doi": "10.9753/icce.v39.waves.75",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
-   ],
-   "score": 69,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:pqnbT2bcN3wC",
-    "title": "On estimating superharmonic bound waves for unidirectional water waves",
-    "year": 2026
-   },
-   "matched": [
-    "wave statistics",
-    "ocean wave",
-    "kurtosis"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-27",
-   "in_press": false,
-   "news_date": "2026-12-21",
-   "is_new": true,
-   "bullets": [
-    "Saddle point approximations for surface-elevation PDF tails in nonlinear seas",
-    "First explicit leading factor for the positive tail at third order"
+    "125 flume tests repeat five spectra with 25 random seeds each",
+    "Measures how wave sequence alone changes overtopping on composite vertical breakwaters"
    ]
   },
   {
@@ -2804,52 +2814,6 @@
    ]
   },
   {
-   "id": "448d53371386",
-   "title": "Ice-thickness based scaling of wave attenuation in sea ice: Application and assessment of wave spectra",
-   "authors": [
-    "W. Erick Rogers",
-    "Jie Yu",
-    "Jean Rabault",
-    "Ana Carrasco",
-    "Malte Müller"
-   ],
-   "author_count": 5,
-   "venue": "arXiv",
-   "date": "2026-08-31",
-   "year": 2026,
-   "abstract": "This study discusses recent advances in modeling waves in sea ice in the U.S. Navy's regional modeling system. It is applied in the marginal seas of the eastern Arctic Ocean, including the Barents Sea, Kara Sea, parts of the Greenland Sea, Norwegian Sea, and waters north of Svalbard. The focus is to assess the skills of two formulations of wave attenuation by sea ice used operationally in WAVEWATCH III. Both are derived from large field datasets, one from the Arctic and the other from the Antarctic. The new model (IC4M9) describes wave attenuation depending on the ice thickness in association with the dependence on wave frequency, while the earlier default scheme (IC4M6) omits the dependence on ice thickness. The modeling results are evaluated against the satellite wave observations from SWIM/CFOSAT and the buoy measurements from the Svalbard Marginal Ice Zone 2024 Campaign (SvalMIZ-24). The comparisons with SWIM data validate the wave model skill in regions of open water or with light ice coverage. When evaluated against the SvalMIZ-24 data, the statistical performance of IC4M9 is substantially better than that of IC4M6, showing the influence of ice thickness on waves in the MIZ. Moreover, diagnosing systematic errors in the predictions by IC4M9, we find that the ice thickness field provided by the sea ice model CICE to the wave model is biased high in the MIZ, thus penalizing",
-   "url": "https://arxiv.org/abs/2608.30590",
-   "pdf_url": "https://arxiv.org/pdf/2608.30590v1",
-   "doi": null,
-   "arxiv": "2608.30590",
-   "sources": [
-    "arXiv"
-   ],
-   "score": 67,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:u-x6o8ySG0sC",
-    "title": "The average shape of large waves in the Norwegian sea–is non-linear physics important?",
-    "year": 2019
-   },
-   "matched": [
-    "wavewatch",
-    "wave model",
-    "wave spectra"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-07",
-   "in_press": false,
-   "news_date": "2026-08-31",
-   "is_new": false,
-   "bullets": [
-    "Two WAVEWATCH III sea-ice attenuation schemes compared in eastern Arctic",
-    "Ice-thickness-dependent IC4M9 substantially beats IC4M6 against SvalMIZ-24 buoys",
-    "CICE ice thickness biased high in marginal ice zone"
-   ]
-  },
-  {
    "id": "559bb844beab",
    "title": "A design wave method for the prediction of extreme combined wind-wave loads on floating wind turbines",
    "authors": [
@@ -2948,45 +2912,48 @@
    ]
   },
   {
-   "id": "166c8cc9bb47",
-   "title": "VALIDATION OF A NEW HIGH-ORDER SHALLOW WATER WAVE MODEL IN VARIABLE WATER DEPTH",
+   "id": "00cfbc59e72e",
+   "title": "Free surfaces in turbulence: A unified framework from water surfaces to elastic solids",
    "authors": [
-    "Christos E. Papoutsellis",
-    "M. Benoît"
+    "Giulio Foggi Rota",
+    "Andrea Mazzino",
+    "Marco Edoardo Rosti"
    ],
-   "author_count": 2,
-   "venue": "Coastal Engineering Proceedings",
-   "date": "2026-12-21",
+   "author_count": 3,
+   "venue": "Journal of Fluid Mechanics",
+   "date": "2026-11-04",
    "year": 2026,
-   "abstract": "This abstract presents and validates a new high-order shallow-water wave model for variable bathymetry that preserves a Hamiltonian structure while keeping only second-order spatial derivatives. The approach combines a shallow-water-inspired ansatz with Luke's variational principle. The model equations on the free-surface elevation and potential are coupled to a two-component linear elliptic system on the horizontal plane. In 1-D tests, the model accurately simulates solitary waves shoaling over a plane beach and reflecting from a vertical wall without breaking. The study highlights improved dispersion and robust wall/bathymetry handling. Broader validation and comparisons with conventional asymptotic models will be presented at the conference.",
-   "url": "https://doi.org/10.9753/icce.v39.waves.67",
-   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14902/14173",
-   "doi": "10.9753/icce.v39.waves.67",
+   "abstract": "What do the ocean surface and a swaying flag have in common? Both are deformable surfaces exhibiting chaotic motion when exposed to turbulent flows. Whether such motion is primarily driven by flow turbulence or by nonlinear dynamics intrinsic to the surface remains debated. Surface waves can interact nonlinearly and transfer energy across scales through the cascade of wave turbulence, a behaviour observed at interfaces between otherwise quiescent fluids and in controlled laboratory experiments. They can as well induce turbulent motions in the neighbouring fluids (wave-induced-turbulence), provided the local Reynolds number is large enough. Realistic environments, however, are more complex and typically involve the simultaneous presence of wave turbulence and wave-induced turbulence with turbulence-induced waves, the dynamic relevance of which remains unclear. Here we develop a theoretical framework describing the response of a deformable surface to pressure fluctuations generated by a turbulent flow, and validate it using numerical simulations of the air–water interface in quasi-realistic conditions, complemented by simulations of a deformable rubber layer. Our linear theory, which excludes nonlinear wave–wave interactions, predicts distinct dynamical regimes depending on whether intrinsic surface dynamics emerges or whether the interface is enslaved by flow turbulence. Remarka",
+   "url": "https://doi.org/10.1017/jfm.2026.12236",
+   "pdf_url": "https://arxiv.org/pdf/2605.23166",
+   "doi": "10.1017/jfm.2026.12236",
    "arxiv": null,
    "sources": [
-    "Semantic Scholar"
+    "OpenAlex"
    ],
    "score": 67,
    "similar_to": {
-    "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
-    "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
-    "year": 2023
+    "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
+    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
+    "year": 2024
    },
    "matched": [
-    "water wave",
+    "wave-wave interaction",
+    "wave turbulence",
+    "nonlinear wave",
     "free surface",
-    "wave model"
+    "turbulence"
    ],
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-28",
+   "first_seen": "2026-12-29",
    "in_press": false,
-   "news_date": "2026-12-21",
-   "is_new": true,
+   "news_date": "2026-11-04",
+   "is_new": false,
    "bullets": [
-    "New Hamiltonian high-order shallow-water model from Luke's variational principle",
-    "Accurately simulates solitary waves shoaling on a beach and reflecting from walls"
+    "Linear theory of deformable surfaces forced by turbulent pressure fluctuations",
+    "Validated with air–water and rubber-layer simulations; predicts distinct regimes"
    ]
   },
   {
@@ -3172,6 +3139,48 @@
     "Third-order HOS simulations diagnose nonlinear dispersion and bound waves in short-crested seas",
     "Free-wave frequency rises 0.32% at peak, near third-order theory",
     "A two-lag propagator removes about half of linear theory's 90 s error"
+   ]
+  },
+  {
+   "id": "de6c3b9cb441",
+   "title": "Effects of regular waves on manoeuvring hydrodynamic derivatives of SUBOFF based on CFD-PMM simulations",
+   "authors": [
+    "F. Duan",
+    "Ning Ma",
+    "Qing Xiao",
+    "Zi-Hao Wang",
+    "Pan-Pan Han"
+   ],
+   "author_count": 5,
+   "venue": "Maritime Engineering",
+   "date": "2026-12-18",
+   "year": 2026,
+   "abstract": "Systematic numerical simulations of pure sway, pure heave, and pure yaw motions are conducted under both uniform-flow and regular-wave conditions. Based on the Reynolds-averaged Navier–Stokes equations and the realisable k-ε turbulence model, a three-dimensional numerical towing tank with a free surface is established. The forced motions of the vehicle are implemented using a planar motion mechanism to obtain time histories of hydrodynamic forces under various motion parameters and wave conditions. The interval integration method and least-squares fitting technique are used to identify and compare the main manoeuvring hydrodynamic derivatives, including translational acceleration, translational velocity, angular acceleration, and angular velocity derivatives in the sway, heave, and yaw directions. The results show that the influence of waves on the translational acceleration derivatives in the sway and heave directions is generally within 5%. However, when the vehicle motion frequency approaches the wave frequency, moment-related hydrodynamic derivatives, particularly angular acceleration derivatives, are significantly affected by wave action, with the angular acceleration derivative associated with heave motion increasing by up to 70.90%. These variations can lead to considerable inaccuracies in manoeuvrability prediction and motion control system design for underwater vehicle",
+   "url": "https://doi.org/10.1680/jmaen.26.00035",
+   "pdf_url": null,
+   "doi": "10.1680/jmaen.26.00035",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 66,
+   "similar_to": null,
+   "matched": [
+    "wave action",
+    "free surface",
+    "hydrodynamics",
+    "turbulence"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-19",
+   "in_press": false,
+   "news_date": "2026-12-18",
+   "is_new": false,
+   "bullets": [
+    "CFD planar-motion tests of SUBOFF manoeuvring derivatives in uniform flow and regular waves",
+    "Near wave frequency, the heave angular-acceleration derivative rose by up to 71%"
    ]
   },
   {
@@ -3363,51 +3372,6 @@
    ]
   },
   {
-   "id": "8133503c3b18",
-   "title": "Surface Stokes drift from compact drifting wave buoys",
-   "authors": [
-    "Alexey S. Mironov",
-    "Fabrice Collard",
-    "Gwenaele Jan",
-    "Bertrand Chapron"
-   ],
-   "author_count": 4,
-   "venue": "arXiv",
-   "date": "2026-09-18",
-   "year": 2026,
-   "abstract": "Surface Stokes drift depends strongly on the energy and directions of short waves, which are incompletely resolved by routine wave observations. We derive surface Stokes drift vectors from wave measurements collected by compact drifting buoys during three deployments in the North-East Atlantic and the Alboran Sea. The calculation uses vertical-acceleration spectra and first directional Fourier moments, which describe the mean wave direction and directional concentration at each frequency; it accounts for the Doppler shift caused by buoy motion relative to the water and adds a calibrated high-frequency tail above an intrinsic frequency of 0.7 Hz. Across 13,139 records, the median estimated speed is 0.081 m/s at a median wind speed of 6.8 m/s. Over the measured band of 0.04-1 Hz, accounting for wave directions reduces the magnitude by a median 39% relative to the unidirectional assumption. The median ratio of the parameterised tail magnitude above 0.7 Hz to the total estimated magnitude is 0.37. Comparisons with WAVEWATCH III and Copernicus Marine MFWAM show strong covariation and similar wind-dependent differences from the buoy-derived estimates. On the station-matched sample from the two Atlantic deployments, WAVEWATCH III directional spectra indicate that these differences within the compared band arise mainly from spectral levels rather than from net directional reduction. Th",
-   "url": "https://doi.org/10.1016/j.ocemod.2026.102851",
-   "pdf_url": "https://arxiv.org/pdf/2609.21592v1",
-   "doi": "10.1016/j.ocemod.2026.102851",
-   "arxiv": "2609.21592",
-   "sources": [
-    "arXiv",
-    "Crossref"
-   ],
-   "score": 65,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:Se3iqnhoufwC",
-    "title": "The impact of removing the high-frequency spectral tail on rogue wave statistics",
-    "year": 2022
-   },
-   "matched": [
-    "wavewatch",
-    "directional spreading"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-07",
-   "in_press": false,
-   "news_date": "2026-09-18",
-   "is_new": false,
-   "bullets": [
-    "Derived surface Stokes drift from drifting buoys across 13,139 records",
-    "Median speed 0.081 m/s; directional spreading cuts magnitude 39%",
-    "High-frequency tail contributes median 37%; WW3 differences stem from spectral levels"
-   ]
-  },
-  {
    "id": "ac3106198f33",
    "title": "Drag-dominated local wave loading on a slender vertical cylinder in the vicinity of the free-surface",
    "authors": [
@@ -3499,48 +3463,6 @@
    ]
   },
   {
-   "id": "de6c3b9cb441",
-   "title": "Effects of regular waves on manoeuvring hydrodynamic derivatives of SUBOFF based on CFD-PMM simulations",
-   "authors": [
-    "F. Duan",
-    "Ning Ma",
-    "Qing Xiao",
-    "Zi-Hao Wang",
-    "Pan-Pan Han"
-   ],
-   "author_count": 5,
-   "venue": "Maritime Engineering",
-   "date": "2026-12-18",
-   "year": 2026,
-   "abstract": "Systematic numerical simulations of pure sway, pure heave, and pure yaw motions are conducted under both uniform-flow and regular-wave conditions. Based on the Reynolds-averaged Navier–Stokes equations and the realisable k-ε turbulence model, a three-dimensional numerical towing tank with a free surface is established. The forced motions of the vehicle are implemented using a planar motion mechanism to obtain time histories of hydrodynamic forces under various motion parameters and wave conditions. The interval integration method and least-squares fitting technique are used to identify and compare the main manoeuvring hydrodynamic derivatives, including translational acceleration, translational velocity, angular acceleration, and angular velocity derivatives in the sway, heave, and yaw directions. The results show that the influence of waves on the translational acceleration derivatives in the sway and heave directions is generally within 5%. However, when the vehicle motion frequency approaches the wave frequency, moment-related hydrodynamic derivatives, particularly angular acceleration derivatives, are significantly affected by wave action, with the angular acceleration derivative associated with heave motion increasing by up to 70.90%. These variations can lead to considerable inaccuracies in manoeuvrability prediction and motion control system design for underwater vehicle",
-   "url": "https://doi.org/10.1680/jmaen.26.00035",
-   "pdf_url": null,
-   "doi": "10.1680/jmaen.26.00035",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 65,
-   "similar_to": null,
-   "matched": [
-    "wave action",
-    "free surface",
-    "hydrodynamics",
-    "turbulence"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-19",
-   "in_press": false,
-   "news_date": "2026-12-18",
-   "is_new": true,
-   "bullets": [
-    "CFD planar-motion tests of SUBOFF manoeuvring derivatives in uniform flow and regular waves",
-    "Near wave frequency, the heave angular-acceleration derivative rose by up to 71%"
-   ]
-  },
-  {
    "id": "38e09d258962",
    "title": "A U-Net Based Surrogate Model for Rapid Prediction of Harbor Wave Fields Trained on SWAN Simulations",
    "authors": [
@@ -3627,95 +3549,91 @@
    "bullets": null
   },
   {
-   "id": "be82c0bc21b6",
-   "title": "Rigorously Certified Neural-Network Computation of Nonlinear Water Waves at Near-Machine Precision",
+   "id": "a89be32d7803",
+   "title": "Ship-as-a-buoy for Phase-resolved Reconstruction of Surface Waves",
    "authors": [
-    "M. Shavit",
-    "Yong-Jian Wang",
-    "T. Buckmaster"
+    "Yi-Fan Du",
+    "Guang-Yao Wang",
+    "Yu-Lin Pan"
    ],
    "author_count": 3,
-   "venue": "arXiv",
-   "date": "2026-11-05",
+   "venue": null,
+   "date": "2026-11-14",
    "year": 2026,
-   "abstract": "We present a computational framework that combines machine-learning-based discovery with rigorous computer-assisted numerical certification and formal verification for strongly nonlinear partial differential equations. We demonstrate the approach for periodic gravity-capillary traveling water waves. Physics-informed neural networks are used as a search mechanism, with the wave profile, wave speed and, in continuation experiments, surface tension learned directly from the governing equations without training data. Through a staged training and refinement procedure, the neural networks achieve near-machine-precision residuals of the governing equations, even in strongly nonlinear regimes. A single formulation recovers high-amplitude Stokes waves, Crapper waves and Wilton ripples. Continuation from a high-amplitude Wilton ripple in surface tension reveals new high-amplitude candidate solutions. We freeze one candidate as an explicit finite representation and rigorously certify a uniform bound on its governing-equation residual using interval arithmetic, accounting for floating-point roundoff, Fourier truncation, aliasing and grid-to-continuum errors. This independently validates the neural-network accuracy. We formalize the certification argument in Lean, which machine-checks the deductions from certified numerical bounds to the residual theorem. Both the interval certification an",
-   "url": "https://doi.org/10.48550/arxiv.2611.07395",
-   "pdf_url": "https://arxiv.org/pdf/2611.07395v1",
-   "doi": "10.48550/arxiv.2611.07395",
-   "arxiv": "2611.07395",
+   "abstract": "We develop a data assimilation framework to address the ``ship-as-a-buoy''problem, i.e., estimation of the wave field from time series of ship motion. Unlike previous algorithms which only provide information of wave spectrum, our approach reconstructs the instantaneous phase-resolved wave field. The full framework includes two steps: the first step to generate an initial (rough) estimation of the wave field using the response-amplitude-operators (RAOs), and the second step to refine the reconstruction using an ensemble Kalman filter (EnKF) to incorporate the measured motion time series. Together with EnKF in the second step, we model the coupled wave-ship dynamics by a high-order spectral (HOS) method for waves and a Cummins equation for ship motion (although higher-fidelity ship model can be applied). We conduct extensive tests of our method for the case with one ship, and the naturally extended cases with multiple ships or with uncertain parameters in the ship motion model. For all test cases we demonstrate favorable reconstruction of the wave field, which in general further improves with the number of ships available and with uncertain parameters properly estimated. We also provide insights on the successful reconstruction in terms of ensemble correlations between the motion time series and features of the wave field.",
+   "url": "https://www.semanticscholar.org/paper/e61f52b94815905d5f702b95166c1a7b12679cfe",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.19488",
    "sources": [
-    "Semantic Scholar",
-    "arXiv",
-    "OpenAlex"
+    "Semantic Scholar"
    ],
    "score": 64,
    "similar_to": {
-    "id": "dofRHEwAAAAJ:J_g5lzvAfSwC",
-    "title": "Learning mesh-free discrete differential operators with self-supervised graph neural networks",
-    "year": 2027
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
    },
    "matched": [
-    "water wave",
-    "physics-informed",
-    "machine learning"
+    "phase resolved",
+    "wave field",
+    "wave spectrum",
+    "data assimilation"
    ],
    "focus": "domain_ai",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-28",
+   "first_seen": "2026-11-22",
    "in_press": false,
-   "news_date": "2026-11-05",
+   "news_date": "2026-11-14",
    "is_new": false,
    "bullets": [
-    "PINNs compute gravity-capillary waves, certified by interval arithmetic and Lean",
-    "Near-machine-precision residuals recover Stokes, Crapper waves and Wilton ripples",
-    "Continuation in surface tension finds new high-amplitude candidate solutions"
+    "EnKF with HOS and Cummins equation reconstructs waves from ship motion",
+    "Phase-resolved reconstruction improves with more ships and estimated parameters"
    ]
   },
   {
-   "id": "1eff80ef3462",
-   "title": "Higher-Harmonic Vertical Wave Forces on a Fixed Axisymmetric Body with the Waterline on a Cylindrical or Conical Section",
+   "id": "81e83ae0436a",
+   "title": "A real-variable unidirectional reduction of deep-water gravity waves",
    "authors": [
-    "Aritra Kumar Saha",
-    "Jialin Han",
-    "Motohiko Murai"
+    "Päivo Simson"
    ],
-   "author_count": 3,
-   "venue": "Journal of Marine Science and Engineering",
-   "date": "2026-12-06",
+   "author_count": 1,
+   "venue": "Journal of Fluid Mechanics",
+   "date": "2026-11-25",
    "year": 2026,
-   "abstract": "For offshore structures whose waterplane area varies with the free-surface elevation, the vertical wave force can contain higher harmonics that linear diffraction analysis does not represent. In this study, the vertical force on a fixed, axisymmetric cylinder–cone model was measured in deep-water regular waves at eight periods (wavelength-to-diameter ratio λ/D = 3.02–8.09) with nine amplitudes each. The still waterline was placed either on the vertical cylinder or on a cone inclined at 40° from the vertical. For the cylindrical waterline, the first harmonic carried a median of 98.5–99.8% of the force variance at all periods except the shortest. For the conical waterline, the first-harmonic force decreased at intermediate wavelengths, and the second harmonic carried up to 47% of the force variance. This second-harmonic force was reproduced with a median deviation of 12% by a two-term force model, linear in the second-harmonic and quadratic in the first-harmonic wave amplitude, in which the quadratic term showed the larger contribution. At λ/D = 4.89, the third-harmonic force for the conical waterline increased approximately with the cube of the first-harmonic amplitude. A matrix model with nine amplitude inputs reproduced all tests exactly, but its coefficients changed by a median of 23–128% when the wave cycles were resampled, compared with 2–24% for three inputs, and its leave",
-   "url": "https://doi.org/10.3390/jmse14232362",
-   "pdf_url": "https://www.mdpi.com/2077-1312/14/23/2362/pdf",
-   "doi": "10.3390/jmse14232362",
+   "abstract": "A unidirectional reduction of the deep-water surface gravity-wave problem is derived in physical space using real variables. By employing a near-identity canonical transformation, cubic interactions are eliminated from the Hamiltonian, resulting in a bidirectional system analogous to the one-dimensional Zakharov equation. An exact factorisation of the linear dynamics then selects the rightward-propagating branch, which is carried to second order in the wave steepness, yielding a single non-local evolution equation with full linear dispersion. The model admits an exact monochromatic solution whose reconstructed surface elevation is the third-order Stokes wave, and a multiple-scales analysis recovers the Dysthe envelope equation complete with its non-local mean-flow term. The equation also admits exact breather solutions, whose profiles agree closely with those of the super compact equation. Dropping the sub-leading nonlinear terms that vanish on the resonant manifold provides a more compact variant suitable for analytical study. Numerical comparisons show that both formulations track the fully nonlinear Euler dynamics closely through modulational-instability recurrence and broadband focusing up to moderate wave steepness.",
+   "url": "https://doi.org/10.1017/jfm.2026.12307",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FD56BFC73A916AAEC58C6D311E6A3792/S0022112026123076a.pdf/div-class-title-a-real-variable-unidirectional-reduction-of-deep-water-gravity-waves-div.pdf",
+   "doi": "10.1017/jfm.2026.12307",
    "arxiv": null,
    "sources": [
+    "Crossref",
     "OpenAlex"
    ],
    "score": 64,
    "similar_to": {
-    "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
-    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
-    "year": 2024
+    "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
+    "title": "Experimental investigation on the effects of abrupt wind forcing on deep water gravity waves",
+    "year": 2020
    },
    "matched": [
-    "wave load",
-    "wave force",
-    "vertical cylinder",
-    "free surface",
-    "deep water"
+    "surface gravity wave",
+    "modulational instability",
+    "deep water",
+    "zakharov equation"
    ],
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-29",
    "in_press": false,
-   "news_date": "2026-12-06",
+   "news_date": "2026-11-25",
    "is_new": false,
    "bullets": [
-    "Vertical wave forces measured on a fixed cylinder–cone body in regular waves",
-    "With a conical waterline, the second harmonic carried up to 47% of force variance",
-    "A two-term model reproduced the second-harmonic force within 12% median deviation"
+    "Derived real-variable unidirectional deep-water wave equation via canonical transformation",
+    "Recovers third-order Stokes wave, Dysthe equation and exact breather solutions",
+    "Tracks fully nonlinear Euler dynamics through recurrence and focusing at moderate steepness"
    ]
   },
   {
@@ -3859,53 +3777,6 @@
    ]
   },
   {
-   "id": "077f0b70aeb2",
-   "title": "Wave-current interactions in the northwest Atlantic Ocean during Hurricane Arthur",
-   "authors": [
-    "C. Hughes",
-    "Jin-Yu Sheng",
-    "W. Perrie"
-   ],
-   "author_count": 3,
-   "venue": "Frontiers in Marine Science",
-   "date": "2026-11-10",
-   "year": 2026,
-   "abstract": "Wave-current interactions (WCIs) are important over coastal and shelf waters during extreme weather conditions. In this study, an advanced coupled circulation-wave modelling system is used to investigate WCIs during Hurricane Arthur (2014), with an emphasis on effects of Langmuir turbulence (LT) and wave breaking (WB). Different from previous studies on WCIs, WCIs are examined in shallow and intermediate water depths in addition to deep water. The proximity of the storm track to the coastline also limits the fetch. This further increases the asymmetric distributions of significant wave heights, near-inertial currents and vertical mixing. Our results show that both LT and WB affect the storm-induced changes to the temperature/salinity and circulation in the upper ocean. LT enhanced the surface cold wake over the Mid-Atlantic Bight by further cooling of up to 0.5 ° C. Over the region between the Gulf of Maine and Scotian Shelf, LT-enhanced cooling is also prominent. In the Gulf of St. Lawrence, the LT-enhanced cooling is a result of the cumulative effect of other storms during the model spin-up prior to Arthur. WB-driven acceleration increases the storm-induced horizontal advection in the Mid-Atlantic Bight. Over the Gulf of Maine and Scotian Shelf, the WB contributions to momentum and cooling are larger to the right of the storm track. In the southern part of the Gulf of St. Law",
-   "url": "https://doi.org/10.3389/fmars.2026.1817735",
-   "pdf_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1817735/pdf",
-   "doi": "10.3389/fmars.2026.1817735",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
-   ],
-   "score": 63,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:hFOr9nPyWt4C",
-    "title": "An enhanced model for an extreme wave impacting a vertical cylinder",
-    "year": 2024
-   },
-   "matched": [
-    "wave breaking",
-    "turbulence",
-    "wave height",
-    "deep water",
-    "wave modelling",
-    "wave-current interaction"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-28",
-   "in_press": false,
-   "news_date": "2026-11-10",
-   "is_new": false,
-   "bullets": [
-    "Coupled circulation–wave model of wave–current interaction during Hurricane Arthur",
-    "Langmuir turbulence deepened the cold wake by up to 0.5 °C"
-   ]
-  },
-  {
    "id": "1ae9b57e44fc",
    "title": "Experimental and Numerical Simulations of Near Resonant 2D Soliton Interaction in Shallow Water",
    "authors": [
@@ -3955,50 +3826,6 @@
    ]
   },
   {
-   "id": "a89be32d7803",
-   "title": "Ship-as-a-buoy for Phase-resolved Reconstruction of Surface Waves",
-   "authors": [
-    "Yi-Fan Du",
-    "Guang-Yao Wang",
-    "Yu-Lin Pan"
-   ],
-   "author_count": 3,
-   "venue": null,
-   "date": "2026-11-14",
-   "year": 2026,
-   "abstract": "We develop a data assimilation framework to address the ``ship-as-a-buoy''problem, i.e., estimation of the wave field from time series of ship motion. Unlike previous algorithms which only provide information of wave spectrum, our approach reconstructs the instantaneous phase-resolved wave field. The full framework includes two steps: the first step to generate an initial (rough) estimation of the wave field using the response-amplitude-operators (RAOs), and the second step to refine the reconstruction using an ensemble Kalman filter (EnKF) to incorporate the measured motion time series. Together with EnKF in the second step, we model the coupled wave-ship dynamics by a high-order spectral (HOS) method for waves and a Cummins equation for ship motion (although higher-fidelity ship model can be applied). We conduct extensive tests of our method for the case with one ship, and the naturally extended cases with multiple ships or with uncertain parameters in the ship motion model. For all test cases we demonstrate favorable reconstruction of the wave field, which in general further improves with the number of ships available and with uncertain parameters properly estimated. We also provide insights on the successful reconstruction in terms of ensemble correlations between the motion time series and features of the wave field.",
-   "url": "https://www.semanticscholar.org/paper/e61f52b94815905d5f702b95166c1a7b12679cfe",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2611.19488",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 63,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
-    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
-    "year": 2025
-   },
-   "matched": [
-    "phase resolved",
-    "wave field",
-    "wave spectrum",
-    "data assimilation"
-   ],
-   "focus": "domain_ai",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-11-14",
-   "is_new": false,
-   "bullets": [
-    "EnKF with HOS and Cummins equation reconstructs waves from ship motion",
-    "Phase-resolved reconstruction improves with more ships and estimated parameters"
-   ]
-  },
-  {
    "id": "6add47ea1c41",
    "title": "Beach and coastal structure impacts of infragravity waves during the late december 2023 swells in Southern California",
    "authors": [
@@ -4040,47 +3867,6 @@
    "bullets": [
     "Buoys, surveys and Boussinesq modelling analyse December 2023 Southern California swell",
     "Harbour resonance at 16-21 minutes amplified infragravity waves; 25 m shoreline retreat"
-   ]
-  },
-  {
-   "id": "c696196dcf9e",
-   "title": "Turning a 50-year wave hindcast into marine climate services for the Mediterranean Sea",
-   "authors": [
-    "Valerio Capecchi",
-    "Stefano Taddei",
-    "Carlo Brandini"
-   ],
-   "author_count": 3,
-   "venue": "arXiv",
-   "date": "2026-12-04",
-   "year": 2026,
-   "abstract": "Offshore renewables, shipping, coastal works in the Mediterranean Sea demand marine climate services for the planning of weather-window-dependent operations. We present two companion datasets: MARIA (MOLOCH-based Atmospheric Reanalysis for Italy At high-resolution), an atmospheric 50-year (1975-2024) hourly downscaling of ERA5 with the BOLAM and the convection-permitting MOLOCH models down to 2.5 km, and WILMA (WW3-based Italian Limited-area Marine re-Analysis), obtained by forcing the WAVEWATCH III wave model with the MARIA winds. WILMA is validated against fifteen buoys, altimetry and the Copernicus Marine reanalysis. At the basin scale the two datasets show comparable skills, whereas in the semi-enclosed basins WILMA removes the systematic underestimation of the benchmark: in the Adriatic and at the Ionian coast the slope against the buoys rises from 0.73-0.82 to 0.89-0.97. The core of the paper is the derivation and the buoy-based validation of the operational products built on the hindcast: monthly tables of accessible weather windows, waiting time and exceedance hours. The products amplify the wave-height errors, because thresholds sit in the upper tail of the distribution and persistence depends on the storm peaks: over the fifteen buoys the magnitude of the median signed relative bias of the benchmark is approximately two to four times that of WILMA; in the Adriatic and",
-   "url": "https://arxiv.org/abs/2612.08305",
-   "pdf_url": "https://arxiv.org/pdf/2612.08305v1",
-   "doi": null,
-   "arxiv": "2612.08305",
-   "sources": [
-    "arXiv"
-   ],
-   "score": 63,
-   "similar_to": null,
-   "matched": [
-    "wavewatch",
-    "offshore renewable",
-    "wave height",
-    "wave model",
-    "wave hindcast"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-08",
-   "in_press": false,
-   "news_date": "2026-12-04",
-   "is_new": false,
-   "bullets": [
-    "50-year Mediterranean wind and WAVEWATCH III hindcast turned into weather-window products",
-    "Adriatic and Ionian buoy slope improved from 0.73–0.82 to 0.89–0.97"
    ]
   },
   {
@@ -5133,6 +4919,49 @@
    ]
   },
   {
+   "id": "09f5498edd4a",
+   "title": "EFFECT OF REEF STRUCTURES ON WAVE BREAKING AND OVERTURNING PARAMETERS",
+   "authors": [
+    "K. Pick",
+    "F. Feddersen",
+    "Georgios Tsampras"
+   ],
+   "author_count": 3,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "Wave breaking and overturn parameters govern turbulence generation, sediment transport, and loads on coastal structures. Breaker types have historically been classified using the Iribarren number, however it is based on planar beaches, and fails to capture overturning geometry on complex barred bathymetry modulated by reef structures. While reef structures are used for shoreline protection and surf recreation, their effect on wave breaking and overturning parameters remains largely unexplored. This study uses the RANS CFD software OpenFOAM to simulate two-dimensional wave breaking over a natural beach profile from Scripps Beach, CA, both with and without engineered reef structures. The reef geometry is parameterized by its amplitude Ar, cross-shore length Lr, and cross-shore position Xr. Simulations are conducted across various reef configurations, random wave conditions, and tide levels. Results demonstrate that reef structures significantly alter wave overturning characteristics, including the break point position, breaker depth index, steepening time, and overturn geometry. Lower tides and reduced reef crest submergence cause earlier and faster wave steepening, producing more intense plunging breakers with larger overturn areas. Reefs positioned where their crest submergence is near the natural breaker depth cause the most significant modifications. These findings reveal cle",
+   "url": "https://doi.org/10.9753/icce.v39.structures.32",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/15130/14401",
+   "doi": "10.9753/icce.v39.structures.32",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 59,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
+    "title": "Discovering boundary equations for wave breaking using machine learning",
+    "year": 2024
+   },
+   "matched": [
+    "wave breaking",
+    "turbulence",
+    "random wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-26",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": true,
+   "bullets": [
+    "OpenFOAM simulates breaking over a Scripps Beach profile with engineered reefs",
+    "Reefs near breaker depth change break point and overturn geometry most"
+   ]
+  },
+  {
    "id": "0da23bbe0ff8",
    "title": "PHASE-RESOLVED MODELING OF WAVE-INDUCED LONGSHORE CURRENTS",
    "authors": [
@@ -5458,89 +5287,47 @@
    ]
   },
   {
-   "id": "dc2e9d792f4f",
-   "title": "Study of Nonlinear Time‐Series Analysis of Young Wind‐Waves Using Chaos Theory",
+   "id": "53ca352eed1a",
+   "title": "Experimental Study on Low-Frequency Pitch Motion of a Floating SMR Power Platform in Irregular Waves",
    "authors": [
-    "Praveen S. Duth",
-    "Pankaj Kumar",
-    "Santosh Kumar Singh"
+    "Dong-Min Park",
+    "Yong-Ju Kwon",
+    "Young-Jae Oh",
+    "Da-Eun Kim",
+    "Young-Uk Won",
+    "Byoungjae Park"
    ],
-   "author_count": 3,
-   "venue": "Journal of Offshore Mechanics and Arctic Engineering",
-   "date": "2026-12-15",
+   "author_count": 6,
+   "venue": "한국해양공학회지",
+   "date": "2026-12-14",
    "year": 2026,
-   "abstract": "This study investigates the dynamics of young wind‐generated waves using nonlinear time‐series analysis. Wave‐amplitude data were collected at fetches of 0.68–7.68 m under wind speeds of 8–20 m/s. Techniques, including phase‐space reconstruction, mutual information (MI), false nearest neighbor analysis (FNN), and Lyapunov exponent ( λ l ) estimation, were applied to examine wave evolution. The reconstructed attractors show a transition from disorganized, high‐dimensional structures at short fetch (≈ 0.68 m) to coherent, low‐dimensional patterns at larger fetches (≈ 4.68–7.68 m). This evolution is accompanied by a reduction in embedding dimension and an increase in the largest Lyapunov exponent, varying in the range of 0.12–0.21, indicating enhanced sensitivity to initial conditions and stronger nonlinear interactions with fetch and wind forcing. Mutual information analysis further reveals increased temporal correlation as the wave field develops. Overall, the results demonstrate a transition from stochastic, early‐stage growth to organized nonlinear dynamics governed by energy‐transfer processes.",
-   "url": "https://doi.org/10.1002/joma.70021",
-   "pdf_url": null,
-   "doi": "10.1002/joma.70021",
+   "abstract": "Floating offshore structures are commonly designed to avoid resonance by placing their natural periods outside the dominant wave energy range. However, second-order wave excitation may induce significant low-frequency motions that cannot be predicted by linear analysis alone. This study experimentally investigates the low-frequency pitch motion of a floating small modular reactor (SMR) power platform in irregular waves. Model tests were conducted at a scale of 1:70 under regular and irregular waves, including 10-year and 100-year return period sea states. Free-decay tests identified a natural pitch period of 24.05 s, and regular-wave responses were compared with linear potential flow predictions. In both irregular sea states, pronounced pitch motions occurred near the natural period despite negligible incident wave energy at that frequency, whereas linear superposition failed to reproduce these responses. Spectral analysis of the squared incident wave elevation revealed difference-frequency components near the natural pitch frequency. The root mean square pitch motion increased between the two sea states, showing a trend broadly consistent with quadratic scaling with significant wave height. These findings suggest that second-order difference-frequency excitation may contribute to low-frequency pitch motions and should be considered when evaluating floating offshore structures ",
+   "url": "https://doi.org/10.26748/ksoe.2026.073",
+   "pdf_url": "https://www.joet.org/upload/pdf/KSOE-2026-073.pdf",
+   "doi": "10.26748/ksoe.2026.073",
    "arxiv": null,
    "sources": [
     "Semantic Scholar"
    ],
    "score": 58,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:9yKSN-GCB0IC",
-    "title": "Application of phase decomposition to the analysis of random time series from wave basin tests",
-    "year": 2019
-   },
+   "similar_to": null,
    "matched": [
-    "wind wave",
-    "wave field",
-    "nonlinear interaction"
+    "wave energy",
+    "sea state",
+    "irregular wave",
+    "wave height",
+    "wave model"
    ],
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-29",
    "in_press": false,
-   "news_date": "2026-12-15",
+   "news_date": "2026-12-14",
    "is_new": false,
    "bullets": [
-    "Chaos-theory analysis of young wind waves measured at 0.68–7.68 m fetch",
-    "Wave dynamics shift from stochastic to low-dimensional nonlinear behaviour with fetch"
-   ]
-  },
-  {
-   "id": "09f5498edd4a",
-   "title": "EFFECT OF REEF STRUCTURES ON WAVE BREAKING AND OVERTURNING PARAMETERS",
-   "authors": [
-    "K. Pick",
-    "F. Feddersen",
-    "Georgios Tsampras"
-   ],
-   "author_count": 3,
-   "venue": "Coastal Engineering Proceedings",
-   "date": "2026-12-21",
-   "year": 2026,
-   "abstract": "Wave breaking and overturn parameters govern turbulence generation, sediment transport, and loads on coastal structures. Breaker types have historically been classified using the Iribarren number, however it is based on planar beaches, and fails to capture overturning geometry on complex barred bathymetry modulated by reef structures. While reef structures are used for shoreline protection and surf recreation, their effect on wave breaking and overturning parameters remains largely unexplored. This study uses the RANS CFD software OpenFOAM to simulate two-dimensional wave breaking over a natural beach profile from Scripps Beach, CA, both with and without engineered reef structures. The reef geometry is parameterized by its amplitude Ar, cross-shore length Lr, and cross-shore position Xr. Simulations are conducted across various reef configurations, random wave conditions, and tide levels. Results demonstrate that reef structures significantly alter wave overturning characteristics, including the break point position, breaker depth index, steepening time, and overturn geometry. Lower tides and reduced reef crest submergence cause earlier and faster wave steepening, producing more intense plunging breakers with larger overturn areas. Reefs positioned where their crest submergence is near the natural breaker depth cause the most significant modifications. These findings reveal cle",
-   "url": "https://doi.org/10.9753/icce.v39.structures.32",
-   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/15130/14401",
-   "doi": "10.9753/icce.v39.structures.32",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 58,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
-    "title": "Discovering boundary equations for wave breaking using machine learning",
-    "year": 2024
-   },
-   "matched": [
-    "wave breaking",
-    "turbulence",
-    "random wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-26",
-   "in_press": false,
-   "news_date": "2026-12-21",
-   "is_new": true,
-   "bullets": [
-    "OpenFOAM simulates breaking over a Scripps Beach profile with engineered reefs",
-    "Reefs near breaker depth change break point and overturn geometry most"
+    "1:70 tank tests of a floating small-modular-reactor platform in 10- and 100-year seas",
+    "Second-order difference-frequency forcing drove large pitch near its 24 s natural period"
    ]
   },
   {
@@ -5937,9 +5724,9 @@
    "id": "db47e8e6be05",
    "title": "Hybrid state-space and attention neural operators for nonlinear structural dynamics under environmental loading",
    "authors": [
-    "Anastasios Stamou",
+    "ΑΝΑΣΤΑΣΙΟΣ ΣΤΑΜΟΥ",
     "Rui Teixeira",
-    "Maria Nogal",
+    "María Nogal",
     "Michalis Fragiadakis"
    ],
    "author_count": 4,
@@ -5948,11 +5735,10 @@
    "year": 2026,
    "abstract": "The computational burden of repeated nonlinear time-history analyses limits their application for structural assessment and design. We therefore propose DeepOJamba, a hybrid neural operator that combines selective state-space recurrence with full attention to predict the structural response history due to dynamic loading. Physical-parameter conditioning and predicted-state transfer between sequences enable a single trained operator to represent varying system conditions and generate response histories beyond its training sequence length. DeepOJamba is evaluated on a 15~MW monopile offshore wind turbine under wind and wave loading. The proposed operator is compared to pure attention, pure state-space, Fourier, and DeepONet operators and is found to give the lowest window error on every channel and the lowest closed-loop fatigue and ultimate-load errors of $9.4\\%$ and $6.0\\%$, against $14.6\\%$ and $8.7\\%$ for the next-best pure attention operator examined. Moreover, on sea states outside the training wave band, the error slightly increases by approximately $0.4$ percentage points. Pure state-space operators can approach similar low errors only with a much wider convolution kernel tuned to the tower eigenperiod, which increases the training cost by $40\\%$. In all, the results obtained support hybrid neural operators for robust long-duration structural response and demand predictio",
    "url": "https://doi.org/10.48550/arxiv.2611.29334",
-   "pdf_url": "https://arxiv.org/pdf/2611.29334v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.29334",
    "doi": "10.48550/arxiv.2611.29334",
-   "arxiv": "2611.29334",
+   "arxiv": null,
    "sources": [
-    "arXiv",
     "OpenAlex"
    ],
    "score": 57,
@@ -6069,46 +5855,46 @@
    ]
   },
   {
-   "id": "e763c20ac78d",
-   "title": "WAVE ATTENUATION IN FULL-SCALE MANGROVE MODEL BASIN TESTS",
+   "id": "dc2e9d792f4f",
+   "title": "Study of Nonlinear Time‐Series Analysis of Young Wind‐Waves Using Chaos Theory",
    "authors": [
-    "I. Barranco",
-    "Emily Thong",
-    "K. Lim",
-    "H. Santo"
+    "Praveen S. Duth",
+    "Pankaj Kumar",
+    "Santosh Kumar Singh"
    ],
-   "author_count": 4,
-   "venue": "Coastal Engineering Proceedings",
-   "date": "2026-12-21",
+   "author_count": 3,
+   "venue": "Journal of Offshore Mechanics and Arctic Engineering",
+   "date": "2026-12-15",
    "year": 2026,
-   "abstract": "Coastal cities are increasingly vulnerable to sea-level rise and storm surges, prompting the exploration of nature-based solutions such as mangroves as sustainable alternatives to traditional hard defenses. This study examines the effectiveness of mangroves in reducing wave energy through a comprehensive series of full-scale physical experiments carried out in the TCOMS Ocean Basin. Surrogate mangrove trees were designed based on local field surveys to replicate the structure and root systems of native species. These were deployed in a large array, enabling controlled testing of wave interactions under a wide range of regular and random wave conditions. Measurements included wave height evolution across the array, forces exerted on the mangrove structures, and flow velocities within the vegetation field. Wave attenuation was quantified directly from free surface elevation measurements, from which drag coefficient values were derived. These values were then compared with drag coefficients obtained independently from direct force measurements on individual surrogates, providing a unique opportunity to cross-validate both approaches. This combined analysis of wave transformation and structural loading offers new insights into vegetation-induced resistance at full scale. The findings represent a significant step toward understanding how mangroves contribute to coastal protection. T",
-   "url": "https://doi.org/10.9753/icce.v39.waves.101",
-   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14936/14207",
-   "doi": "10.9753/icce.v39.waves.101",
+   "abstract": "This study investigates the dynamics of young wind‐generated waves using nonlinear time‐series analysis. Wave‐amplitude data were collected at fetches of 0.68–7.68 m under wind speeds of 8–20 m/s. Techniques, including phase‐space reconstruction, mutual information (MI), false nearest neighbor analysis (FNN), and Lyapunov exponent ( λ l ) estimation, were applied to examine wave evolution. The reconstructed attractors show a transition from disorganized, high‐dimensional structures at short fetch (≈ 0.68 m) to coherent, low‐dimensional patterns at larger fetches (≈ 4.68–7.68 m). This evolution is accompanied by a reduction in embedding dimension and an increase in the largest Lyapunov exponent, varying in the range of 0.12–0.21, indicating enhanced sensitivity to initial conditions and stronger nonlinear interactions with fetch and wind forcing. Mutual information analysis further reveals increased temporal correlation as the wave field develops. Overall, the results demonstrate a transition from stochastic, early‐stage growth to organized nonlinear dynamics governed by energy‐transfer processes.",
+   "url": "https://doi.org/10.1002/joma.70021",
+   "pdf_url": null,
+   "doi": "10.1002/joma.70021",
    "arxiv": null,
    "sources": [
     "Semantic Scholar"
    ],
    "score": 57,
-   "similar_to": null,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:9yKSN-GCB0IC",
+    "title": "Application of phase decomposition to the analysis of random time series from wave basin tests",
+    "year": 2019
+   },
    "matched": [
-    "wave energy",
-    "free surface",
-    "storm surge",
-    "random wave",
-    "wave height",
-    "sea level"
+    "wind wave",
+    "wave field",
+    "nonlinear interaction"
    ],
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-25",
+   "first_seen": "2026-12-22",
    "in_press": false,
-   "news_date": "2026-12-21",
-   "is_new": true,
+   "news_date": "2026-12-15",
+   "is_new": false,
    "bullets": [
-    "Full-scale surrogate mangroves tested under regular and random waves in TCOMS basin",
-    "Drag coefficients from attenuation cross-checked against direct force measurements"
+    "Chaos-theory analysis of young wind waves measured at 0.68–7.68 m fetch",
+    "Wave dynamics shift from stochastic to low-dimensional nonlinear behaviour with fetch"
    ]
   },
   {
@@ -6496,46 +6282,46 @@
    ]
   },
   {
-   "id": "3724f6b8f8a3",
-   "title": "Energy conservation and wave-decay transfers in an Eulerian-Doppler wave-current model",
+   "id": "e763c20ac78d",
+   "title": "WAVE ATTENUATION IN FULL-SCALE MANGROVE MODEL BASIN TESTS",
    "authors": [
-    "Guoqiang Liu",
-    "James C. McWilliams",
-    "Maryam R. Al Shehhi"
+    "I. Barranco",
+    "Emily Thong",
+    "K. Lim",
+    "H. Santo"
    ],
-   "author_count": 3,
-   "venue": "arXiv",
-   "date": "2026-12-06",
+   "author_count": 4,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
    "year": 2026,
-   "abstract": "We consider the barotropic wave-current equations in which the Eulerian current $\\mathbf{u}$ evolves in Craik-Leibovich vortex-force form and the wave-action equation uses the same current in its Doppler shift. The wave frequency is then $ω_0 = σ+ \\mathbf{k} \\cdot \\mathbf{u}$, where $σ$ is the intrinsic frequency and $\\mathbf{k}$ is the wavevector. For this chosen model we establish two results. First, in the absence of wave decay the model has an exact local energy conservation law. Its energy density is the sum of the Eulerian current energy, the intrinsic wave energy, and the interaction energy $I_E = \\mathbf{u} \\cdot \\mathbf{p}$, where $\\mathbf{p}$ is the wave pseudomomentum. Second, when wave decay transfers all of the lost pseudomomentum locally to the current, energy conservation determines where the lost wave energy goes. Per unit of lost wave action, the unresolved motions receive $σ- \\mathbf{k} \\cdot \\mathbf{s}$, not the full intrinsic energy $σ$. Here $\\mathbf{s} = \\mathbf{p}/D$ is the depth-mean Stokes drift and $D$ is the water depth. The interaction energy links the two results. It adds the Doppler shift $\\mathbf{k} \\cdot \\mathbf{u}$ to the wave energy, and it makes the power of a force $\\mathbf{F}$ on the current equal to $\\mathbf{v} \\cdot \\mathbf{F}$, where $\\mathbf{v} = \\mathbf{u} + \\mathbf{s}$ is the Lagrangian current. Exact barotropic solutions, wave-driven ",
-   "url": "https://arxiv.org/abs/2612.09523",
-   "pdf_url": "https://arxiv.org/pdf/2612.09523v1",
-   "doi": null,
-   "arxiv": "2612.09523",
+   "abstract": "Coastal cities are increasingly vulnerable to sea-level rise and storm surges, prompting the exploration of nature-based solutions such as mangroves as sustainable alternatives to traditional hard defenses. This study examines the effectiveness of mangroves in reducing wave energy through a comprehensive series of full-scale physical experiments carried out in the TCOMS Ocean Basin. Surrogate mangrove trees were designed based on local field surveys to replicate the structure and root systems of native species. These were deployed in a large array, enabling controlled testing of wave interactions under a wide range of regular and random wave conditions. Measurements included wave height evolution across the array, forces exerted on the mangrove structures, and flow velocities within the vegetation field. Wave attenuation was quantified directly from free surface elevation measurements, from which drag coefficient values were derived. These values were then compared with drag coefficients obtained independently from direct force measurements on individual surrogates, providing a unique opportunity to cross-validate both approaches. This combined analysis of wave transformation and structural loading offers new insights into vegetation-induced resistance at full scale. The findings represent a significant step toward understanding how mangroves contribute to coastal protection. T",
+   "url": "https://doi.org/10.9753/icce.v39.waves.101",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14936/14207",
+   "doi": "10.9753/icce.v39.waves.101",
+   "arxiv": null,
    "sources": [
-    "arXiv"
+    "Semantic Scholar"
    ],
    "score": 56,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:RGFaLdJalmkC",
-    "title": "Enforcing Energy Conservation in ML‐Based Approximations of Nonlinear Four‐Wave Interactions",
-    "year": 2026
-   },
+   "similar_to": null,
    "matched": [
-    "wave action",
-    "wave energy"
+    "wave energy",
+    "free surface",
+    "storm surge",
+    "random wave",
+    "wave height",
+    "sea level"
    ],
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-08",
+   "first_seen": "2026-12-25",
    "in_press": false,
-   "news_date": "2026-12-06",
-   "is_new": false,
+   "news_date": "2026-12-21",
+   "is_new": true,
    "bullets": [
-    "Energy budget derived for a Doppler-coupled wave-current model in vortex-force form",
-    "Exact energy conservation holds, with a wave–current interaction energy term",
-    "Decaying waves pass σ − k·s per unit action to unresolved motions"
+    "Full-scale surrogate mangroves tested under regular and random waves in TCOMS basin",
+    "Drag coefficients from attenuation cross-checked against direct force measurements"
    ]
   },
   {
@@ -7161,6 +6947,238 @@
    ]
   },
   {
+   "id": "5b66584b2e83",
+   "title": "Statistical description of wave-induced inertial forces and mudline moments on a monopile in finite-depth, directionally-spread, irregular seas",
+   "authors": [
+    "Yanyan Zhai",
+    "Mathias Klahn",
+    "Erik Damgaard Christensen",
+    "David R. Fuhrman"
+   ],
+   "author_count": 4,
+   "venue": "Coastal Engineering",
+   "date": "2026-09-12",
+   "year": 2026,
+   "abstract": "We develop a theoretical stochastic framework for a monopile in irregular, directionally spread, finite-depth seas. This framework predicts the probability density functions of wave-induced, depth-integrated inertial forces and mudline moments. The formulation is based on linear wave theory coupled with the inertial component of the Morison equation and is applicable with arbitrary combinations of wave spectra and separable directional spreading functions. Apart from requiring numerical integration of their respective spectra to determine the force and moment variances, the framework is fully explicit. It is shown that, while their horizontal components are Gaussian, the resultant horizontal force and mudline moment follow a Hoyt distribution. This reduces to a Rayleigh distribution in the limit of uniform directional spreading and to a half-normal distribution in the unidirectional limit. The theory is validated against results from a fully-nonlinear wave model. A practical example demonstrates determination of design loads corresponding to a desired exceedance probability based directly on the stochastic description. The framework gives new theoretical insight into the statistical distribution of resultant loads in directionally-spread, finite-depth seas, and is well suited to determining preliminary design loads for monopiles in the inertia-dominated regime (low Keulegan–Car",
+   "url": "https://doi.org/10.1016/j.coastaleng.2026.105155",
+   "pdf_url": "https://doi.org/10.1016/j.coastaleng.2026.105155",
+   "doi": "10.1016/j.coastaleng.2026.105155",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+    "year": 2021
+   },
+   "matched": [
+    "nonlinear wave",
+    "monopile",
+    "directional spreading",
+    "finite depth",
+    "wave model",
+    "wave spectra"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-29",
+   "in_press": false,
+   "news_date": "2026-09-12",
+   "is_new": false,
+   "bullets": [
+    "Stochastic framework for monopile inertial forces in directionally spread seas",
+    "Resultant force and mudline moment follow a Hoyt distribution",
+    "Validated against fully nonlinear model; yields design loads directly"
+   ]
+  },
+  {
+   "id": "c9fe2ae06417",
+   "title": "Realistic Wind–Wave Loading Versus the Hub-Load Idealisation: Lateral Response of a Large-Diameter Offshore Wind Turbine Monopile",
+   "authors": [
+    "Waqas Ahmad",
+    "Myoung-Soo Won",
+    "Shamsher Sadiq"
+   ],
+   "author_count": 3,
+   "venue": "Preprints.org",
+   "date": "2026-11-06",
+   "year": 2026,
+   "abstract": "Offshore wind turbine monopiles are usually analysed with a single eccentric load applied above the mudline, although the real environmental action is distributed along the structure as rotor thrust, tower wind drag and hydrodynamic wave load, and the balance between them changes with the sea state. The consequences of this idealisation for the foundation response have not been systematically examined. This study compares three load cases for a 5 m diameter monopile embedded 25 m in dense sand and supporting the NREL 5 MW turbine: a conventional single hub load, rated wind with a normal sea state (NSS), and extreme wind with an extreme sea state (ESS). Their effective load heights above the mudline were 125.0, 96.1 and 26.7 m (e/D = 25.0, 19.2 and 5.3). A three-dimensional coupled finite-element model in Abaqus, validated against FAST, ADAMS and OpenSees modal frequencies and the PISA Dunkirk field test, and an independent nonlinear p–y model were used. Responses were compared at equal mudline displacements of 0.10 m and 0.50 m (0.1D). In both models, the ESS case needed 3.1–3.5 times the horizontal load of the hub-load case at the same displacement, while carrying only 67–74% of its overturning moment. ESS loading moved the rotation point and the maximum-moment location deeper, reduced the maximum bending moment by 21–25%, and reduced the normalised toe reaction to about 0.3 t",
+   "url": "https://doi.org/10.20944/preprints202611.0645.v1",
+   "pdf_url": "https://doi.org/10.20944/preprints202611.0645.v1",
+   "doi": "10.20944/preprints202611.0645.v1",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "wave load",
+    "wave loading",
+    "monopile",
+    "offshore wind",
+    "wind wave",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-29",
+   "in_press": false,
+   "news_date": "2026-11-06",
+   "is_new": false,
+   "bullets": [
+    "Compared hub-load idealisation with realistic wind–wave loading on 5 m monopile",
+    "Extreme sea state needed 3.1–3.5 times hub-load horizontal force",
+    "Extreme loading cut maximum bending moment by 21–25%"
+   ]
+  },
+  {
+   "id": "b5a803ea4a26",
+   "title": "Secondary Microseisms' Propagation Effects Highlighted by Joint DAS Observations and Full Waveform Modeling Offshore Sicily",
+   "authors": [
+    "Athira Vijayan",
+    "F. Le Pape",
+    "C. Bean",
+    "S. Murphy",
+    "S. Ker",
+    "P. Jousset",
+    "G. Currenti",
+    "G. Riccobene"
+   ],
+   "author_count": 12,
+   "venue": "Geophysical Research Letters",
+   "date": "2026-11-20",
+   "year": 2026,
+   "abstract": "The use of Distributed Acoustic Sensing (DAS) on submarine cables provides new opportunities to investigate the microseism wavefield generated by ocean surface gravity waves at the seafloor, but its interpretation requires understanding how signals propagate through seafloor heterogeneities to reach the cable. Here, DAS data collected on a submarine cable offshore Catania, Sicily is investigated to analyze an episode of enhanced secondary microseism activity originating in the Mediterranean Sea. Comparison with the expected microseism source region derived from ocean‐wave model reveals differences with the apparent direction of propagating microseism wavefield observed on the DAS data. Seismo‐acoustic simulations reproduce this behavior, demonstrating that continental‐shelf morphology can refract and redirect the wavefield. These results demonstrate the strong influence of bathymetry and source‐receiver geometry on microseism propagation. They provide new insights into microseism interpretations from DAS observations in morphologically complex marine environments, important to consider for offshore passive imaging applications using DAS.",
+   "url": "https://doi.org/10.1029/2026gl122150",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL122150",
+   "doi": "10.1029/2026gl122150",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
+    "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
+    "year": 2025
+   },
+   "matched": [
+    "surface gravity wave",
+    "ocean wave",
+    "wave model"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-29",
+   "in_press": false,
+   "news_date": "2026-11-20",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "bec115650f3d",
+   "title": "High‐Resolution Ensemble Projections of Extreme Ocean Wave Events for the Chinese Marginal Seas Under Different Global Warming Levels",
+   "authors": [
+    "Hao Liu",
+    "Delei Li",
+    "Jianlong Feng",
+    "Ga‐Yeong Seo",
+    "Seung‐Ki Min",
+    "Yuchao Zhu",
+    "Jifeng Qi",
+    "Baoshu Yin"
+   ],
+   "author_count": 8,
+   "venue": "Journal of Geophysical Research: Oceans",
+   "date": "2026-11-26",
+   "year": 2026,
+   "abstract": "High‐resolution projections of extreme ocean waves are critical for understanding future coastal vulnerability, informing resilient infrastructure design, and mitigating the escalating risks posed by climate change to coastal communities and ecosystems. In this study, we investigated the high‐resolution projections of extreme ocean waves over the Bohai Sea, Yellow Sea and East China Sea (BYE) region under 1.5°C, 2°C, 3°C and 4°C global warming levels. The wave data were generated using the WAM wave model with a resolution of 0.1° driven by high‐resolution wind field data from six regional climate model simulations. A multivariate bias‐adjustment method based on the N‐dimensional probability density function transform is used to correct the raw simulated significant wave height and mean wave period. Results show that the mean intensity of extreme wave events in the BYE region will experience a significant increasing trend under future high warming levels, especially in the East China Sea, featuring high consistency among models. In contrast, the frequency of extreme wave events shows a decreasing trend with low agreement among models. Uncertainty of the extreme wave projections in the BYE is dominated by internal variability uncertainty (20%–90% of the total), with secondary contributions from model uncertainty; emission scenario uncertainty has the smallest influence.",
+   "url": "https://doi.org/10.1029/2026jc024108",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024108",
+   "doi": "10.1029/2026jc024108",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:7PzlFSSx8tAC",
+    "title": "A framework for early-stage coastal and estuarine tidal and mean sea surface correction from the Surface Water Ocean Topography mission",
+    "year": 2024
+   },
+   "matched": [
+    "extreme wave",
+    "ocean wave",
+    "wave height",
+    "wave model"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-29",
+   "in_press": false,
+   "news_date": "2026-11-26",
+   "is_new": false,
+   "bullets": [
+    "WAM at 0.1° driven by six regional climate models, Chinese marginal seas",
+    "Extreme wave intensity rises under high warming, especially East China Sea",
+    "Internal variability dominates uncertainty, 20%–90% of total; frequency trends disagree"
+   ]
+  },
+  {
+   "id": "34514bec5a14",
+   "title": "Instabilities of Finite-Depth Stokes Waves",
+   "authors": [
+    "Eleanor Byrnes",
+    "B. Deconinck",
+    "A. Semenova",
+    "S. Dyachenko"
+   ],
+   "author_count": 4,
+   "venue": null,
+   "date": "2026-11-30",
+   "year": 2026,
+   "abstract": "We study the stability of nonlinear periodic traveling waves on the surface of an ideal fluid with flat bottom. The steepness of these so-called Stokes waves ranges from almost zero to almost maximal, i.e., the Stokes waves that are close to the limiting wave that has a 120 degree corner at the crest. The stability of such $2\\pi$-periodic waves with respect to subharmonic perturbations is studied and results are presented as case studies in water of dimensionless depths $d=10$, $d=1.5$, $d = 1.0$, and $d=0.5$.",
+   "url": "https://www.semanticscholar.org/paper/4143354662947d3172bb13dc1887ee5d3f269061",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2612.00349",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+    "year": 2021
+   },
+   "matched": [
+    "finite depth"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-29",
+   "in_press": false,
+   "news_date": "2026-11-30",
+   "is_new": false,
+   "bullets": [
+    "Subharmonic stability of finite-depth Stokes waves computed up to near-limiting steepness",
+    "Case studies span dimensionless depths from 10 down to 0.5"
+   ]
+  },
+  {
    "id": "2bc8152f4575",
    "title": "UNIDE: Cross-PDE Learning for Noise-Robust Discovery of Governing Equations",
    "authors": [
@@ -7760,51 +7778,6 @@
    "bullets": null
   },
   {
-   "id": "0828ad65e69a",
-   "title": "Discovering like a scientist: Literature-informed dimensionless learning for physical closure of data-driven equations",
-   "authors": [
-    "Hao Xu",
-    "Tianhao Wu",
-    "Dongxiao Zhang"
-   ],
-   "author_count": 3,
-   "venue": "arXiv",
-   "date": "2026-11-04",
-   "year": 2026,
-   "abstract": "Data-driven methods can recover compact equations, yet the physical dependence of their coefficients across operating conditions often remains unresolved. Dimensionless groups can explain this variation, but selecting relevant groups from the many dimensionally admissible combinations remains challenging. Here, we introduce a knowledge-guided framework for dimensionless learning, called π-former. It learns patterns of variable association and exponent assignment from a corpus of 1,288 established dimensionless groups. Under exact dimensional constraints, the model proposes interpretable basic groups whose combinations are optimized against observations. Across seven physical problems, the framework identifies predictive dimensionless coordinates within seconds. Integration with equation discovery further expresses condition-dependent coefficients through these coordinates, recovering established physical scalings in multi-condition simulations. Applied to experimental measurements of evaporation-driven wetting, the framework discovers dimensionless coordinates and uses them to construct a unified trajectory equation. The resulting model generalizes to held-out conditions across liquids and initial volumes, outperforming existing empirical models. These results establish dimensionless learning as a transferable bridge between accumulated scientific knowledge and data-driven equa",
-   "url": "https://arxiv.org/abs/2611.05780",
-   "pdf_url": "https://arxiv.org/pdf/2611.05780v1",
-   "doi": null,
-   "arxiv": "2611.05780",
-   "sources": [
-    "arXiv",
-    "Semantic Scholar"
-   ],
-   "score": 43,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
-    "title": "Discovering equations that govern wave breaking evolution using scientific machine learning",
-    "year": 2024
-   },
-   "matched": [
-    "equation discovery",
-    "data-driven"
-   ],
-   "focus": "ai_only",
-   "cites": [
-    "dofRHEwAAAAJ:isC4tDSrTZIC"
-   ],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-11-04",
-   "is_new": false,
-   "bullets": [
-    "Built π-former, learning dimensionless groups from 1,288 established ones",
-    "Finds predictive coordinates within seconds across seven physical problems"
-   ]
-  },
-  {
    "id": "a7ece8ca6872",
    "title": "Directional wave energy capture by parabolic reflector assisted leeward inlet OWC breakwaters: A review-informed experimental and numerical assessment",
    "authors": [
@@ -7846,6 +7819,50 @@
    "news_date": "2026-12-04",
    "is_new": false,
    "bullets": null
+  },
+  {
+   "id": "0828ad65e69a",
+   "title": "Discovering like a scientist: Literature-informed dimensionless learning for physical closure of data-driven equations",
+   "authors": [
+    "Hao Xu",
+    "Tian-Hao Wu",
+    "Dong-Xiao Zhang"
+   ],
+   "author_count": 3,
+   "venue": null,
+   "date": "2026-11-04",
+   "year": 2026,
+   "abstract": "Data-driven methods can recover compact equations, yet the physical dependence of their coefficients across operating conditions often remains unresolved. Dimensionless groups can explain this variation, but selecting relevant groups from the many dimensionally admissible combinations remains challenging. Here, we introduce a knowledge-guided framework for dimensionless learning, called {\\pi}-former. It learns patterns of variable association and exponent assignment from a corpus of 1,288 established dimensionless groups. Under exact dimensional constraints, the model proposes interpretable basic groups whose combinations are optimized against observations. Across seven physical problems, the framework identifies predictive dimensionless coordinates within seconds. Integration with equation discovery further expresses condition-dependent coefficients through these coordinates, recovering established physical scalings in multi-condition simulations. Applied to experimental measurements of evaporation-driven wetting, the framework discovers dimensionless coordinates and uses them to construct a unified trajectory equation. The resulting model generalizes to held-out conditions across liquids and initial volumes, outperforming existing empirical models. These results establish dimensionless learning as a transferable bridge between accumulated scientific knowledge and data-driven",
+   "url": "https://www.semanticscholar.org/paper/0d6898a5b0c9abf8ded8845dcb807c146c35b2ab",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.05780",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 37,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
+    "title": "Data driven analysis on the extreme wave statistics over an area",
+    "year": 2021
+   },
+   "matched": [
+    "equation discovery",
+    "data-driven"
+   ],
+   "focus": "ai_only",
+   "cites": [
+    "dofRHEwAAAAJ:isC4tDSrTZIC"
+   ],
+   "coauthor": null,
+   "first_seen": "2026-11-22",
+   "in_press": false,
+   "news_date": "2026-11-04",
+   "is_new": false,
+   "bullets": [
+    "Built π-former, learning dimensionless groups from 1,288 established ones",
+    "Finds predictive coordinates within seconds across seven physical problems"
+   ]
   },
   {
    "id": "fb0c30638f71",
