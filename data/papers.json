@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T06:57:36Z",
+ "generated_at": "2026-12-30T12:53:36Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 133
+  "with_bullets": 131
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,31 +12,31 @@
   "semantic_scholar": {
    "ok": true,
    "added": 300,
-   "checked": "2026-12-30T06:52:50Z"
+   "checked": "2026-12-30T12:48:45Z"
   },
   "arxiv": {
    "ok": true,
    "added": 394,
-   "checked": "2026-12-30T06:54:19Z"
+   "checked": "2026-12-30T12:50:15Z"
   },
   "crossref": {
    "ok": true,
-   "added": 433,
-   "checked": "2026-12-30T06:57:24Z"
+   "added": 437,
+   "checked": "2026-12-30T12:53:22Z"
   },
   "openalex": {
    "ok": true,
-   "added": 281,
-   "checked": "2026-12-30T06:57:31Z"
+   "added": 283,
+   "checked": "2026-12-30T12:53:30Z"
   },
   "citing": {
    "ok": true,
    "added": 34,
-   "checked": "2026-12-30T06:57:31Z"
+   "checked": "2026-12-30T12:53:30Z"
   }
  },
  "counts": {
-  "candidates": 1442,
+  "candidates": 1448,
   "kept": 188,
   "citing": 48,
   "new": 47
@@ -334,6 +334,52 @@
    ]
   },
   {
+   "id": "1f48c0f4bd49",
+   "title": "On the effect of permeability on large wave formation induced by abrupt depth transitions",
+   "authors": [
+    "Shern Kai Tan",
+    "Zachary Quek",
+    "Shawn Quek",
+    "Jia Ling Koh",
+    "S. Mendes"
+   ],
+   "author_count": 5,
+   "venue": "arXiv",
+   "date": "2026-12-27",
+   "year": 2026,
+   "abstract": "Abrupt depth transitions can amplify extreme-wave occurrence, yet the influence of permeability on this process remains largely unexplored. We combine laboratory experiments with an effective depth model to investigate irregular waves propagating over impermeable and perforated submerged steps across a range of water depths and incident wave steepnesses. An open-area fraction of only 10% substantially suppresses the local peak in excess kurtosis on the shallow side of the transition. This suppression is particularly pronounced for mildly nonlinear waves in relatively shallow water, where excess kurtosis can approach zero. Negative values develop farther downstream under breaking conditions. As incident wave steepness increases and breaking becomes dominant, the relative suppression weakens and a kurtosis peak persists over both steps. We interpret these observations using a volume-weighted effective depth that accounts for the additional water volume beneath the perforations and captures the observed trend in kurtosis reduction. These findings demonstrate that modest perforation affects extreme-wave statistics differently from bulk wave attenuation.",
+   "url": "https://doi.org/10.48550/arxiv.2612.43746",
+   "pdf_url": "https://arxiv.org/pdf/2612.43746",
+   "doi": "10.48550/arxiv.2612.43746",
+   "arxiv": "2612.43746",
+   "sources": [
+    "Semantic Scholar",
+    "OpenAlex"
+   ],
+   "score": 92,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
+    "title": "The influence of directional spreading on rogue waves triggered by abrupt depth transitions",
+    "year": 2023
+   },
+   "matched": [
+    "extreme wave",
+    "wave statistics",
+    "nonlinear wave",
+    "kurtosis",
+    "depth transition",
+    "irregular wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-30",
+   "in_press": false,
+   "news_date": "2026-12-27",
+   "is_new": true,
+   "bullets": null
+  },
+  {
    "id": "b48afe258771",
    "title": "Data-Driven Solutions to the Wave Action Balance Equation: A Physics-Centric Taxonomy and Review of AI Wave Modelling",
    "authors": [
@@ -468,55 +514,6 @@
    "bullets": [
     "2D and 3D 1:30 tests of wave loads on Fort Boyard walls",
     "3D tests showed stronger localised impulsive loads from focusing and diffraction"
-   ]
-  },
-  {
-   "id": "524257b3d1b0",
-   "title": "On the effect of permeability on large wave formation induced by abrupt depth transitions",
-   "authors": [
-    "Shern Kai Tan",
-    "Zachary Quek",
-    "Shawn Quek",
-    "Jia Ling Koh",
-    "S. Mendes"
-   ],
-   "author_count": 5,
-   "venue": null,
-   "date": "2026-12-27",
-   "year": 2026,
-   "abstract": "Abrupt depth transitions can amplify extreme-wave occurrence, yet the influence of permeability on this process remains largely unexplored. We combine laboratory experiments with an effective depth model to investigate irregular waves propagating over impermeable and perforated submerged steps across a range of water depths and incident wave steepnesses. An open-area fraction of only 10% substantially suppresses the local peak in excess kurtosis on the shallow side of the transition. This suppression is particularly pronounced for mildly nonlinear waves in relatively shallow water, where excess kurtosis can approach zero. Negative values develop farther downstream under breaking conditions. As incident wave steepness increases and breaking becomes dominant, the relative suppression weakens and a kurtosis peak persists over both steps. We interpret these observations using a volume-weighted effective depth that accounts for the additional water volume beneath the perforations and captures the observed trend in kurtosis reduction. These findings demonstrate that modest perforation affects extreme-wave statistics differently from bulk wave attenuation.",
-   "url": "https://www.semanticscholar.org/paper/9c4c7d3fb9a01f606028a7eadbf1b2d7f66360ee",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2612.43746",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 87,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
-    "title": "The influence of directional spreading on rogue waves triggered by abrupt depth transitions",
-    "year": 2023
-   },
-   "matched": [
-    "extreme wave",
-    "wave statistics",
-    "nonlinear wave",
-    "kurtosis",
-    "depth transition",
-    "irregular wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-30",
-   "in_press": false,
-   "news_date": "2026-12-27",
-   "is_new": true,
-   "bullets": [
-    "Flume tests of irregular waves over impermeable and perforated submerged steps",
-    "A 10% open area strongly suppresses the kurtosis peak past the step",
-    "A volume-weighted effective depth captures the kurtosis reduction trend"
    ]
   },
   {
@@ -3137,6 +3134,55 @@
    ]
   },
   {
+   "id": "1fdb771c3219",
+   "title": "Adverse Impact of Explicit Ocean‐Wave Coupling on the Climatology of Tropical Cyclones and Their Environment in E3SM",
+   "authors": [
+    "Karthik Balaguru",
+    "Sha Feng",
+    "Shixuan Zhang",
+    "Sourav Taraphdar",
+    "Lai-Yung Ruby Leung",
+    "Bryce E. Harrop",
+    "Oluwayemi A. Garuba",
+    "Erin Emily Thomas"
+   ],
+   "author_count": 8,
+   "venue": "Journal of Geophysical Research: Oceans",
+   "date": "2026-10-07",
+   "year": 2026,
+   "abstract": "Upper‐ocean processes play a pivotal role in the development of tropical cyclones (TCs) through their modulation of sea surface temperatures, and consequently, air‐sea fluxes and the large‐scale storm environment. While most fully‐coupled Earth system models represent key processes such as vertical mixing, few incorporate the effect of surface ocean waves. Here, using a regionally refined configuration of the Energy Exascale Earth System Model that can explicitly resolve TCs over the North Atlantic, we conduct simulations to understand how the inclusion of waves may modulate storms in the model by running a configuration where the ocean component is coupled to WAVEWATCH III. Compared to the simulation without waves, TCs are weaker and their activity is reduced in the simulation with waves, especially over the TC main development region. Analysis indicates that a relatively larger positive vertical wind shear bias, which results from a larger cold SST bias and hence, a stronger North Atlantic subtropical high, is likely responsible. Further, an examination of TC cold wakes revealed that the magnitude of storm‐induced SST cooling is reduced in the simulation with waves relative to the simulation without waves, despite evidence of stronger TC‐induced upper‐ocean mixing in the former. This can be attributed to the “background state” effect of waves, which is to produce climatologic",
+   "url": "https://doi.org/10.1029/2026jc024459",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024459",
+   "doi": "10.1029/2026jc024459",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 67,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ufrVoPGSRksC",
+    "title": "A reduced order model for space–time wave statistics using probabilistic decomposition–synthesis method",
+    "year": 2022
+   },
+   "matched": [
+    "wavewatch",
+    "ocean wave",
+    "air-sea"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-30",
+   "in_press": false,
+   "news_date": "2026-10-07",
+   "is_new": false,
+   "bullets": [
+    "Coupled WAVEWATCH III into regionally refined E3SM over North Atlantic",
+    "With waves, tropical cyclones weaker and less frequent from larger shear bias",
+    "Storm-induced SST cooling reduced despite stronger upper-ocean mixing"
+   ]
+  },
+  {
    "id": "559bb844beab",
    "title": "A design wave method for the prediction of extreme combined wind-wave loads on floating wind turbines",
    "authors": [
@@ -5632,6 +5678,46 @@
    ]
   },
   {
+   "id": "1bb7f5dfd292",
+   "title": "Excitation regulation of ring-structured freak wave and two-bright-one-dark soliton compounds with partially nonlocal property",
+   "authors": [
+    "Rumeng Zhao",
+    "Lingwei Hu",
+    "Jinkun Wang",
+    "Jing Yang",
+    "Jitao Li"
+   ],
+   "author_count": 5,
+   "venue": "Chaos, Solitons & Fractals",
+   "date": "2026-11",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.chaos.2026.119083",
+   "pdf_url": null,
+   "doi": "10.1016/j.chaos.2026.119083",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 58,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
+    "title": "Preliminary investigation on statistical properties of extreme waves under unsteady wind",
+    "year": 2021
+   },
+   "matched": [
+    "freak wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinghua Wang",
+   "first_seen": "2026-12-30",
+   "in_press": false,
+   "news_date": "2026-11-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "09f5498edd4a",
    "title": "EFFECT OF REEF STRUCTURES ON WAVE BREAKING AND OVERTURNING PARAMETERS",
    "authors": [
@@ -7101,98 +7187,6 @@
    "news_date": "2026-11-28",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "ff72214eeb58",
-   "title": "Recent advances in wave–structure interaction",
-   "authors": [
-    "S. Zheng",
-    "D. M. Greaves",
-    "C. Guedes Soares",
-    "M. H. Meylan",
-    "H. B. Bingham",
-    "M. Brocchini",
-    "H. Liang"
-   ],
-   "author_count": 7,
-   "venue": "Physics of Fluids",
-   "date": "2026-09-01",
-   "year": 2026,
-   "abstract": "This editorial introduces the special issue Recent advances in wave–structure interaction. It collects 59 peer-reviewed papers from 21 countries and regions, which are organized into nine thematic areas, including offshore renewable energy, breakwater systems, seabed bathymetry, porous and plate-like structures, very large floating structures, resonance phenomena, and other marine applications. The collection demonstrates how the field is moving toward more integrated, multi-physics, and design-oriented approaches, combining analytical theory, numerical simulation, laboratory experiments, and optimization methods to address increasingly complex wave–structure problems. Across the selected papers, the themes include improved energy capture for wave and hybrid wind–wave systems, better understanding of wave attenuation and resonance in coastal protection structures, refined treatment of seabed and bathymetric effects on wave evolution, and more accurate modeling of hydroelastic and nonlinear structural responses under realistic environmental loading. In summary, the special issue demonstrates both the breadth of current research and the growing emphasis on practical engineering guidance for resilient, efficient, and environmentally responsible marine systems.",
-   "url": "https://doi.org/10.1063/5.0351144",
-   "pdf_url": null,
-   "doi": "10.1063/5.0351144",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
-    "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
-    "year": 2025
-   },
-   "matched": [
-    "wave-structure interaction",
-    "offshore renewable",
-    "wind wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Harry B. Bingham",
-   "first_seen": "2026-12-27",
-   "in_press": false,
-   "news_date": "2026-09-01",
-   "is_new": false,
-   "bullets": [
-    "Editorial for special issue of 59 papers from 21 countries",
-    "Nine themes, including offshore renewables, breakwaters, hydroelasticity and resonance"
-   ]
-  },
-  {
-   "id": "0cbc3355759e",
-   "title": "Prediction method for small-sample ocean wave data based on optimal decomposition",
-   "authors": [
-    "Jie Zhao",
-    "Zexiao Xie",
-    "Liang Pei",
-    "Junxian Yang",
-    "Wei Zheng"
-   ],
-   "author_count": 5,
-   "venue": "Journal of Ocean Engineering and Science",
-   "date": "2026-09-01",
-   "year": 2026,
-   "abstract": "In marine wave prediction scenarios, where multivariate elements are relatively scarce, sample data volumes are small, and data sources are limited, a hybrid prediction model is proposed to enhance the utilization efficiency and accuracy of small-sample wave data. This model addresses challenges such as long-range dependence, extreme value fluctuations, and non-stationarity in the prediction of significant wave height time series by combining information-optimal decomposition with artificial intelligence-based prediction. By integrating an Improved Energy Valley Optimizer (IEVO) with variational mode decomposition (VMD), the model effectively extracts the feature information structure from small-sample wave data. Subsequently, a deep architecture of a Temporal Convolutional Network (TCN) enhanced with self-attention mechanisms is optimally configured based on the number of features. Finally, Bidirectional Long Short-Term Memory (BiLSTM) is employed to capture bidirectional time series correlations and short-term dynamics, resulting in more accurate predictions. The results demonstrate that the proposed model trend aligns closely with the measured values, exhibiting the smallest deviation in 96-step predictions. Compared to the existing combined model, it presents distinct advantages. In both small and large wave prediction scenarios, the MAE, MAPE, MSE, and RMSE of the proposed",
-   "url": "https://doi.org/10.1016/j.joes.2026.09.004",
-   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2468013326001518/pdf",
-   "doi": "10.1016/j.joes.2026.09.004",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 54,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:3fE2CSJIrl8C",
-    "title": "A hybrid model for online short-term tidal energy forecasting",
-    "year": 2023
-   },
-   "matched": [
-    "ocean wave",
-    "wave prediction",
-    "wave height"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-30",
-   "in_press": false,
-   "news_date": "2026-09-01",
-   "is_new": false,
-   "bullets": [
-    "Hybrid VMD, TCN-attention and BiLSTM model predicts small-sample wave height",
-    "Smallest deviation at 96-step predictions; beats existing combined models"
-   ]
   },
   {
    "id": "2bc8152f4575",
