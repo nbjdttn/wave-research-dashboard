@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:15:00Z",
+ "generated_at": "2026-12-30T07:20:00Z",
  "by": "Claude (agent pass)",
  "headline": "Leverhulme fellowships open on Friday",
  "items": [
@@ -17,15 +17,15 @@
   },
   {
    "kind": "paper",
-   "title": "Real-variable equation tracks deep-water waves through focusing",
-   "text": "Simson's canonical transformation gives a unidirectional equation recovering third-order Stokes waves, Dysthe and breathers, and following Euler at moderate steepness.",
-   "url": "https://doi.org/10.1017/jfm.2026.12307"
+   "title": "Phase-locked harmonics explain the secondary load cycle on cylinders",
+   "text": "Hlophe, Taylor and Ding's 15th-order Stokes force expansion reproduces the secondary load cycle; harmonics 4–9 set its shape and timing.",
+   "url": "https://doi.org/10.1017/jfm.2026.12421"
   },
   {
    "kind": "paper",
-   "title": "DeepONet surrogate predicts SWAN bulk wave parameters",
-   "text": "At Duck, North Carolina it runs four orders of magnitude faster, with 1.91% relative error in wave height.",
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.127866"
+   "title": "Ten per cent perforation suppresses kurtosis peak over depth steps",
+   "text": "Flume tests show modest perforation cuts excess kurtosis behind a submerged step, most for mildly nonlinear waves in shallow water.",
+   "url": "https://www.semanticscholar.org/paper/9c4c7d3fb9a01f606028a7eadbf1b2d7f66360ee"
   }
  ]
 }

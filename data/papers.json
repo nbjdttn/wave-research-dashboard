@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 127
+  "with_bullets": 133
  },
  "window_days": 120,
  "new_days": 10,
@@ -465,7 +465,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "2D and 3D 1:30 tests of wave loads on Fort Boyard walls",
+    "3D tests showed stronger localised impulsive loads from focusing and diffraction"
+   ]
   },
   {
    "id": "524257b3d1b0",
@@ -510,7 +513,11 @@
    "in_press": false,
    "news_date": "2026-12-27",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Flume tests of irregular waves over impermeable and perforated submerged steps",
+    "A 10% open area strongly suppresses the kurtosis peak past the step",
+    "A volume-weighted effective depth captures the kurtosis reduction trend"
+   ]
   },
   {
    "id": "7daee1c75d6e",
@@ -1086,7 +1093,10 @@
    "in_press": false,
    "news_date": "2026-12-28",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Stokes expansion to 15th force harmonic models loads on a surface-piercing cylinder",
+    "Secondary load cycle arises from phase-locked harmonics; orders 4–9 are essential"
+   ]
   },
   {
    "id": "29926548cb7d",
@@ -3268,7 +3278,11 @@
    "in_press": false,
    "news_date": "2026-12-15",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Basin experiments estimate vorticity forcing along individual breaking crests from imagery",
+    "Broader directional spread, with more crest ends, raises total vorticity forcing",
+    "Forcing is larger in the outer surf zone than the inner"
+   ]
   },
   {
    "id": "69d140898702",
@@ -4272,7 +4286,10 @@
    "in_press": false,
    "news_date": "2026-12-01",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Coupled theory and numerical tank study pitch–sloshing resonance of a floating tank",
+    "Pitch grows with liquid depth; sloshing moves from anti-phase to in-phase"
+   ]
   },
   {
    "id": "c696196dcf9e",
@@ -5416,7 +5433,10 @@
    "in_press": false,
    "news_date": "2026-12-21",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "OpenFOAM, SWASH and Delft3D-FM define near-bed velocities at Princess Elisabeth Island",
+    "SWASH agreed closely with CFD for wave-structure interaction in shallow water"
+   ]
   },
   {
    "id": "0da23bbe0ff8",
