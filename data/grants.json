@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:53:36Z",
+ "generated_at": "2026-12-31T06:57:41Z",
  "counts": {
   "scanned": {
    "ukri_open": 126,
@@ -5279,7 +5279,7 @@
    "url": "https://www.ice.org.uk/get-involved/awards-and-grants/research-and-development-enabling-fund",
    "published": null,
    "first_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "reason": "Topic: Civil engineering fund; this year's three themes are unseen, so offshore or coastal fit is unconfirmed.",
    "fit_score": 50
   },
@@ -5661,25 +5661,25 @@
   "ukri": {
    "ok": true,
    "count": 126,
-   "checked": "2026-12-30T12:53:36Z",
-   "last_success": "2026-12-30T12:53:36Z"
+   "checked": "2026-12-31T06:57:41Z",
+   "last_success": "2026-12-31T06:57:41Z"
   },
   "ukri_archive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-30T12:53:36Z",
-   "last_success": "2026-12-30T12:53:36Z"
+   "checked": "2026-12-31T06:57:41Z",
+   "last_success": "2026-12-31T06:57:41Z"
   },
   "eu": {
    "ok": true,
    "count": 109,
-   "checked": "2026-12-30T12:53:36Z",
-   "last_success": "2026-12-30T12:53:36Z"
+   "checked": "2026-12-31T06:57:41Z",
+   "last_success": "2026-12-31T06:57:41Z"
   },
   "schemes": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-30T12:53:36Z"
+   "checked": "2026-12-31T06:57:41Z"
   }
  },
  "ai": {
