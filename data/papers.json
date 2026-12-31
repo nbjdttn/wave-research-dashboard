@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 126
+  "with_bullets": 129
  },
  "window_days": 120,
  "new_days": 10,
@@ -377,7 +377,11 @@
    "in_press": false,
    "news_date": "2026-12-27",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Flume tests of irregular waves over impermeable and perforated submerged steps",
+    "A 10% open area strongly suppresses the kurtosis peak past the step",
+    "A volume-weighted effective depth captures the kurtosis reduction trend"
+   ]
   },
   {
    "id": "b48afe258771",
@@ -4523,7 +4527,10 @@
    "in_press": false,
    "news_date": "2026-12-30",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "PINN whose auxiliary network learns equation-wise residual weights near discontinuities",
+    "Tested on shallow-water, Burgers and Euler problems, including Woodward–Colella blast waves"
+   ]
   },
   {
    "id": "526522a63d67",
@@ -5633,7 +5640,10 @@
    "in_press": false,
    "news_date": "2026-12-11",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Constructal Design and 37 VOF simulations shape an overtopping wave energy converter",
+    "Varies submergence depth and ramp angle for a southern Brazil wave climate"
+   ]
   },
   {
    "id": "09f5498edd4a",

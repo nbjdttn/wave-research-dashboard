@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:53:47Z",
+ "generated_at": "2026-12-31T06:59:59Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 306,
@@ -15,7 +15,7 @@
   "located": 285,
   "papers_covered": 56,
   "papers_with_doi": 56,
-  "scholar_citations": 657
+  "scholar_citations": 661
  },
  "by_month": [
   {
@@ -579,7 +579,7 @@
    "title": "Generative discovery of partial differential equations by learning from math handbooks",
    "year": 2025,
    "venue": "Nature Communications",
-   "scholar": 27,
+   "scholar": 31,
    "found": 32,
    "recent": 30,
    "influential": 1
@@ -619,7 +619,7 @@
    "title": "The influence of directional spreading on rogue waves triggered by abrupt depth transitions",
    "year": 2023,
    "venue": "Journal of Fluid Mechanics",
-   "scholar": 22,
+   "scholar": 23,
    "found": 17,
    "recent": 11,
    "influential": 0
@@ -729,7 +729,7 @@
    "title": "A new Gaussian process based model for non-linear wave loading on vertical cylinders",
    "year": 2024,
    "venue": "Coastal Engineering",
-   "scholar": 22,
+   "scholar": 23,
    "found": 17,
    "recent": 6,
    "influential": 0
@@ -739,7 +739,7 @@
    "title": "RTide: Automating the tidal response method",
    "year": 2025,
    "venue": "JGR: Machine Learning and Computation",
-   "scholar": 14,
+   "scholar": 13,
    "found": 8,
    "recent": 5,
    "influential": 0
@@ -759,7 +759,7 @@
    "title": "Tidal corrections from and for SWOT using a spatially coherent variational Bayesian harmonic analysis",
    "year": 2025,
    "venue": "JGR: Oceans",
-   "scholar": 17,
+   "scholar": 16,
    "found": 13,
    "recent": 4,
    "influential": 1

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T07:20:00Z",
+ "generated_at": "2026-12-31T07:15:00Z",
  "by": "Claude (agent pass)",
- "headline": "Leverhulme fellowships open on Friday",
+ "headline": "Leverhulme fellowships open tomorrow",
  "items": [
   {
    "kind": "funding",
@@ -23,9 +23,9 @@
   },
   {
    "kind": "paper",
-   "title": "Ten per cent perforation suppresses kurtosis peak over depth steps",
-   "text": "Flume tests show modest perforation cuts excess kurtosis behind a submerged step, most for mildly nonlinear waves in shallow water.",
-   "url": "https://www.semanticscholar.org/paper/9c4c7d3fb9a01f606028a7eadbf1b2d7f66360ee"
+   "title": "Plunging breakers drive peak Eddystone Lighthouse accelerations",
+   "text": "Banfi and colleagues analyse 3,085 storm responses from geophones and video; plunging waves breaking at the tower gave accelerations up to 0.1g.",
+   "url": "https://doi.org/10.1680/jmaen.26.00025"
   }
  ]
 }
