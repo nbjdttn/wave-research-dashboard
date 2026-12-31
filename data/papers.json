@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T06:57:41Z",
+ "generated_at": "2026-12-31T13:07:06Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 129
+  "with_bullets": 130
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 300,
-   "checked": "2026-12-31T06:53:50Z"
+   "checked": "2026-12-31T13:03:30Z"
   },
   "arxiv": {
    "ok": true,
    "added": 394,
-   "checked": "2026-12-31T06:55:18Z"
+   "checked": "2026-12-31T13:05:03Z"
   },
   "crossref": {
    "ok": true,
-   "added": 438,
-   "checked": "2026-12-31T06:57:30Z"
+   "added": 439,
+   "checked": "2026-12-31T13:06:55Z"
   },
   "openalex": {
    "ok": true,
-   "added": 282,
-   "checked": "2026-12-31T06:57:34Z"
+   "added": 280,
+   "checked": "2026-12-31T13:07:02Z"
   },
   "citing": {
    "ok": true,
    "added": 30,
-   "checked": "2026-12-31T06:57:34Z"
+   "checked": "2026-12-31T13:07:02Z"
   }
  },
  "counts": {
-  "candidates": 1444,
+  "candidates": 1443,
   "kept": 184,
   "citing": 44,
-  "new": 44
+  "new": 45
  },
  "papers": [
   {
@@ -494,7 +494,7 @@
     "Semantic Scholar",
     "arXiv"
    ],
-   "score": 87,
+   "score": 88,
    "similar_to": {
     "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
     "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
@@ -914,6 +914,55 @@
    ]
   },
   {
+   "id": "a2392d2eb07e",
+   "title": "Generation of extreme waves with flexible features in fully nonlinear wave models",
+   "authors": [
+    "Ji Young Seo",
+    "K. Maki",
+    "Yu-Lin Pan",
+    "Bo Woo Nam",
+    "Wen-Zhe Xu"
+   ],
+   "author_count": 5,
+   "venue": "Journal of Fluid Mechanics",
+   "date": "2026-11-05",
+   "year": 2026,
+   "abstract": "Abstract Content of image described in text. We consider the generation of extreme waves of flexible features in deep-water surface gravity waves, in the context of the fully nonlinear wave model, i.e. Euler equations of the free surface. This is achieved through a recently developed GenWave approach, coupled with the high-order spectral method to solve the Euler equations. Through an iterative refinement procedure, GenWave progressively refines the initial phases associated with a given wave spectrum, which leads to extreme-wave generation at specified design time and location, with their probability of exceedance quantified. In this study, we consider two types of extreme waves, enabled by the flexibility of GenWave. The first type is a spatially and temporally localised rogue wave, and second is a spatially localised extreme-wave group propagating at a constant speed. The two generated extreme-wave profiles are compared with their prototypes – the Peregrine soliton and regular soliton (or bright soliton) in the context of the nonlinear Schrödinger equation (NLS), with reasonable agreement. For the persistent group, comparison with linear evolution and the NLS identifies nonlinear persistence, faster propagation and bound-wave content beyond the leading-order NLS description.",
+   "url": "https://doi.org/10.1017/jfm.2026.12235",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8CF9ACAC32797CD2202243F1788ECADC/S0022112026122356a.pdf/div-class-title-generation-of-extreme-waves-with-flexible-features-in-fully-nonlinear-wave-models-div.pdf",
+   "doi": "10.1017/jfm.2026.12235",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar",
+    "OpenAlex"
+   ],
+   "score": 80,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
+    "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
+    "year": 2023
+   },
+   "matched": [
+    "rogue wave",
+    "extreme wave",
+    "nonlinear wave",
+    "surface gravity wave",
+    "wave group",
+    "free surface"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Wentao Xu",
+   "first_seen": "2026-11-22",
+   "in_press": false,
+   "news_date": "2026-11-05",
+   "is_new": false,
+   "bullets": [
+    "GenWave with HOS generates designed extreme waves at set time and place",
+    "Rogue wave and persistent group agree reasonably with Peregrine and soliton"
+   ]
+  },
+  {
    "id": "c08b6c1ad997",
    "title": "Spatiotemporal Reconstruction of Ocean Wave Fields from Sparse Measurement Probes",
    "authors": [
@@ -1047,55 +1096,6 @@
    "bullets": null
   },
   {
-   "id": "a2392d2eb07e",
-   "title": "Generation of extreme waves with flexible features in fully nonlinear wave models",
-   "authors": [
-    "Ji Young Seo",
-    "K. Maki",
-    "Yu-Lin Pan",
-    "Bo Woo Nam",
-    "Wen-Zhe Xu"
-   ],
-   "author_count": 5,
-   "venue": "Journal of Fluid Mechanics",
-   "date": "2026-11-05",
-   "year": 2026,
-   "abstract": "Abstract Content of image described in text. We consider the generation of extreme waves of flexible features in deep-water surface gravity waves, in the context of the fully nonlinear wave model, i.e. Euler equations of the free surface. This is achieved through a recently developed GenWave approach, coupled with the high-order spectral method to solve the Euler equations. Through an iterative refinement procedure, GenWave progressively refines the initial phases associated with a given wave spectrum, which leads to extreme-wave generation at specified design time and location, with their probability of exceedance quantified. In this study, we consider two types of extreme waves, enabled by the flexibility of GenWave. The first type is a spatially and temporally localised rogue wave, and second is a spatially localised extreme-wave group propagating at a constant speed. The two generated extreme-wave profiles are compared with their prototypes – the Peregrine soliton and regular soliton (or bright soliton) in the context of the nonlinear Schrödinger equation (NLS), with reasonable agreement. For the persistent group, comparison with linear evolution and the NLS identifies nonlinear persistence, faster propagation and bound-wave content beyond the leading-order NLS description.",
-   "url": "https://doi.org/10.1017/jfm.2026.12235",
-   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8CF9ACAC32797CD2202243F1788ECADC/S0022112026122356a.pdf/div-class-title-generation-of-extreme-waves-with-flexible-features-in-fully-nonlinear-wave-models-div.pdf",
-   "doi": "10.1017/jfm.2026.12235",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
-   ],
-   "score": 79,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
-    "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
-    "year": 2023
-   },
-   "matched": [
-    "rogue wave",
-    "extreme wave",
-    "nonlinear wave",
-    "surface gravity wave",
-    "wave group",
-    "free surface"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Wentao Xu",
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-11-05",
-   "is_new": false,
-   "bullets": [
-    "GenWave with HOS generates designed extreme waves at set time and place",
-    "Rogue wave and persistent group agree reasonably with Peregrine and soliton"
-   ]
-  },
-  {
    "id": "8345898a9ddd",
    "title": "Hamiltonian symmetry behind the vanishing of four-wave interactions at non-trivial resonances for one-dimensional deep-water waves",
    "authors": [
@@ -1158,7 +1158,7 @@
     "Crossref",
     "OpenAlex"
    ],
-   "score": 77,
+   "score": 76,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
     "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
@@ -1420,6 +1420,58 @@
    ]
   },
   {
+   "id": "79eff9a90b80",
+   "title": "Nonlinear free-surface evolution and focusing behavior of directionally spread waves",
+   "authors": [
+    "Lei Fu",
+    "Dezhi Ning",
+    "Haoyu Ding",
+    "Dongfang Liang"
+   ],
+   "author_count": 4,
+   "venue": "Applied Ocean Research",
+   "date": "2026-10",
+   "year": 2026,
+   "abstract": "Accurate prediction of extreme waves is essential for ensuring the reliability of coastal and offshore infrastructures under complex sea conditions. However, a clear spectral interpretation of the harmonic decomposition employed in directional wave focusing is still lacking. This research develops a fully nonlinear numerical model, validates it against laboratory experiments to investigates the nonlinear evolution and focusing behavior of unidirectional, bidirectional, and multidirectional wave groups. It covers distinct nonlinear phenomena in wave focusing and quantifies the amplitudes and spatial distributions of the components up to the fourth order, providing new insights into the nonlinear mechanisms governing wave focusing. A novel higher-order boundary element method (HOBEM) is developed for directionally focused waves, which employs uniformly distributed inner sources on a three-dimensional cylindrical boundary, coupled with a vector-based control strategy for precise phase alignment and improved computational efficiency. The results demonstrate that unidirectional focused waves exhibit stronger energy transfer from the fundamental frequency to high harmonics than multidirectional waves, with growing differences for steeper waves. For bidirectional focused waves, the strength of the energy transfer to higher harmonics weakens with the increasing directional separation a",
+   "url": "https://doi.org/10.1016/j.apor.2026.105252",
+   "pdf_url": "https://doi.org/10.1016/j.apor.2026.105252",
+   "doi": "10.1016/j.apor.2026.105252",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "score": 76,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:4DMP91E08xMC",
+    "title": "Experimental investigation of nonlinear forces on a monopile offshore wind turbine foundation under directionally spread waves",
+    "year": 2025
+   },
+   "matched": [
+    "extreme wave",
+    "wave group",
+    "free surface",
+    "sea state",
+    "focused wave",
+    "wave focusing"
+   ],
+   "focus": "domain",
+   "cites": [
+    "dofRHEwAAAAJ:NMxIlDl6LWMC"
+   ],
+   "coauthor": "Haoyu Ding",
+   "first_seen": "2026-11-22",
+   "in_press": false,
+   "news_date": "2026-10-01",
+   "is_new": false,
+   "bullets": [
+    "Developed HOBEM model for directional focused waves, validated experimentally",
+    "Unidirectional waves transfer more energy to higher harmonics than multidirectional",
+    "Bidirectional harmonic transfer weakens with larger directional separation"
+   ]
+  },
+  {
    "id": "26d4807f44f5",
    "title": "Surface gravity wave-mean flow interaction with comparable spatial scales. Part II: two-way coupling and wave-wave interactions",
    "authors": [
@@ -1505,58 +1557,6 @@
    "is_new": true,
    "bullets": [
     "Multi-decadal US nearshore wave trends assessed from WIS hindcasts checked against buoys"
-   ]
-  },
-  {
-   "id": "79eff9a90b80",
-   "title": "Nonlinear free-surface evolution and focusing behavior of directionally spread waves",
-   "authors": [
-    "Lei Fu",
-    "Dezhi Ning",
-    "Haoyu Ding",
-    "Dongfang Liang"
-   ],
-   "author_count": 4,
-   "venue": "Applied Ocean Research",
-   "date": "2026-10",
-   "year": 2026,
-   "abstract": "Accurate prediction of extreme waves is essential for ensuring the reliability of coastal and offshore infrastructures under complex sea conditions. However, a clear spectral interpretation of the harmonic decomposition employed in directional wave focusing is still lacking. This research develops a fully nonlinear numerical model, validates it against laboratory experiments to investigates the nonlinear evolution and focusing behavior of unidirectional, bidirectional, and multidirectional wave groups. It covers distinct nonlinear phenomena in wave focusing and quantifies the amplitudes and spatial distributions of the components up to the fourth order, providing new insights into the nonlinear mechanisms governing wave focusing. A novel higher-order boundary element method (HOBEM) is developed for directionally focused waves, which employs uniformly distributed inner sources on a three-dimensional cylindrical boundary, coupled with a vector-based control strategy for precise phase alignment and improved computational efficiency. The results demonstrate that unidirectional focused waves exhibit stronger energy transfer from the fundamental frequency to high harmonics than multidirectional waves, with growing differences for steeper waves. For bidirectional focused waves, the strength of the energy transfer to higher harmonics weakens with the increasing directional separation a",
-   "url": "https://doi.org/10.1016/j.apor.2026.105252",
-   "pdf_url": "https://doi.org/10.1016/j.apor.2026.105252",
-   "doi": "10.1016/j.apor.2026.105252",
-   "arxiv": null,
-   "sources": [
-    "Crossref",
-    "OpenAlex",
-    "Semantic Scholar"
-   ],
-   "score": 75,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:4DMP91E08xMC",
-    "title": "Experimental investigation of nonlinear forces on a monopile offshore wind turbine foundation under directionally spread waves",
-    "year": 2025
-   },
-   "matched": [
-    "extreme wave",
-    "wave group",
-    "free surface",
-    "sea state",
-    "focused wave",
-    "wave focusing"
-   ],
-   "focus": "domain",
-   "cites": [
-    "dofRHEwAAAAJ:NMxIlDl6LWMC"
-   ],
-   "coauthor": "Haoyu Ding",
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-10-01",
-   "is_new": false,
-   "bullets": [
-    "Developed HOBEM model for directional focused waves, validated experimentally",
-    "Unidirectional waves transfer more energy to higher harmonics than multidirectional",
-    "Bidirectional harmonic transfer weakens with larger directional separation"
    ]
   },
   {
@@ -1647,6 +1647,58 @@
    "bullets": [
     "Deep learning plus compressed sensing reconstructs nonlinear wave fields from one gauge",
     "Forecast soliton-driven rogue waves agreed excellently with wave-tank measurements"
+   ]
+  },
+  {
+   "id": "473fd5c272ca",
+   "title": "Experimental Investigation of Stress Responses of an Offshore Wind Turbine Jacket Foundation Under Strongly Nonlinear Wave–Current Interaction",
+   "authors": [
+    "Jing-Qi Wo",
+    "Hai-Bo Xu",
+    "Yong-Ping Chen",
+    "Wen-Jie Xia",
+    "Chun-Yang Xu",
+    "Liang Xu",
+    "Xiao-Tian Zhou"
+   ],
+   "author_count": 7,
+   "venue": "Journal of Marine Science and Engineering",
+   "date": "2026-12-02",
+   "year": 2026,
+   "abstract": "Strongly nonlinear wave–current interactions can significantly alter local hydrodynamic loading and structural stress responses of offshore wind turbine jacket foundations. A 1:100-scale model representing a 16 MW turbine jacket foundation was tested in a wave–current flume under regular waves without current, regular waves with following or opposing currents, and irregular waves with a following current. Free-surface elevations, pointwise velocities, and strains at selected members were measured to characterize the local wave field and bending-related stress responses. A supplementary test compared two model locations under identical prescribed wave–current settings. Local wave conditions were described using measured waveforms, wave-height-to-depth ratios (0.413–0.600), and dimensionless parameters based on a common no-current reference wavelength, while the irregular-wave record was characterized by spectral analysis. The measured waveforms exhibited finite-amplitude nonlinear characteristics. At the primary model section, opposing current increased the measured wave height by 12.7% relative to the wave-only case, accompanied by sharper crests. Full-record stress ranges at the pile-leg base and inclined main leg increased by 66.0% and 40.9%, respectively. The corresponding increases in mean cycle stress range were 45.7% and 15.6%, whereas under following current (LC2) the in",
+   "url": "https://doi.org/10.3390/jmse14232305",
+   "pdf_url": "https://www.mdpi.com/2077-1312/14/23/2305/pdf",
+   "doi": "10.3390/jmse14232305",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar",
+    "OpenAlex"
+   ],
+   "score": 74,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:4DMP91E08xMC",
+    "title": "Experimental investigation of nonlinear forces on a monopile offshore wind turbine foundation under directionally spread waves",
+    "year": 2025
+   },
+   "matched": [
+    "nonlinear wave",
+    "offshore wind",
+    "free surface",
+    "hydrodynamics",
+    "wave field",
+    "irregular wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Yuntian Chen",
+   "first_seen": "2026-12-30",
+   "in_press": false,
+   "news_date": "2026-12-02",
+   "is_new": false,
+   "bullets": [
+    "1:100 jacket foundation for a 16 MW turbine tested in a wave–current flume",
+    "Opposing current raised measured wave height 12.7% and sharpened crests",
+    "Stress ranges rose 66% at the pile-leg base, 41% on the main leg"
    ]
   },
   {
@@ -1789,58 +1841,6 @@
    ]
   },
   {
-   "id": "473fd5c272ca",
-   "title": "Experimental Investigation of Stress Responses of an Offshore Wind Turbine Jacket Foundation Under Strongly Nonlinear Wave–Current Interaction",
-   "authors": [
-    "Jing-Qi Wo",
-    "Hai-Bo Xu",
-    "Yong-Ping Chen",
-    "Wen-Jie Xia",
-    "Chun-Yang Xu",
-    "Liang Xu",
-    "Xiao-Tian Zhou"
-   ],
-   "author_count": 7,
-   "venue": "Journal of Marine Science and Engineering",
-   "date": "2026-12-02",
-   "year": 2026,
-   "abstract": "Strongly nonlinear wave–current interactions can significantly alter local hydrodynamic loading and structural stress responses of offshore wind turbine jacket foundations. A 1:100-scale model representing a 16 MW turbine jacket foundation was tested in a wave–current flume under regular waves without current, regular waves with following or opposing currents, and irregular waves with a following current. Free-surface elevations, pointwise velocities, and strains at selected members were measured to characterize the local wave field and bending-related stress responses. A supplementary test compared two model locations under identical prescribed wave–current settings. Local wave conditions were described using measured waveforms, wave-height-to-depth ratios (0.413–0.600), and dimensionless parameters based on a common no-current reference wavelength, while the irregular-wave record was characterized by spectral analysis. The measured waveforms exhibited finite-amplitude nonlinear characteristics. At the primary model section, opposing current increased the measured wave height by 12.7% relative to the wave-only case, accompanied by sharper crests. Full-record stress ranges at the pile-leg base and inclined main leg increased by 66.0% and 40.9%, respectively. The corresponding increases in mean cycle stress range were 45.7% and 15.6%, whereas under following current (LC2) the in",
-   "url": "https://doi.org/10.3390/jmse14232305",
-   "pdf_url": "https://www.mdpi.com/2077-1312/14/23/2305/pdf",
-   "doi": "10.3390/jmse14232305",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar",
-    "OpenAlex"
-   ],
-   "score": 73,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
-    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
-    "year": 2025
-   },
-   "matched": [
-    "nonlinear wave",
-    "offshore wind",
-    "free surface",
-    "hydrodynamics",
-    "wave field",
-    "irregular wave"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": "Yuntian Chen",
-   "first_seen": "2026-12-30",
-   "in_press": false,
-   "news_date": "2026-12-02",
-   "is_new": false,
-   "bullets": [
-    "1:100 jacket foundation for a 16 MW turbine tested in a wave–current flume",
-    "Opposing current raised measured wave height 12.7% and sharpened crests",
-    "Stress ranges rose 66% at the pile-leg base, 41% on the main leg"
-   ]
-  },
-  {
    "id": "146dc5f26542",
    "title": "Load dominance and spatial response contrast in monopile-supported offshore wind turbines under extreme wind-wave conditions",
    "authors": [
@@ -1880,100 +1880,6 @@
    "news_date": "2026-12-01",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "fc7907e899a9",
-   "title": "ATTENUATION OF INFRAGRAVITY WAVES BY SALTMARSHES DURING TROPICAL CYCLONES",
-   "authors": [
-    "Q. Chen",
-    "Jie Huang",
-    "Ling Zhu",
-    "N. Jafari",
-    "Zhi-Ling Liao",
-    "Q. Zou"
-   ],
-   "author_count": 6,
-   "venue": "Coastal Engineering Proceedings",
-   "date": "2026-12-21",
-   "year": 2026,
-   "abstract": "Infra-gravity (IG) waves play an important role in wave runup on the beach and coastal morphological change. They have been extensively studied on open coasts. Due to the lack of field observations of hurricane-generated waves over inundated wetlands, however, it is unclear whether IG waves exist at levees or dikes protected by wetlands in extreme events. Do saltmarshes dissipate IG waves generated by tropical cyclones at the same rate as that of wind waves? What is the role of nonlinear triad interactions in energy transfer to super-harmonics and sub-harmonics in inundated wetlands? This paper is aimed at addressing this specific knowledge gap by analyzing and modeling the wave data collected during Hurricane Laura (2020), a Category 4 hurricane making landfall in the Chenier Plain, and during Tropical Storm (TS) Lee (2011) in Terrebonne Bay, Louisiana. Numeircal simulations based on phase-averaged and phase-resolved models are integrated with advanced data analysis to understand the transformation and attenuation of IG waves in wetlands. Our study shows that because of the greater reduction of orbital velocity in a submerged canopy for highly nonlinear waves with a large Ursell number, large IG waves can propagate over longer distance in wetlands than do short waves. Less dissipated IG waves by vegetation can potentially reach levees or dikes protected by wetlands, contributi",
-   "url": "https://doi.org/10.9753/icce.v39.waves.52",
-   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14887/14158",
-   "doi": "10.9753/icce.v39.waves.52",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 72,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:eQOLeE2rZwMC",
-    "title": "A reduced order parameterization of random wave fields with deterministic wave groups",
-    "year": 2022
-   },
-   "matched": [
-    "phase-averaged",
-    "nonlinear wave",
-    "wind wave",
-    "phase resolved",
-    "triad interaction"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-26",
-   "in_press": false,
-   "news_date": "2026-12-21",
-   "is_new": true,
-   "bullets": [
-    "Field data and models track infragravity waves over Louisiana saltmarshes in hurricanes",
-    "Large infragravity waves travel farther through marsh than short waves, reaching levees"
-   ]
-  },
-  {
-   "id": "7b3e25f7c854",
-   "title": "Performance Evaluation of Wave-Gauge Array and Analysis Methods for Estimating the Directional Spectra of Multidirectional Waves",
-   "authors": [
-    "Min-Guk Seo",
-    "I. Park",
-    "Namwoo Kim",
-    "Ki-Chan Sim",
-    "Kangsu Lee"
-   ],
-   "author_count": 5,
-   "venue": "한국해양공학회지",
-   "date": "2026-12-23",
-   "year": 2026,
-   "abstract": "Unlike long-crested waves, which propagate in a single direction, ocean waves in seas exhibit the short-crested characteristics of multidirectional irregular waves, in which wave components propagating in various directions are superimposed. However, model tests of ships and offshore structures have traditionally been conducted primarily using long-crested waves incident from a specific direction. This practice is adopted owing to the relative ease of conducting such tests and interpreting their results and because long-crested wave conditions provide relatively conservative results for certain responses. Recently, the importance of multidirectional wave tests that account not only for the frequency characteristics of waves but also for their directional spreading characteristics has been increasingly recognized to reproduce actual sea states more realistically. The effects of multidirectionality may vary depending on the characteristics of the ship or offshore structure under consideration and the type of response. Therefore, the directional characteristics of waves must be appropriately considered to evaluate performance under conditions that closely approximate actual sea states. This need is also reflected in international guidelines and studies concerning ship propulsion performance and stability assessment. The International Maritime Organization (IMO) guidelines on minim",
-   "url": "https://doi.org/10.26748/ksoe.2026.066",
-   "pdf_url": "https://www.joet.org/upload/pdf/KSOE-2026-066.pdf",
-   "doi": "10.26748/ksoe.2026.066",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 72,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
-    "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
-    "year": 2023
-   },
-   "matched": [
-    "ocean wave",
-    "sea state",
-    "irregular wave",
-    "directional spreading"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-27",
-   "in_press": false,
-   "news_date": "2026-12-23",
-   "is_new": true,
-   "bullets": [
-    "Evaluates wave-gauge arrays and analysis methods for estimating directional wave spectra",
-    "Targets multidirectional model tests of ships and offshore structures"
-   ]
   },
   {
    "id": "bb4a35862e7d",
@@ -2251,6 +2157,54 @@
    ]
   },
   {
+   "id": "fc7907e899a9",
+   "title": "ATTENUATION OF INFRAGRAVITY WAVES BY SALTMARSHES DURING TROPICAL CYCLONES",
+   "authors": [
+    "Q. Chen",
+    "Jie Huang",
+    "Ling Zhu",
+    "N. Jafari",
+    "Zhi-Ling Liao",
+    "Q. Zou"
+   ],
+   "author_count": 6,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "Infra-gravity (IG) waves play an important role in wave runup on the beach and coastal morphological change. They have been extensively studied on open coasts. Due to the lack of field observations of hurricane-generated waves over inundated wetlands, however, it is unclear whether IG waves exist at levees or dikes protected by wetlands in extreme events. Do saltmarshes dissipate IG waves generated by tropical cyclones at the same rate as that of wind waves? What is the role of nonlinear triad interactions in energy transfer to super-harmonics and sub-harmonics in inundated wetlands? This paper is aimed at addressing this specific knowledge gap by analyzing and modeling the wave data collected during Hurricane Laura (2020), a Category 4 hurricane making landfall in the Chenier Plain, and during Tropical Storm (TS) Lee (2011) in Terrebonne Bay, Louisiana. Numeircal simulations based on phase-averaged and phase-resolved models are integrated with advanced data analysis to understand the transformation and attenuation of IG waves in wetlands. Our study shows that because of the greater reduction of orbital velocity in a submerged canopy for highly nonlinear waves with a large Ursell number, large IG waves can propagate over longer distance in wetlands than do short waves. Less dissipated IG waves by vegetation can potentially reach levees or dikes protected by wetlands, contributi",
+   "url": "https://doi.org/10.9753/icce.v39.waves.52",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14887/14158",
+   "doi": "10.9753/icce.v39.waves.52",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 71,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:eQOLeE2rZwMC",
+    "title": "A reduced order parameterization of random wave fields with deterministic wave groups",
+    "year": 2022
+   },
+   "matched": [
+    "phase-averaged",
+    "nonlinear wave",
+    "wind wave",
+    "phase resolved",
+    "triad interaction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-26",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": true,
+   "bullets": [
+    "Field data and models track infragravity waves over Louisiana saltmarshes in hurricanes",
+    "Large infragravity waves travel farther through marsh than short waves, reaching levees"
+   ]
+  },
+  {
    "id": "e4e7678113e2",
    "title": "BOUNDARY-INFORMED DEEP LEARNING SWAN EMULATOR FOR NEARSHORE WAVE FORECASTING",
    "authors": [
@@ -2293,6 +2247,52 @@
    "bullets": [
     "UNet++–ConvLSTM emulator of SWAN nearshore wave fields with offshore boundary spectra",
     "Reproduced typhoon wave heights with r = 0.97, over 100 times faster"
+   ]
+  },
+  {
+   "id": "7b3e25f7c854",
+   "title": "Performance Evaluation of Wave-Gauge Array and Analysis Methods for Estimating the Directional Spectra of Multidirectional Waves",
+   "authors": [
+    "Min-Guk Seo",
+    "I. Park",
+    "Namwoo Kim",
+    "Ki-Chan Sim",
+    "Kangsu Lee"
+   ],
+   "author_count": 5,
+   "venue": "한국해양공학회지",
+   "date": "2026-12-23",
+   "year": 2026,
+   "abstract": "Unlike long-crested waves, which propagate in a single direction, ocean waves in seas exhibit the short-crested characteristics of multidirectional irregular waves, in which wave components propagating in various directions are superimposed. However, model tests of ships and offshore structures have traditionally been conducted primarily using long-crested waves incident from a specific direction. This practice is adopted owing to the relative ease of conducting such tests and interpreting their results and because long-crested wave conditions provide relatively conservative results for certain responses. Recently, the importance of multidirectional wave tests that account not only for the frequency characteristics of waves but also for their directional spreading characteristics has been increasingly recognized to reproduce actual sea states more realistically. The effects of multidirectionality may vary depending on the characteristics of the ship or offshore structure under consideration and the type of response. Therefore, the directional characteristics of waves must be appropriately considered to evaluate performance under conditions that closely approximate actual sea states. This need is also reflected in international guidelines and studies concerning ship propulsion performance and stability assessment. The International Maritime Organization (IMO) guidelines on minim",
+   "url": "https://doi.org/10.26748/ksoe.2026.066",
+   "pdf_url": "https://www.joet.org/upload/pdf/KSOE-2026-066.pdf",
+   "doi": "10.26748/ksoe.2026.066",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 71,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
+    "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
+    "year": 2023
+   },
+   "matched": [
+    "ocean wave",
+    "sea state",
+    "irregular wave",
+    "directional spreading"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-27",
+   "in_press": false,
+   "news_date": "2026-12-23",
+   "is_new": true,
+   "bullets": [
+    "Evaluates wave-gauge arrays and analysis methods for estimating directional wave spectra",
+    "Targets multidirectional model tests of ships and offshore structures"
    ]
   },
   {
@@ -2466,8 +2466,8 @@
     "dofRHEwAAAAJ:_Qo2XoVZTnwC",
     "dofRHEwAAAAJ:NMxIlDl6LWMC",
     "dofRHEwAAAAJ:YFjsv_pBGBYC",
-    "dofRHEwAAAAJ:hFOr9nPyWt4C",
     "dofRHEwAAAAJ:qxL8FJ1GzNcC",
+    "dofRHEwAAAAJ:hFOr9nPyWt4C",
     "dofRHEwAAAAJ:aqlVkmm33-oC",
     "dofRHEwAAAAJ:ZeXyd9-uunAC"
    ],
@@ -2572,6 +2572,52 @@
     "Wave-tank PIV and large-eddy simulations of wind over shoaling waves",
     "Drag coefficient rises with shoaling, even after depth-induced breaking",
     "Main cause is enhanced background roughness"
+   ]
+  },
+  {
+   "id": "c1479d4c4a96",
+   "title": "Projected changes in extreme wave events in the East Sea based on CMIP6-driven wave simulation",
+   "authors": [
+    "Ahmad Bayhaqi",
+    "Jeseon Yoo",
+    "Chan Joo Jang",
+    "Donghwi Son",
+    "MyeongHee Han"
+   ],
+   "author_count": 5,
+   "venue": "Dynamics of Atmospheres and Oceans",
+   "date": "2026-12-10",
+   "year": 2026,
+   "abstract": "The boreal East Sea (ES) is a highly dynamic and climatically sensitive marginal sea where extreme wave events pose significant risks to coastal infrastructure and marine activities. Understanding how these extremes may evolve under future climate change is therefore essential for effective coastal planning and risk mitigation. This study investigates projected changes in extreme wave attributes (EWA), including event duration and intensity, using the numerical wave model Wavewatch III forced by surface winds from ten General Circulation Models (GCMs) participating in the Climate Model Intercomparison Project Phase 6 (CMIP6). Simulations are conducted for the period 2026–2050 under SSP2-4.5 and SSP5-8.5 scenarios and evaluated relative to the historical baseline (1985–2014) using a multi-model ensemble mean (MMM) framework. The results indicate an intensification of extreme wave events across the ES, with increases in both duration and intensity reaching approximately 10% relative to historical conditions. The most pronounced changes are projected along the east coast of the Korean Peninsula and in the Korea Strait, indicating regional hotspots of projected extreme wave activity. Seasonal analyses reveal substantial variability, with fall showing pronounced and spatially coherent increases in EWA. Changes in local wind forcing are consistent with some of the projected patterns,",
+   "url": "https://doi.org/10.1016/j.dynatmoce.2026.101726",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0377026526000837/pdf",
+   "doi": "10.1016/j.dynatmoce.2026.101726",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 69,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:d1gkVwhDpl0C",
+    "title": "Field measurement of nonlinear changes to large gravity wave groups",
+    "year": 2019
+   },
+   "matched": [
+    "wavewatch",
+    "extreme wave",
+    "wave model",
+    "swell"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-30",
+   "in_press": false,
+   "news_date": "2026-12-10",
+   "is_new": false,
+   "bullets": [
+    "WAVEWATCH III forced by ten CMIP6 models projects East Sea wave extremes to 2050",
+    "Extreme-event duration and intensity rise by about 10%, most off eastern Korea"
    ]
   },
   {
@@ -2796,52 +2842,6 @@
    "bullets": [
     "Saddle-point derivation of closed-form third-order surface elevation PDF",
     "Matches positive-tail asymptotics exactly, no unphysical negative-tail oscillations"
-   ]
-  },
-  {
-   "id": "c1479d4c4a96",
-   "title": "Projected changes in extreme wave events in the East Sea based on CMIP6-driven wave simulation",
-   "authors": [
-    "Ahmad Bayhaqi",
-    "Jeseon Yoo",
-    "Chan Joo Jang",
-    "Donghwi Son",
-    "MyeongHee Han"
-   ],
-   "author_count": 5,
-   "venue": "Dynamics of Atmospheres and Oceans",
-   "date": "2026-12-10",
-   "year": 2026,
-   "abstract": "The boreal East Sea (ES) is a highly dynamic and climatically sensitive marginal sea where extreme wave events pose significant risks to coastal infrastructure and marine activities. Understanding how these extremes may evolve under future climate change is therefore essential for effective coastal planning and risk mitigation. This study investigates projected changes in extreme wave attributes (EWA), including event duration and intensity, using the numerical wave model Wavewatch III forced by surface winds from ten General Circulation Models (GCMs) participating in the Climate Model Intercomparison Project Phase 6 (CMIP6). Simulations are conducted for the period 2026–2050 under SSP2-4.5 and SSP5-8.5 scenarios and evaluated relative to the historical baseline (1985–2014) using a multi-model ensemble mean (MMM) framework. The results indicate an intensification of extreme wave events across the ES, with increases in both duration and intensity reaching approximately 10% relative to historical conditions. The most pronounced changes are projected along the east coast of the Korean Peninsula and in the Korea Strait, indicating regional hotspots of projected extreme wave activity. Seasonal analyses reveal substantial variability, with fall showing pronounced and spatially coherent increases in EWA. Changes in local wind forcing are consistent with some of the projected patterns,",
-   "url": "https://doi.org/10.1016/j.dynatmoce.2026.101726",
-   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0377026526000837/pdf",
-   "doi": "10.1016/j.dynatmoce.2026.101726",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 68,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:d1gkVwhDpl0C",
-    "title": "Field measurement of nonlinear changes to large gravity wave groups",
-    "year": 2019
-   },
-   "matched": [
-    "wavewatch",
-    "extreme wave",
-    "wave model",
-    "swell"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-30",
-   "in_press": false,
-   "news_date": "2026-12-10",
-   "is_new": false,
-   "bullets": [
-    "WAVEWATCH III forced by ten CMIP6 models projects East Sea wave extremes to 2050",
-    "Extreme-event duration and intensity rise by about 10%, most off eastern Korea"
    ]
   },
   {
@@ -4402,6 +4402,50 @@
    "bullets": null
   },
   {
+   "id": "c074ddde7876",
+   "title": "A quantitative measure of predictability for surface gravity waves",
+   "authors": [
+    "Yi-Fan Du",
+    "K. Maki",
+    "Jing Sun",
+    "Yu-Lin Pan"
+   ],
+   "author_count": 4,
+   "venue": null,
+   "date": "2026-11-14",
+   "year": 2026,
+   "abstract": "We introduce a Bayesian inference framework to characterize the predictability of a one dimensional ocean surface wave field given surface elevation measurements from a sensor. Unlike the classical theories that only sketch the boundary of a predictable zone based on group velocity, we use the Bayesian posterior uncertainty of surface elevation to quantify the local predictability at every spatiotemporal location. Our approach first constructs a prior distribution to encode existing knowledge of the wave field such as the spectrum and propagation direction. By conditioning on the (possibly noisy) measurement data, we infer the posterior distribution of the wave field, from which a spatiotemporal uncertainty map is extracted. This map agrees well with the group-velocity-based classical predictable zone theory when the frequency spectrum has bounded support. Meanwhile, it also demonstrates predictability even for a spectrum with unbounded frequency support where the classical predictable zone degenerates. A refined analysis of posterior uncertainty using observability Gramian matrix reveals a `data-informed'part and an `un-informed'part of the wave field, with the latter being fundamentally un-predictable. Furthermore, nonlinear effects can be naturally introduced into the Bayesian framework by incorporating the nonlinear ocean surface wave equations. This is the first time that ",
+   "url": "https://www.semanticscholar.org/paper/77675b19c23d2237c646fd9af266d9cbcbcc667c",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.19494",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 62,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:d1gkVwhDpl0C",
+    "title": "Field measurement of nonlinear changes to large gravity wave groups",
+    "year": 2019
+   },
+   "matched": [
+    "nonlinear wave",
+    "surface gravity wave",
+    "wave field"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-25",
+   "in_press": false,
+   "news_date": "2026-11-14",
+   "is_new": false,
+   "bullets": [
+    "Bayesian posterior uncertainty quantifies wave-field predictability from sensor data",
+    "Shows predictability even where classical group-velocity zone degenerates"
+   ]
+  },
+  {
    "id": "6add47ea1c41",
    "title": "Beach and coastal structure impacts of infragravity waves during the late december 2023 swells in Southern California",
    "authors": [
@@ -4491,6 +4535,52 @@
    ]
   },
   {
+   "id": "b2dd650efe73",
+   "title": "TRANSFORMATION OF INFRAGRAVITY WAVE ENERGY ACROSS A NARROW AND STEEP REEF",
+   "authors": [
+    "Chu-Fan Fang",
+    "Jay Merrill",
+    "M. Haller"
+   ],
+   "author_count": 3,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "Infragravity waves (IGs) are long period waves (0.004~0.04Hz) generated by nonlinear interaction among short waves (SWs). Previous observation campaigns reveal that IGs can affect the onshore run-up significantly in the Oregon Coast, yet the prediction of IG energy level remains a challenge due to the complex fate of IG behavior in the nearshore. In this work we utilize the offshore pressure sensor and buoy data collected in the fall of 2022 to analyze the IG climate and transformation over a submerged reef in the offshore of Newport Oregon. Bound and free IG components are separated through bispectrum analysis. IG components are found to have a stronger, positive correlation with swell energy (0.04~0.15Hz) compared to sea energy (0.15~0.3Hz), and weak negative correlation is found between IG and SW directional spreading. Bound IG energy correlates with SW energy by an order of 2 while the free IGs correlate with SW by a factor of 1. Cross-shore transformation of bound and free IG energy flux are found to be different as well , that free IG flux is by largely conserved in the cross-shore while bound IG flux increases. Evidence of bound energy release at the reef rear slope is observed. We propose a generalized parameterization from our data that IG components can be correlated by SW energy in a simple form without depth and frequency knowledge. The parameterization is tested ag",
+   "url": "https://doi.org/10.9753/icce.v39.waves.51",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14886/14157",
+   "doi": "10.9753/icce.v39.waves.51",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 62,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
+    "title": "Laboratory study of wind impact on steep unidirectional waves in a long tank",
+    "year": 2024
+   },
+   "matched": [
+    "wave energy",
+    "directional spreading",
+    "wave height",
+    "nonlinear interaction",
+    "swell"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-25",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": true,
+   "bullets": [
+    "Field data off Newport, Oregon track infragravity energy across a steep reef",
+    "Free IG flux stays conserved; bound flux grows and releases at reef",
+    "IG energy tracks swell more than sea; simple parameterization proposed"
+   ]
+  },
+  {
    "id": "cb8e5eda4b57",
    "title": "BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws",
    "authors": [
@@ -4508,7 +4598,8 @@
    "doi": null,
    "arxiv": "2612.47922",
    "sources": [
-    "arXiv"
+    "arXiv",
+    "OpenAlex"
    ],
    "score": 62,
    "similar_to": {
@@ -4618,50 +4709,6 @@
    "bullets": null
   },
   {
-   "id": "c074ddde7876",
-   "title": "A quantitative measure of predictability for surface gravity waves",
-   "authors": [
-    "Yi-Fan Du",
-    "K. Maki",
-    "Jing Sun",
-    "Yu-Lin Pan"
-   ],
-   "author_count": 4,
-   "venue": null,
-   "date": "2026-11-14",
-   "year": 2026,
-   "abstract": "We introduce a Bayesian inference framework to characterize the predictability of a one dimensional ocean surface wave field given surface elevation measurements from a sensor. Unlike the classical theories that only sketch the boundary of a predictable zone based on group velocity, we use the Bayesian posterior uncertainty of surface elevation to quantify the local predictability at every spatiotemporal location. Our approach first constructs a prior distribution to encode existing knowledge of the wave field such as the spectrum and propagation direction. By conditioning on the (possibly noisy) measurement data, we infer the posterior distribution of the wave field, from which a spatiotemporal uncertainty map is extracted. This map agrees well with the group-velocity-based classical predictable zone theory when the frequency spectrum has bounded support. Meanwhile, it also demonstrates predictability even for a spectrum with unbounded frequency support where the classical predictable zone degenerates. A refined analysis of posterior uncertainty using observability Gramian matrix reveals a `data-informed'part and an `un-informed'part of the wave field, with the latter being fundamentally un-predictable. Furthermore, nonlinear effects can be naturally introduced into the Bayesian framework by incorporating the nonlinear ocean surface wave equations. This is the first time that ",
-   "url": "https://www.semanticscholar.org/paper/77675b19c23d2237c646fd9af266d9cbcbcc667c",
-   "pdf_url": null,
-   "doi": null,
-   "arxiv": "2611.19494",
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 61,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:d1gkVwhDpl0C",
-    "title": "Field measurement of nonlinear changes to large gravity wave groups",
-    "year": 2019
-   },
-   "matched": [
-    "nonlinear wave",
-    "surface gravity wave",
-    "wave field"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-25",
-   "in_press": false,
-   "news_date": "2026-11-14",
-   "is_new": false,
-   "bullets": [
-    "Bayesian posterior uncertainty quantifies wave-field predictability from sensor data",
-    "Shows predictability even where classical group-velocity zone degenerates"
-   ]
-  },
-  {
    "id": "d84558eae613",
    "title": "Power and control performance of a TMD based wave energy converter built in a floating offshore wind turbine",
    "authors": [
@@ -4745,52 +4792,6 @@
    "bullets": [
     "Centrifuge tests of two-way cyclic lateral loading on a 6 m monopile in silty sand",
     "Cyclic loading stiffened the pile 3–34%; API curves overpredicted soil resistance"
-   ]
-  },
-  {
-   "id": "b2dd650efe73",
-   "title": "TRANSFORMATION OF INFRAGRAVITY WAVE ENERGY ACROSS A NARROW AND STEEP REEF",
-   "authors": [
-    "Chu-Fan Fang",
-    "Jay Merrill",
-    "M. Haller"
-   ],
-   "author_count": 3,
-   "venue": "Coastal Engineering Proceedings",
-   "date": "2026-12-21",
-   "year": 2026,
-   "abstract": "Infragravity waves (IGs) are long period waves (0.004~0.04Hz) generated by nonlinear interaction among short waves (SWs). Previous observation campaigns reveal that IGs can affect the onshore run-up significantly in the Oregon Coast, yet the prediction of IG energy level remains a challenge due to the complex fate of IG behavior in the nearshore. In this work we utilize the offshore pressure sensor and buoy data collected in the fall of 2022 to analyze the IG climate and transformation over a submerged reef in the offshore of Newport Oregon. Bound and free IG components are separated through bispectrum analysis. IG components are found to have a stronger, positive correlation with swell energy (0.04~0.15Hz) compared to sea energy (0.15~0.3Hz), and weak negative correlation is found between IG and SW directional spreading. Bound IG energy correlates with SW energy by an order of 2 while the free IGs correlate with SW by a factor of 1. Cross-shore transformation of bound and free IG energy flux are found to be different as well , that free IG flux is by largely conserved in the cross-shore while bound IG flux increases. Evidence of bound energy release at the reef rear slope is observed. We propose a generalized parameterization from our data that IG components can be correlated by SW energy in a simple form without depth and frequency knowledge. The parameterization is tested ag",
-   "url": "https://doi.org/10.9753/icce.v39.waves.51",
-   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14886/14157",
-   "doi": "10.9753/icce.v39.waves.51",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 61,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
-    "title": "Laboratory study of wind impact on steep unidirectional waves in a long tank",
-    "year": 2024
-   },
-   "matched": [
-    "wave energy",
-    "directional spreading",
-    "wave height",
-    "nonlinear interaction",
-    "swell"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-25",
-   "in_press": false,
-   "news_date": "2026-12-21",
-   "is_new": true,
-   "bullets": [
-    "Field data off Newport, Oregon track infragravity energy across a steep reef",
-    "Free IG flux stays conserved; bound flux grows and releases at reef",
-    "IG energy tracks swell more than sea; simple parameterization proposed"
    ]
   },
   {
@@ -5514,6 +5515,48 @@
    ]
   },
   {
+   "id": "628ac7d060a0",
+   "title": "The Interaction of Wind-Generated Gravity Water Wave Groups with Capillary-Gravity Wave Groups: Coupled Nonlinear Schrödinger Equations",
+   "authors": [
+    "Montri Maleewong",
+    "Roger Grimshaw"
+   ],
+   "author_count": 2,
+   "venue": "Fluids",
+   "date": "2026-09-13",
+   "year": 2026,
+   "abstract": "The nonlinear Schrödinger equation is a well-known and much-studied canonical equation for weakly nonlinear wave groups. In the context of wind-generated water waves, an additional wind forcing term can be added. It is asymptotically derived for the slowly varying amplitude of a sinusoidal wave, with a dominant wavenumber and frequency. When two such wave groups are present, the asymptotic outcome is two coupled nonlinear Schrödinger equations, with coupling through a nonlinear term in each equation. In this article we examine this scenario, in a one horizontal space dimension setting, when one wave is a gravity wind-driven water wave, and the other is a capillary-gravity wave. For this coupled system, we present an analysis of modulation instability and a suite of numerical simulations analogous to those presented previously for the forced nonlinear Schrödinger equation.",
+   "url": "https://doi.org/10.3390/fluids11090231",
+   "pdf_url": null,
+   "doi": "10.3390/fluids11090231",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 58,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
+    "title": "Experimental investigation on the effects of abrupt wind forcing on deep water gravity waves",
+    "year": 2020
+   },
+   "matched": [
+    "nonlinear wave",
+    "water wave",
+    "wave group"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-11-22",
+   "in_press": false,
+   "news_date": "2026-09-13",
+   "is_new": false,
+   "bullets": [
+    "Derived coupled NLS equations for wind-driven gravity and capillary-gravity groups",
+    "Analysed modulation instability and ran numerical simulations"
+   ]
+  },
+  {
    "id": "c2b8530d9207",
    "title": "Physics-informed neural networks for hydrodynamic modelling in a 2D river system with complex riverbed terrains",
    "authors": [
@@ -5901,48 +5944,6 @@
     "Combined harmonic analysis with data-driven models at six tide gauges",
     "At 24 hours, hybrids cut harmonic-analysis MAE by 54.9%",
     "Best hybrid reduced upper-quantile score by 40–60%"
-   ]
-  },
-  {
-   "id": "628ac7d060a0",
-   "title": "The Interaction of Wind-Generated Gravity Water Wave Groups with Capillary-Gravity Wave Groups: Coupled Nonlinear Schrödinger Equations",
-   "authors": [
-    "Montri Maleewong",
-    "Roger Grimshaw"
-   ],
-   "author_count": 2,
-   "venue": "Fluids",
-   "date": "2026-09-13",
-   "year": 2026,
-   "abstract": "The nonlinear Schrödinger equation is a well-known and much-studied canonical equation for weakly nonlinear wave groups. In the context of wind-generated water waves, an additional wind forcing term can be added. It is asymptotically derived for the slowly varying amplitude of a sinusoidal wave, with a dominant wavenumber and frequency. When two such wave groups are present, the asymptotic outcome is two coupled nonlinear Schrödinger equations, with coupling through a nonlinear term in each equation. In this article we examine this scenario, in a one horizontal space dimension setting, when one wave is a gravity wind-driven water wave, and the other is a capillary-gravity wave. For this coupled system, we present an analysis of modulation instability and a suite of numerical simulations analogous to those presented previously for the forced nonlinear Schrödinger equation.",
-   "url": "https://doi.org/10.3390/fluids11090231",
-   "pdf_url": null,
-   "doi": "10.3390/fluids11090231",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 57,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
-    "title": "Experimental investigation on the effects of abrupt wind forcing on deep water gravity waves",
-    "year": 2020
-   },
-   "matched": [
-    "nonlinear wave",
-    "water wave",
-    "wave group"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-09-13",
-   "is_new": false,
-   "bullets": [
-    "Derived coupled NLS equations for wind-driven gravity and capillary-gravity groups",
-    "Analysed modulation instability and ran numerical simulations"
    ]
   },
   {
@@ -6725,6 +6726,47 @@
    ]
   },
   {
+   "id": "1a8f458d17ed",
+   "title": "A semi-analytical and machine learning framework for hydrodynamic prediction of a plus-type breakwater under regular and irregular waves",
+   "authors": [
+    "Priya Sharma",
+    "Ranita Roy",
+    "Biman Sarkar",
+    "Soumen De"
+   ],
+   "author_count": 4,
+   "venue": "Ocean Engineering",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129631",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129631",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 56,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_FxGoFyzp5QC",
+    "title": "A machine learning model for wave prediction based on support vector machine",
+    "year": 2022
+   },
+   "matched": [
+    "hydrodynamics",
+    "irregular wave",
+    "machine learning"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-31",
+   "in_press": true,
+   "news_date": "2026-12-31",
+   "is_new": true,
+   "bullets": null
+  },
+  {
    "id": "2b96493121bd",
    "title": "Compact FFT-based machine-learning model for efficient short-range forecasting of unidirectional waves",
    "authors": [
@@ -6812,6 +6854,54 @@
    "news_date": "2026-09-08",
    "is_new": false,
    "bullets": null
+  },
+  {
+   "id": "5b66584b2e83",
+   "title": "Statistical description of wave-induced inertial forces and mudline moments on a monopile in finite-depth, directionally-spread, irregular seas",
+   "authors": [
+    "Yanyan Zhai",
+    "Mathias Klahn",
+    "Erik Damgaard Christensen",
+    "David R. Fuhrman"
+   ],
+   "author_count": 4,
+   "venue": "Coastal Engineering",
+   "date": "2026-09-12",
+   "year": 2026,
+   "abstract": "We develop a theoretical stochastic framework for a monopile in irregular, directionally spread, finite-depth seas. This framework predicts the probability density functions of wave-induced, depth-integrated inertial forces and mudline moments. The formulation is based on linear wave theory coupled with the inertial component of the Morison equation and is applicable with arbitrary combinations of wave spectra and separable directional spreading functions. Apart from requiring numerical integration of their respective spectra to determine the force and moment variances, the framework is fully explicit. It is shown that, while their horizontal components are Gaussian, the resultant horizontal force and mudline moment follow a Hoyt distribution. This reduces to a Rayleigh distribution in the limit of uniform directional spreading and to a half-normal distribution in the unidirectional limit. The theory is validated against results from a fully-nonlinear wave model. A practical example demonstrates determination of design loads corresponding to a desired exceedance probability based directly on the stochastic description. The framework gives new theoretical insight into the statistical distribution of resultant loads in directionally-spread, finite-depth seas, and is well suited to determining preliminary design loads for monopiles in the inertia-dominated regime (low Keulegan–Car",
+   "url": "https://doi.org/10.1016/j.coastaleng.2026.105155",
+   "pdf_url": "https://doi.org/10.1016/j.coastaleng.2026.105155",
+   "doi": "10.1016/j.coastaleng.2026.105155",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 55,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:4DMP91E08xMC",
+    "title": "Experimental investigation of nonlinear forces on a monopile offshore wind turbine foundation under directionally spread waves",
+    "year": 2025
+   },
+   "matched": [
+    "nonlinear wave",
+    "monopile",
+    "directional spreading",
+    "finite depth",
+    "wave model",
+    "wave spectra"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-31",
+   "in_press": false,
+   "news_date": "2026-09-12",
+   "is_new": false,
+   "bullets": [
+    "Stochastic framework for monopile inertial forces in directionally spread seas",
+    "Resultant force and mudline moment follow a Hoyt distribution",
+    "Validated against fully nonlinear model; yields design loads directly"
+   ]
   },
   {
    "id": "94422b992241",
@@ -6951,126 +7041,45 @@
    ]
   },
   {
-   "id": "6d114104f940",
-   "title": "Energy capture performance and hydrodynamic responses of a hinged two-body wave energy converter with a novel nonlinear-stiffness PTO under spatial and stroke constraints",
+   "id": "34514bec5a14",
+   "title": "Instabilities of Finite-Depth Stokes Waves",
    "authors": [
-    "Sheng Xu",
-    "Qingwei Gao",
-    "Huidong Zhang",
-    "Chunyan Ji"
+    "Eleanor Byrnes",
+    "B. Deconinck",
+    "A. Semenova",
+    "S. Dyachenko"
    ],
    "author_count": 4,
-   "venue": "Ocean Engineering",
-   "date": "2026-12",
+   "venue": null,
+   "date": "2026-11-30",
    "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.129321",
+   "abstract": "We study the stability of nonlinear periodic traveling waves on the surface of an ideal fluid with flat bottom. The steepness of these so-called Stokes waves ranges from almost zero to almost maximal, i.e., the Stokes waves that are close to the limiting wave that has a 120 degree corner at the crest. The stability of such $2\\pi$-periodic waves with respect to subharmonic perturbations is studied and results are presented as case studies in water of dimensionless depths $d=10$, $d=1.5$, $d = 1.0$, and $d=0.5$.",
+   "url": "https://www.semanticscholar.org/paper/4143354662947d3172bb13dc1887ee5d3f269061",
    "pdf_url": null,
-   "doi": "10.1016/j.oceaneng.2026.129321",
-   "arxiv": null,
+   "doi": null,
+   "arxiv": "2612.00349",
    "sources": [
-    "Crossref"
+    "Semantic Scholar"
    ],
    "score": 55,
    "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
+    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+    "year": 2021
    },
    "matched": [
-    "wave energy",
-    "hydrodynamics"
+    "finite depth"
    ],
    "focus": "domain",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-11-22",
+   "first_seen": "2026-12-31",
    "in_press": false,
-   "news_date": "2026-12-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "649fec1865d9",
-   "title": "Spatio-temporal characterization of wave energy resource and extreme sea states in the China Seas and adjacent waters from 2000 to 2024 for wave energy converter design",
-   "authors": [
-    "Yanbo Zuo",
-    "Bingyong Guo",
-    "Shuwen Wang",
-    "Rui Duan",
-    "Wentao Shi",
-    "Kunde Yang"
-   ],
-   "author_count": 6,
-   "venue": "Energy",
-   "date": "2026-12",
-   "year": 2026,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.energy.2026.142897",
-   "pdf_url": null,
-   "doi": "10.1016/j.energy.2026.142897",
-   "arxiv": null,
-   "sources": [
-    "Crossref"
-   ],
-   "score": 55,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
-    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
-    "year": 2026
-   },
-   "matched": [
-    "wave energy",
-    "sea state"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-11-22",
-   "in_press": false,
-   "news_date": "2026-12-01",
-   "is_new": false,
-   "bullets": null
-  },
-  {
-   "id": "d34f7b23e5e0",
-   "title": "A Hamiltonian Description of Overturning Water Waves",
-   "authors": [
-    "Alan Riquier"
-   ],
-   "author_count": 1,
-   "venue": "arXiv",
-   "date": "2026-12-03",
-   "year": 2026,
-   "abstract": "This work supplements an unpublished article of Craig (2017). We propose a generalisation of the Water Waves equations (Zakharov (1968), Craig & Sulem (1993)) in any physical dimension where the fluid's free surface is represented using a parametrised surface, in lieu of the graph of some function. Thus, it describes possibly-overturning oceanic surface waves. This reformulation of the incompressible free-surface Euler equations makes use of the velocity potential and therefore presupposes that the initial condition is irrotational. The normal advection of the free surface is achieved in a Lagrangian manner while the tangential movement is prescribed but arbitrarily-chosen. A variational principle for breaking waves is introduced, wherein the tangential velocity is enforced via a constraint. It naturally leads to a non-degenerate Hamiltonian structure, i.e. describing both the normal and the tangential movements of the free surface. The link with the conventional Water Waves equations is emphasised by proving equivalence of both systems whenever no breaking happens.",
-   "url": "https://doi.org/10.48550/arxiv.2612.06441",
-   "pdf_url": "https://arxiv.org/pdf/2612.06441",
-   "doi": "10.48550/arxiv.2612.06441",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 55,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
-    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
-    "year": 2024
-   },
-   "matched": [
-    "breaking wave",
-    "water wave",
-    "free surface"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2026-12-30",
-   "in_press": false,
-   "news_date": "2026-12-03",
+   "news_date": "2026-11-30",
    "is_new": false,
    "bullets": [
-    "Water-wave equations reformulated with a parametrised surface, allowing overturning",
-    "A variational principle gives a non-degenerate Hamiltonian, equivalent before breaking"
+    "Subharmonic stability of finite-depth Stokes waves computed up to near-limiting steepness",
+    "Case studies span dimensionless depths from 10 down to 0.5"
    ]
   },
   {
@@ -7423,47 +7432,6 @@
    "bullets": null
   },
   {
-   "id": "2afdcd831cb5",
-   "title": "Extreme responses and asymmetric loading of an FPSO with a soft yoke mooring system under wind-sea–swell directional misalignment",
-   "authors": [
-    "Wen-Jue Zeng",
-    "Yu-Xiang Ma",
-    "Lei Sun"
-   ],
-   "author_count": 3,
-   "venue": "Ocean Engineering",
-   "date": "2027-02-01",
-   "year": 2027,
-   "abstract": null,
-   "url": "https://doi.org/10.1016/j.oceaneng.2026.129955",
-   "pdf_url": null,
-   "doi": "10.1016/j.oceaneng.2026.129955",
-   "arxiv": null,
-   "sources": [
-    "Semantic Scholar"
-   ],
-   "score": 46,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
-    "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
-    "year": 2023
-   },
-   "matched": [
-    "wind sea",
-    "swell"
-   ],
-   "focus": "domain",
-   "cites": [
-    "dofRHEwAAAAJ:hFOr9nPyWt4C"
-   ],
-   "coauthor": "Yuxiang Ma",
-   "first_seen": "2026-12-07",
-   "in_press": true,
-   "news_date": "2026-12-07",
-   "is_new": false,
-   "bullets": null
-  },
-  {
    "id": "fd3b0dacc844",
    "title": "Dynamic Response of a Soft Yoke-Moored FPSO Under Random Waves with Double-Peak Spectra",
    "authors": [
@@ -7501,6 +7469,47 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2026-09-16",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "2afdcd831cb5",
+   "title": "Extreme responses and asymmetric loading of an FPSO with a soft yoke mooring system under wind-sea–swell directional misalignment",
+   "authors": [
+    "Wen-Jue Zeng",
+    "Yu-Xiang Ma",
+    "Lei Sun"
+   ],
+   "author_count": 3,
+   "venue": "Ocean Engineering",
+   "date": "2027-02-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129955",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129955",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "score": 45,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
+    "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
+    "year": 2023
+   },
+   "matched": [
+    "wind sea",
+    "swell"
+   ],
+   "focus": "domain",
+   "cites": [
+    "dofRHEwAAAAJ:hFOr9nPyWt4C"
+   ],
+   "coauthor": "Yuxiang Ma",
+   "first_seen": "2026-12-07",
+   "in_press": true,
+   "news_date": "2026-12-07",
    "is_new": false,
    "bullets": null
   },
