@@ -1,12 +1,13 @@
 {
- "generated_at": "2026-12-31T07:15:00Z",
+ "generated_at": "2027-01-01T07:25:00Z",
  "by": "Claude (agent pass)",
- "headline": "Leverhulme fellowships open tomorrow",
+ "headline": "Leverhulme fellowships open today",
  "items": [
   {
-   "kind": "funding",
-   "title": "Leverhulme Early Career Fellowships open 1 January",
-   "text": "Trust deadline 18 February; ask your research office for the faculty's internal deadline.",
+   "kind": "deadline",
+   "important": true,
+   "title": "Leverhulme Early Career Fellowships open today",
+   "text": "As host, note Manchester's internal deadline falls several weeks before the Trust's 18 February closing; ask your department now.",
    "url": "#funding/scheme-leverhulme-early-career-fellowships"
   },
   {
@@ -17,9 +18,9 @@
   },
   {
    "kind": "paper",
-   "title": "Phase-locked harmonics explain the secondary load cycle on cylinders",
-   "text": "Hlophe, Taylor and Ding's 15th-order Stokes force expansion reproduces the secondary load cycle; harmonics 4–9 set its shape and timing.",
-   "url": "https://doi.org/10.1017/jfm.2026.12421"
+   "title": "Waves imprint amplitude modulation on turbulent wind above them",
+   "text": "Ren, Xuan and Shen's phase-resolved LES show the turbulence envelope follows the wave dispersion relation and leads wave-induced velocity in phase.",
+   "url": "https://doi.org/10.1017/jfm.2026.12452"
   },
   {
    "kind": "paper",

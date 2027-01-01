@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 125
+  "with_bullets": 128
  },
  "window_days": 120,
  "new_days": 10,
@@ -518,7 +518,10 @@
    "in_press": false,
    "news_date": "2026-12-28",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Wave-phase-resolved LES of wind over monochromatic and broadband waves",
+    "Turbulence envelope follows the wave dispersion relation, leading wave-induced velocity in phase"
+   ]
   },
   {
    "id": "a2f2aee19c0f",
@@ -2969,7 +2972,10 @@
    "in_press": false,
    "news_date": "2026-12-25",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Three Black Sea buoys test spatial homogeneity of coastal wave fields",
+    "Homogeneous in averaged parameters over five wavelengths; individual waves mostly inhomogeneous"
+   ]
   },
   {
    "id": "a12b56e8ed8f",
@@ -6538,7 +6544,10 @@
    "in_press": false,
    "news_date": "2026-12-30",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "Structure-preserving space-time finite elements for NLS with self-steepening",
+    "Links peak drift velocity to self-steepening; studies rogue waves from random data"
+   ]
   },
   {
    "id": "1a8f458d17ed",
