@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:57:23Z",
+ "generated_at": "2027-01-01T13:38:04Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 306,
@@ -15,7 +15,7 @@
   "located": 285,
   "papers_covered": 56,
   "papers_with_doi": 56,
-  "scholar_citations": 661
+  "scholar_citations": 667
  },
  "by_month": [
   {
@@ -561,7 +561,7 @@
    "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
    "year": 2025,
    "venue": "Journal of Fluid Mechanics",
-   "scholar": 14,
+   "scholar": 15,
    "found": 13,
    "recent": 13,
    "influential": 0
@@ -571,7 +571,7 @@
    "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
    "year": 2025,
    "venue": "Applied Ocean Research",
-   "scholar": 12,
+   "scholar": 13,
    "found": 12,
    "recent": 12,
    "influential": 0
@@ -611,7 +611,7 @@
    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
    "year": 2024,
    "venue": "Coastal Engineering",
-   "scholar": 22,
+   "scholar": 23,
    "found": 17,
    "recent": 8,
    "influential": 1
@@ -621,7 +621,7 @@
    "title": "An experimental study of a quasi-impulsive backwards wave force associated with the secondary load cycle on a vertical cylinder",
    "year": 2024,
    "venue": "Journal of Fluid Mechanics",
-   "scholar": 20,
+   "scholar": 21,
    "found": 17,
    "recent": 8,
    "influential": 0
@@ -691,7 +691,7 @@
    "title": "A new Gaussian process based model for non-linear wave loading on vertical cylinders",
    "year": 2024,
    "venue": "Coastal Engineering",
-   "scholar": 23,
+   "scholar": 24,
    "found": 17,
    "recent": 6,
    "influential": 0
@@ -711,7 +711,7 @@
    "title": "Phase manipulation to analyse different types of non-linearity using water waves as a case study",
    "year": 2025,
    "venue": "Proceedings of the Royal Society A",
-   "scholar": 9,
+   "scholar": 10,
    "found": 7,
    "recent": 5,
    "influential": 0

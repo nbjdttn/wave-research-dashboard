@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T06:55:12Z",
+ "generated_at": "2027-01-01T13:41:11Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 128
+  "with_bullets": 126
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,31 +12,31 @@
   "semantic_scholar": {
    "ok": true,
    "added": 300,
-   "checked": "2027-01-01T06:52:42Z"
+   "checked": "2027-01-01T13:38:06Z"
   },
   "arxiv": {
    "ok": true,
    "added": 392,
-   "checked": "2027-01-01T06:54:11Z"
+   "checked": "2027-01-01T13:39:36Z"
   },
   "crossref": {
    "ok": true,
    "added": 440,
-   "checked": "2027-01-01T06:55:01Z"
+   "checked": "2027-01-01T13:40:58Z"
   },
   "openalex": {
    "ok": true,
-   "added": 280,
-   "checked": "2027-01-01T06:55:04Z"
+   "added": 278,
+   "checked": "2027-01-01T13:41:03Z"
   },
   "citing": {
    "ok": true,
    "added": 30,
-   "checked": "2027-01-01T06:55:04Z"
+   "checked": "2027-01-01T13:41:03Z"
   }
  },
  "counts": {
-  "candidates": 1442,
+  "candidates": 1440,
   "kept": 184,
   "citing": 44,
   "new": 17
@@ -3263,6 +3263,50 @@
    "bullets": null
   },
   {
+   "id": "4e8a99feaf0e",
+   "title": "Hydrodynamic-power performance analysis of a floating multi-DOF integrated breakwater-wave energy converter system",
+   "authors": [
+    "Peng Jin",
+    "Bingxu Ye",
+    "Yi Xiao",
+    "Siyu Yang",
+    "Binzhen Zhou",
+    "Yifeng Yang",
+    "Yanni Li",
+    "Hengming Zhang"
+   ],
+   "author_count": 8,
+   "venue": "Energy",
+   "date": "2026-12",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.energy.2026.143405",
+   "pdf_url": null,
+   "doi": "10.1016/j.energy.2026.143405",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "score": 66,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Peng Jin",
+   "first_seen": "2027-01-01",
+   "in_press": false,
+   "news_date": "2026-12-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "d760b1bb9ece",
    "title": "Effective dispersion and bound-wave signatures in short-crested nonlinear seas",
    "authors": [
@@ -4487,7 +4531,7 @@
    ]
   },
   {
-   "id": "cb8e5eda4b57",
+   "id": "86f261472470",
    "title": "BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws",
    "authors": [
     "Anju Bedwal",
@@ -4499,9 +4543,9 @@
    "date": "2026-12-30",
    "year": 2026,
    "abstract": "Physics-informed neural networks (PINNs) represent the solution by a smooth function and penalize the strong-form residual pointwise, whereas solutions of hyperbolic conservation and balance laws may be discontinuous and satisfy the equations only in a weak sense. Uniform pointwise enforcement near shocks and contact discontinuities can therefore smooth the predicted solution excessively. We propose BLEND-PINN (Bi-network, Learned, Equation-wise, Normalized, Detached), a physics-informed neural network in which a solution network approximates the physical state, while an auxiliary network learns bounded, equation-wise weights for the governing residuals. The auxiliary network is driven only by detached, normalized descriptors of the predicted solution, namely spatial gradients, local state variations, and flow compression; neither a prescribed weighting function nor the residual itself is used as input. A positive weight floor and a normalized loss keep every equation active throughout the domain, while enforcement is relaxed where the descriptors are large. The method is evaluated on one- and two-dimensional shallow water, Burgers, and Euler problems involving shocks, contact discontinuities, rarefactions, source terms, and high-frequency oscillations, including the Woodward--Colella interacting blast waves. Ablation studies on the dam-break and Shu--Osher problems compare the",
-   "url": "https://arxiv.org/abs/2612.47922",
+   "url": "https://doi.org/10.48550/arxiv.2612.47922",
    "pdf_url": "https://arxiv.org/pdf/2612.47922v1",
-   "doi": null,
+   "doi": "10.48550/arxiv.2612.47922",
    "arxiv": "2612.47922",
    "sources": [
     "arXiv",
@@ -4520,14 +4564,11 @@
    "focus": "domain_ai",
    "cites": [],
    "coauthor": null,
-   "first_seen": "2026-12-31",
+   "first_seen": "2027-01-01",
    "in_press": false,
    "news_date": "2026-12-30",
    "is_new": true,
-   "bullets": [
-    "PINN whose auxiliary network learns equation-wise residual weights near discontinuities",
-    "Tested on shallow-water, Burgers and Euler problems, including Woodward–Colella blast waves"
-   ]
+   "bullets": null
   },
   {
    "id": "b9ce18f62b69",
@@ -7035,47 +7076,6 @@
    "news_date": "2026-12-01",
    "is_new": false,
    "bullets": null
-  },
-  {
-   "id": "d34f7b23e5e0",
-   "title": "A Hamiltonian Description of Overturning Water Waves",
-   "authors": [
-    "Alan Riquier"
-   ],
-   "author_count": 1,
-   "venue": "arXiv",
-   "date": "2026-12-03",
-   "year": 2026,
-   "abstract": "This work supplements an unpublished article of Craig (2017). We propose a generalisation of the Water Waves equations (Zakharov (1968), Craig & Sulem (1993)) in any physical dimension where the fluid's free surface is represented using a parametrised surface, in lieu of the graph of some function. Thus, it describes possibly-overturning oceanic surface waves. This reformulation of the incompressible free-surface Euler equations makes use of the velocity potential and therefore presupposes that the initial condition is irrotational. The normal advection of the free surface is achieved in a Lagrangian manner while the tangential movement is prescribed but arbitrarily-chosen. A variational principle for breaking waves is introduced, wherein the tangential velocity is enforced via a constraint. It naturally leads to a non-degenerate Hamiltonian structure, i.e. describing both the normal and the tangential movements of the free surface. The link with the conventional Water Waves equations is emphasised by proving equivalence of both systems whenever no breaking happens.",
-   "url": "https://doi.org/10.48550/arxiv.2612.06441",
-   "pdf_url": "https://arxiv.org/pdf/2612.06441",
-   "doi": "10.48550/arxiv.2612.06441",
-   "arxiv": null,
-   "sources": [
-    "OpenAlex"
-   ],
-   "score": 55,
-   "similar_to": {
-    "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
-    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
-    "year": 2024
-   },
-   "matched": [
-    "breaking wave",
-    "water wave",
-    "free surface"
-   ],
-   "focus": "domain",
-   "cites": [],
-   "coauthor": null,
-   "first_seen": "2027-01-01",
-   "in_press": false,
-   "news_date": "2026-12-03",
-   "is_new": false,
-   "bullets": [
-    "Water-wave equations reformulated with a parametrised surface, allowing overturning",
-    "A variational principle gives a non-degenerate Hamiltonian, equivalent before breaking"
-   ]
   },
   {
    "id": "2bc8152f4575",

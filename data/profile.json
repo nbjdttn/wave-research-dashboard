@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T06:57:21Z",
- "checked_at": "2027-01-01T06:57:21Z",
+ "generated_at": "2027-01-01T13:38:02Z",
+ "checked_at": "2027-01-01T13:38:02Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -38,23 +38,23 @@
   }
  },
  "metrics": {
-  "citations": 661,
-  "citations_recent": 654,
+  "citations": 667,
+  "citations_recent": 660,
   "h_index": 16,
   "h_index_recent": 16,
-  "i10_index": 29,
-  "i10_index_recent": 29,
+  "i10_index": 30,
+  "i10_index_recent": 30,
   "recent_since": 2022,
   "outputs": 78,
   "journal_articles": 45,
   "conference_papers": 19,
   "preprints": 4,
   "citations_this_year": 0,
-  "citations_last_year": 297,
+  "citations_last_year": 296,
   "first_year": 2019,
   "active_years": 9,
   "m_index": 1.78,
-  "citations_per_output": 8.5,
+  "citations_per_output": 8.6,
   "first_author": 19,
   "senior_author": 8,
   "coauthors": 87,
@@ -65,8 +65,8 @@
   "as_of": "2027-01-01",
   "scholar_live": true,
   "openalex": {
-   "works_count": 84,
-   "cited_by_count": 641,
+   "works_count": 85,
+   "cited_by_count": 649,
    "h_index": 15,
    "i10_index": 26,
    "by_year": [
@@ -100,19 +100,19 @@
     },
     {
      "year": 2026,
-     "count": 305
+     "count": 313
     }
    ],
    "as_of": "2027-01-01"
   }
  },
  "scholar_snapshot": {
-  "citations": 661,
-  "citations_recent": 654,
+  "citations": 667,
+  "citations_recent": 660,
   "h_index": 16,
   "h_index_recent": 16,
-  "i10_index": 29,
-  "i10_index_recent": 29,
+  "i10_index": 30,
+  "i10_index_recent": 30,
   "recent_since": 2022,
   "citations_by_year": [
    {
@@ -145,7 +145,7 @@
    },
    {
     "year": 2026,
-    "count": 297
+    "count": 296
    }
   ],
   "as_of": "2027-01-01",
@@ -166,8 +166,8 @@
    "Adrian Callaghan",
    "Yan Li",
    "Samuel Draycott",
-   "Yuntian Chen",
    "Wouter Mostert",
+   "Yuntian Chen",
    "Yuxiang Ma"
   ]
  },
@@ -202,7 +202,7 @@
   },
   {
    "year": 2026,
-   "count": 297
+   "count": 296
   }
  ],
  "publications_by_year": [
@@ -291,14 +291,14 @@
    "id": "wsi",
    "label": "Wave–structure interaction",
    "count": 15,
-   "citations": 178,
+   "citations": 183,
    "journal": 10
   },
   {
    "id": "physics",
    "label": "Nonlinear wave physics & breaking",
    "count": 23,
-   "citations": 152,
+   "citations": 153,
    "journal": 15
   },
   {
@@ -326,7 +326,7 @@
    "id": "ml",
    "label": "Scientific machine learning",
    "count": 28,
-   "citations": 214,
+   "citations": 215,
    "journal": 13
   }
  ],
@@ -343,14 +343,14 @@
   {
    "name": "Thomas Adcock",
    "count": 57,
-   "citations": 466,
+   "citations": 472,
    "first_year": 2019,
    "last_year": 2026
   },
   {
    "name": "Paul H. Taylor",
    "count": 19,
-   "citations": 175,
+   "citations": 180,
    "first_year": 2019,
    "last_year": 2026
   },
@@ -371,7 +371,7 @@
   {
    "name": "Jun Zang",
    "count": 13,
-   "citations": 111,
+   "citations": 116,
    "first_year": 2023,
    "last_year": 2026
   },
@@ -385,14 +385,14 @@
   {
    "name": "Haoyu Ding",
    "count": 11,
-   "citations": 89,
+   "citations": 93,
    "first_year": 2023,
    "last_year": 2025
   },
   {
    "name": "Saishuai Dai",
    "count": 11,
-   "citations": 82,
+   "citations": 85,
    "first_year": 2019,
    "last_year": 2025
   },
@@ -420,7 +420,7 @@
   {
    "name": "Wouter Mostert",
    "count": 6,
-   "citations": 14,
+   "citations": 15,
    "first_year": 2024,
    "last_year": 2026
   },
@@ -455,7 +455,7 @@
   {
    "name": "Xinyu Liu",
    "count": 5,
-   "citations": 11,
+   "citations": 12,
    "first_year": 2025,
    "last_year": 2026
   },
@@ -474,17 +474,17 @@
    "last_year": 2025
   },
   {
-   "name": "Guangwei Zhao",
+   "name": "Thobani Hlophe",
    "count": 4,
-   "citations": 26,
-   "first_year": 2023,
+   "citations": 28,
+   "first_year": 2025,
    "last_year": 2025
   },
   {
-   "name": "Thobani Hlophe",
+   "name": "Guangwei Zhao",
    "count": 4,
-   "citations": 26,
-   "first_year": 2025,
+   "citations": 27,
+   "first_year": 2023,
    "last_year": 2025
   },
   {
@@ -532,7 +532,7 @@
   {
    "name": "Xi Chen",
    "count": 3,
-   "citations": 31,
+   "citations": 32,
    "first_year": 2023,
    "last_year": 2025
   },
@@ -567,7 +567,7 @@
   {
    "name": "Gerard V. Ryan",
    "count": 2,
-   "citations": 42,
+   "citations": 43,
    "first_year": 2024,
    "last_year": 2025
   },
@@ -602,7 +602,7 @@
   {
    "name": "Cormac Reale",
    "count": 2,
-   "citations": 14,
+   "citations": 15,
    "first_year": 2025,
    "last_year": 2025
   },
@@ -765,17 +765,17 @@
   {
    "name": "Journal of Fluid Mechanics",
    "count": 7,
-   "citations": 143
+   "citations": 145
   },
   {
    "name": "Coastal Engineering",
    "count": 5,
-   "citations": 87
+   "citations": 89
   },
   {
    "name": "Applied Ocean Research",
    "count": 4,
-   "citations": 70
+   "citations": 71
   },
   {
    "name": "Physics of Fluids",
@@ -815,7 +815,7 @@
   {
    "name": "Proceedings of the Royal Society A",
    "count": 2,
-   "citations": 11
+   "citations": 12
   },
   {
    "name": "Computer Methods in Applied Mechanics and Engineering",
@@ -1572,6 +1572,51 @@
    ]
   },
   {
+   "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
+   "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
+   "authors": [
+    "Haoyu Ding",
+    "Tianning Tang",
+    "Paul H. Taylor",
+    "Thomas A. A. Adcock",
+    "Guangwei Zhao",
+    "Saishuai Dai",
+    "Thobani Hlophe",
+    "Cormac Reale",
+    "Jun Zang"
+   ],
+   "authors_truncated": false,
+   "me_index": 1,
+   "role": "middle",
+   "year": 2025,
+   "date": "2025-10-15",
+   "venue": "Journal of Fluid Mechanics",
+   "venue_detail": "1021, A24",
+   "citations": 15,
+   "citations_source": "scholar",
+   "origin": "scholar",
+   "doi": "10.1017/jfm.2025.10738",
+   "url": "https://doi.org/10.1017/jfm.2025.10738",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:NMxIlDl6LWMC",
+   "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/56036E7332177EB2D8AC31C99D3578FD/S0022112025107386a.pdf/div-class-title-an-investigation-of-the-secondary-load-cycle-associated-with-wave-scattering-in-severe-wave-cylinder-interactions-div.pdf",
+   "abstract": "This research examines in detail the complex nonlinear forces generated when steep waves interact with vertical cylindrical structures, such as those typically used as offshore wind turbine foundations. These interactions, particularly the nonlinear wave forces associated with the secondary load cycle, present unanswered questions about how they are triggered. Our experimental campaigns underscore the occurrence of the secondary load cycle. We also investigate how the vertical distributions of the scattering force, pressure field and wave field affect the nonlinear wave forces associated with the secondary load cycle phenomena. A phase-based harmonic separation method isolates harmonic components of the scattering force’s vertical distribution, pressure field and wave field. This approach facilitates the clear separation of individual harmonics by controlling the phase of incident waves, which offers new insights into the mechanisms of the secondary load cycle. Our findings highlight the importance of complex nonlinear wave–structure interactions in this context. In certain wave regimes, nonlinear forces are locally larger than the linear forces, highlighting the need to consider the secondary load cycle in structural design. In addition, a novel discovery emerges from our comparative analysis, whereby very high-frequency (over the fifth in harmonic and order) oscillations, strongly correlated to wave steepness, have the potential to play a role in structural fatigue. This new in-depth analysis provides a unique insight regarding the complex interplay between severe waves and typical cylindrical offshore structures, adding to our understanding of the secondary load cycle for applications related to offshore wind turbine foundations.",
+   "institutions": [
+    "The University of Western Australia",
+    "University of Bath",
+    "University of Manchester",
+    "University of Oxford",
+    "University of Strathclyde"
+   ],
+   "countries": [
+    "AU",
+    "GB"
+   ],
+   "type": "journal",
+   "themes": [
+    "wsi"
+   ]
+  },
+  {
    "id": "dofRHEwAAAAJ:JV2RwH3_ST0C",
    "title": "Observations of the seiche that shook the world",
    "authors": [
@@ -1608,34 +1653,32 @@
    ]
   },
   {
-   "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
-   "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
+   "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
+   "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
    "authors": [
-    "Haoyu Ding",
-    "Tianning Tang",
-    "Paul H. Taylor",
-    "Thomas A. A. Adcock",
-    "Guangwei Zhao",
-    "Saishuai Dai",
     "Thobani Hlophe",
-    "Cormac Reale",
-    "Jun Zang"
+    "Thomas A. A. Adcock",
+    "Haoyu Ding",
+    "Jun Zang",
+    "Saishuai Dai",
+    "Tianning Tang",
+    "Paul H. Taylor"
    ],
    "authors_truncated": false,
-   "me_index": 1,
+   "me_index": 5,
    "role": "middle",
    "year": 2025,
-   "date": "2025-10-15",
-   "venue": "Journal of Fluid Mechanics",
-   "venue_detail": "1021, A24",
-   "citations": 14,
+   "date": "2025-11",
+   "venue": "Applied Ocean Research",
+   "venue_detail": "164, 104790",
+   "citations": 13,
    "citations_source": "scholar",
    "origin": "scholar",
-   "doi": "10.1017/jfm.2025.10738",
-   "url": "https://doi.org/10.1017/jfm.2025.10738",
-   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:NMxIlDl6LWMC",
-   "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/56036E7332177EB2D8AC31C99D3578FD/S0022112025107386a.pdf/div-class-title-an-investigation-of-the-secondary-load-cycle-associated-with-wave-scattering-in-severe-wave-cylinder-interactions-div.pdf",
-   "abstract": "This research examines in detail the complex nonlinear forces generated when steep waves interact with vertical cylindrical structures, such as those typically used as offshore wind turbine foundations. These interactions, particularly the nonlinear wave forces associated with the secondary load cycle, present unanswered questions about how they are triggered. Our experimental campaigns underscore the occurrence of the secondary load cycle. We also investigate how the vertical distributions of the scattering force, pressure field and wave field affect the nonlinear wave forces associated with the secondary load cycle phenomena. A phase-based harmonic separation method isolates harmonic components of the scattering force’s vertical distribution, pressure field and wave field. This approach facilitates the clear separation of individual harmonics by controlling the phase of incident waves, which offers new insights into the mechanisms of the secondary load cycle. Our findings highlight the importance of complex nonlinear wave–structure interactions in this context. In certain wave regimes, nonlinear forces are locally larger than the linear forces, highlighting the need to consider the secondary load cycle in structural design. In addition, a novel discovery emerges from our comparative analysis, whereby very high-frequency (over the fifth in harmonic and order) oscillations, strongly correlated to wave steepness, have the potential to play a role in structural fatigue. This new in-depth analysis provides a unique insight regarding the complex interplay between severe waves and typical cylindrical offshore structures, adding to our understanding of the secondary load cycle for applications related to offshore wind turbine foundations.",
+   "doi": "10.1016/j.apor.2025.104790",
+   "url": "https://doi.org/10.1016/j.apor.2025.104790",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:YFjsv_pBGBYC",
+   "oa_url": "https://doi.org/10.1016/j.apor.2025.104790",
+   "abstract": "This study investigates nonlinear wave loading on monopile-like offshore structures subjected to steep, intermediate-depth focused wave groups—conditions representative of offshore wind turbine environments. Physical model tests in a wave flume were conducted to isolate and analyse first- and higher-order force components via decomposition techniques, made possible by repeating tests at different initial phase angles. A Stokes-type fitting of nonlinear force harmonics based on the linear component is improved by generalising the analytical formulation to arbitrary order. The new formulation is now limited only by the separability of individual harmonics used in the fitting. The Stokes approach effectively captures key harmonic features, preserving phase information more robustly than the nonlinear Transformed-FNV (T-FNV) force model, particularly at higher wave steepnesses. Nonetheless, the T-FNV model captures the fundamental force behaviour. To assess structural response under complex nonlinear loading, a simplified damped oscillator model is used. Dynamic response analysis reveals that the secondary load cycle contributes negligibly to the overall response in adequately damped structures. In contrast, slam loads impart sharp impulses to the system. Although damping mechanisms effectively dissipate this energy at the system’s first eigenfrequency and lower modes, reduced damping efficiency at very high frequencies allows a small residual response to emerge. These findings support the use of computationally efficient nonlinear modelling approaches in wind turbine foundations and structural design, affirming that secondary nonlinearities and impulsive effects can be safely neglected for inertia-dominated loading and compact monopile geometries, with adequate damping, without compromising response accuracy.",
    "institutions": [
     "The University of Western Australia",
     "University of Bath",
@@ -1685,49 +1728,6 @@
    "type": "journal",
    "themes": [
     "tides"
-   ]
-  },
-  {
-   "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
-   "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
-   "authors": [
-    "Thobani Hlophe",
-    "Thomas A. A. Adcock",
-    "Haoyu Ding",
-    "Jun Zang",
-    "Saishuai Dai",
-    "Tianning Tang",
-    "Paul H. Taylor"
-   ],
-   "authors_truncated": false,
-   "me_index": 5,
-   "role": "middle",
-   "year": 2025,
-   "date": "2025-11",
-   "venue": "Applied Ocean Research",
-   "venue_detail": "164, 104790",
-   "citations": 12,
-   "citations_source": "scholar",
-   "origin": "scholar",
-   "doi": "10.1016/j.apor.2025.104790",
-   "url": "https://doi.org/10.1016/j.apor.2025.104790",
-   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dofRHEwAAAAJ&citation_for_view=dofRHEwAAAAJ:YFjsv_pBGBYC",
-   "oa_url": "https://doi.org/10.1016/j.apor.2025.104790",
-   "abstract": "This study investigates nonlinear wave loading on monopile-like offshore structures subjected to steep, intermediate-depth focused wave groups—conditions representative of offshore wind turbine environments. Physical model tests in a wave flume were conducted to isolate and analyse first- and higher-order force components via decomposition techniques, made possible by repeating tests at different initial phase angles. A Stokes-type fitting of nonlinear force harmonics based on the linear component is improved by generalising the analytical formulation to arbitrary order. The new formulation is now limited only by the separability of individual harmonics used in the fitting. The Stokes approach effectively captures key harmonic features, preserving phase information more robustly than the nonlinear Transformed-FNV (T-FNV) force model, particularly at higher wave steepnesses. Nonetheless, the T-FNV model captures the fundamental force behaviour. To assess structural response under complex nonlinear loading, a simplified damped oscillator model is used. Dynamic response analysis reveals that the secondary load cycle contributes negligibly to the overall response in adequately damped structures. In contrast, slam loads impart sharp impulses to the system. Although damping mechanisms effectively dissipate this energy at the system’s first eigenfrequency and lower modes, reduced damping efficiency at very high frequencies allows a small residual response to emerge. These findings support the use of computationally efficient nonlinear modelling approaches in wind turbine foundations and structural design, affirming that secondary nonlinearities and impulsive effects can be safely neglected for inertia-dominated loading and compact monopile geometries, with adequate damping, without compromising response accuracy.",
-   "institutions": [
-    "The University of Western Australia",
-    "University of Bath",
-    "University of Manchester",
-    "University of Oxford",
-    "University of Strathclyde"
-   ],
-   "countries": [
-    "AU",
-    "GB"
-   ],
-   "type": "journal",
-   "themes": [
-    "wsi"
    ]
   },
   {
@@ -1797,7 +1797,7 @@
    "date": "2025-05",
    "venue": "Proceedings of the Royal Society A",
    "venue_detail": null,
-   "citations": 9,
+   "citations": 10,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1098/rspa.2024.0831",
@@ -2191,7 +2191,7 @@
    "date": "2024-03",
    "venue": "Coastal Engineering",
    "venue_detail": "188, 104427",
-   "citations": 23,
+   "citations": 24,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1016/j.coastaleng.2023.104427",
@@ -2277,7 +2277,7 @@
    "date": "2024-04",
    "venue": "Coastal Engineering",
    "venue_detail": "189, 104454",
-   "citations": 22,
+   "citations": 23,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1016/j.coastaleng.2024.104454",
@@ -2317,7 +2317,7 @@
    "date": "2024-09-10",
    "venue": "Journal of Fluid Mechanics",
    "venue_detail": "994, A9",
-   "citations": 20,
+   "citations": 21,
    "citations_source": "scholar",
    "origin": "scholar",
    "doi": "10.1017/jfm.2024.648",
@@ -4299,39 +4299,39 @@
   },
   {
    "date": "2027-01-01",
-   "citations": 661,
+   "citations": 667,
    "h_index": 16,
-   "i10_index": 29,
+   "i10_index": 30,
    "outputs": 78,
    "scholar": true,
-   "oa_citations": 641,
+   "oa_citations": 649,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
    "ok": true,
-   "checked": "2027-01-01T06:57:21Z",
+   "checked": "2027-01-01T13:38:02Z",
    "note": "79 items",
-   "last_success": "2027-01-01T06:57:21Z"
+   "last_success": "2027-01-01T13:38:02Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2027-01-01T06:57:21Z",
+   "checked": "2027-01-01T13:38:02Z",
    "note": "46 works",
-   "last_success": "2027-01-01T06:57:21Z"
+   "last_success": "2027-01-01T13:38:02Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2027-01-01T06:57:21Z",
+   "checked": "2027-01-01T13:38:02Z",
    "note": "",
-   "last_success": "2027-01-01T06:57:21Z"
+   "last_success": "2027-01-01T13:38:02Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2027-01-01T06:57:21Z",
+   "checked": "2027-01-01T13:38:02Z",
    "note": "57 records cached",
-   "last_success": "2027-01-01T06:57:21Z"
+   "last_success": "2027-01-01T13:38:02Z"
   }
  }
 }
