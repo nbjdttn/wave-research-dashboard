@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:03:27Z",
+ "generated_at": "2027-01-01T06:52:39Z",
  "source": "Semantic Scholar (citing papers) and OpenAlex (institutions, countries)",
  "totals": {
   "citing_papers": 306,
@@ -18,54 +18,6 @@
   "scholar_citations": 661
  },
  "by_month": [
-  {
-   "month": "2021-01",
-   "count": 0
-  },
-  {
-   "month": "2021-02",
-   "count": 0
-  },
-  {
-   "month": "2021-03",
-   "count": 0
-  },
-  {
-   "month": "2021-04",
-   "count": 1
-  },
-  {
-   "month": "2021-05",
-   "count": 0
-  },
-  {
-   "month": "2021-06",
-   "count": 1
-  },
-  {
-   "month": "2021-07",
-   "count": 2
-  },
-  {
-   "month": "2021-08",
-   "count": 0
-  },
-  {
-   "month": "2021-09",
-   "count": 0
-  },
-  {
-   "month": "2021-10",
-   "count": 1
-  },
-  {
-   "month": "2021-11",
-   "count": 0
-  },
-  {
-   "month": "2021-12",
-   "count": 0
-  },
   {
    "month": "2022-01",
    "count": 0
@@ -304,7 +256,11 @@
   },
   {
    "month": "2026-12",
-   "count": 19
+   "count": 11
+  },
+  {
+   "month": "2027-01",
+   "count": 8
   }
  ],
  "by_year": [
@@ -353,8 +309,14 @@
   {
    "year": 2026,
    "self": 3,
-   "collaborator": 38,
-   "independent": 103
+   "collaborator": 34,
+   "independent": 99
+  },
+  {
+   "year": 2027,
+   "self": 0,
+   "collaborator": 4,
+   "independent": 4
   }
  ],
  "venues": [
