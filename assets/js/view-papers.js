@@ -12,17 +12,11 @@ const GROUPS = [
 
 export function renderPapers(root, D, ctx, sub) {
   const feed = D.papers?.papers || [];
-  let target = null;                                            // #papers/<id>: open the list that holds this paper, at it
+  let target = null;                                            // #papers/<id>: that paper first, above the lists, whatever the filters
   if (sub === 'citing' || sub === 'saved' || sub === 'new' || sub === 'archived') state.tab = sub;
   else if (sub) {
-    const inFeed = feed.find((p) => p.id === sub);
-    const p = inFeed || ctx.papers.all().find((x) => x.id === sub);
-    if (p) {
-      target = p.id;
-      state.tab = ctx.away.papers.has(p.id) ? 'archived' : !inFeed ? 'saved' : p.cites?.length ? 'citing' : 'new';
-      state.live = null; state.q = ''; state.focus = 'all';
-      if (state.range && (daysTo(p.news_date) ?? 0) < -state.range) state.range = 0;   // older than the date filter: show all
-    }
+    target = feed.find((p) => p.id === sub) || ctx.papers.all().find((x) => x.id === sub) || null;
+    if (target) { state.live = null; state.q = ''; }
   }
   const own = Object.fromEntries((D.profile?.publications || []).map((p) => [p.id, p]));
   const ownTitle = (id) => own[id]?.title;
@@ -57,6 +51,8 @@ export function renderPapers(root, D, ctx, sub) {
     };
     const byDate = state.sort === 'date' && !mine;
     list = [...list].sort((a, b) => (byDate ? (b.news_date || '').localeCompare(a.news_date || '') || b.score - a.score : b.score - a.score));
+    const opened = target && !state.live ? target : null;
+    if (opened) list = list.filter((p) => p.id !== opened.id);  // shown once, at the top
 
     let body = '';
     if (state.live) {
@@ -83,6 +79,10 @@ export function renderPapers(root, D, ctx, sub) {
     root.innerHTML = `
       <h1 class="page-title">Papers</h1>
       <p class="page-sub">New work close to yours · last ${num(D.papers?.window_days || 120)} days</p>
+      ${opened ? `<section class="opened" aria-label="The paper you opened">
+        <div class="section-head"><h2 class="eyebrow">From your briefing</h2><button class="more" type="button" data-unopen>All papers ${icon('arrow', 'xs')}</button></div>
+        <div class="stories">${storyHTML(opened, { saved: ctx.papers.has(opened.id), ownTitle, showNew: false, away: ctx.away.papers.has(opened.id) })}</div>
+      </section>` : ''}
       <div class="toolbar">
         <div class="seg${counts.archived ? ' four' : ''}" role="tablist" aria-label="Paper lists">
           <button role="tab" type="button" data-tab="new" aria-selected="${state.tab === 'new'}">New <span class="n">${counts.new}</span></button>
@@ -145,6 +145,12 @@ export function renderPapers(root, D, ctx, sub) {
   }
 
   root.onclick = (e) => {
+    if (e.target.closest('[data-unopen]')) {                    // back to the plain lists; the address follows
+      target = null;
+      history.replaceState(null, '', '#papers');
+      draw();
+      return;
+    }
     const t = e.target.closest('[data-tab],[data-set],[data-clear],[data-live]');
     if (!t) return;
     if (t.dataset.tab) { state.tab = t.dataset.tab; state.live = null; }
@@ -168,13 +174,13 @@ export function renderPapers(root, D, ctx, sub) {
   };
   ctx.redraw = draw;
   draw();
-  if (target) reveal(root, target);
+  if (target) reveal(root, target.id);
 }
 
 /** Bring one paper into view with its abstract open, and mark it for a moment. */
 function reveal(root, id) {
   requestAnimationFrame(() => {
-    const el = root.querySelector(`.story[data-paper="${CSS.escape(id)}"]`);
+    const el = root.querySelector(`.opened .story[data-paper="${CSS.escape(id)}"]`);
     if (!el) return;
     const abs = el.querySelector('.abstract[hidden]');
     if (abs) {
@@ -183,7 +189,7 @@ function reveal(root, id) {
       el.querySelector('[data-abs]')?.setAttribute('aria-expanded', 'true');
     }
     el.classList.add('is-target');
-    el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    root.closest('.scroller')?.scrollTo(0, 0);                // it sits just under the title
     setTimeout(() => el.classList.remove('is-target'), 2600);
   });
 }

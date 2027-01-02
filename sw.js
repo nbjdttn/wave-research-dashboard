@@ -1,6 +1,6 @@
 // Offline support. Pages, scripts and data are fetched fresh whenever the network answers and
 // fall back to the last copy when it does not; fonts and icons are served from the cache.
-const CACHE = 'wave-research-v19';
+const CACHE = 'wave-research-v20';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
   'assets/css/app.css',
@@ -27,8 +27,10 @@ async function networkFirst(request) {
   const cache = await caches.open(CACHE);
   const key = request.url.split('?')[0];          // "?t=…" from pull-to-refresh must not pile up copies
   try {
+    // "no-cache" asks the server whether the copy is current (a cheap 304 when it is), so a new version of
+    // the page's code arrives at once instead of after the web host's ten-minute cache
     const fresh = await Promise.race([
-      fetch(request),
+      fetch(request.mode === 'navigate' ? request : new Request(request, { cache: 'no-cache' })),
       new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 6000)),
     ]);
     if (fresh && fresh.ok) cache.put(key, fresh.clone());

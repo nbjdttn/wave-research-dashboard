@@ -560,6 +560,8 @@ button, summary, .chip, .seg, .tabbar a, .ticker a, .brand { -webkit-user-select
 .brief-save .on, .brief-save[aria-pressed="true"] .off { display: none; }
 .brief-save[aria-pressed="true"] .on { display: inline; }
 .story { scroll-margin-top: 14px; }
+.opened { margin-top: 16px; }
+.opened .eyebrow { font-size: 1.0625rem; }
 .story.is-target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft), var(--shadow-sm); transition: border-color .5s, box-shadow .5s; }
 
 /* ── controls ─────────────────────────────────────────────────────────────── */
