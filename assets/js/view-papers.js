@@ -11,8 +11,19 @@ const GROUPS = [
 ];
 
 export function renderPapers(root, D, ctx, sub) {
-  if (sub === 'citing' || sub === 'saved' || sub === 'new' || sub === 'archived') state.tab = sub;
   const feed = D.papers?.papers || [];
+  let target = null;                                            // #papers/<id>: open the list that holds this paper, at it
+  if (sub === 'citing' || sub === 'saved' || sub === 'new' || sub === 'archived') state.tab = sub;
+  else if (sub) {
+    const inFeed = feed.find((p) => p.id === sub);
+    const p = inFeed || ctx.papers.all().find((x) => x.id === sub);
+    if (p) {
+      target = p.id;
+      state.tab = ctx.away.papers.has(p.id) ? 'archived' : !inFeed ? 'saved' : p.cites?.length ? 'citing' : 'new';
+      state.live = null; state.q = ''; state.focus = 'all';
+      if (state.range && (daysTo(p.news_date) ?? 0) < -state.range) state.range = 0;   // older than the date filter: show all
+    }
+  }
   const own = Object.fromEntries((D.profile?.publications || []).map((p) => [p.id, p]));
   const ownTitle = (id) => own[id]?.title;
 
@@ -157,6 +168,24 @@ export function renderPapers(root, D, ctx, sub) {
   };
   ctx.redraw = draw;
   draw();
+  if (target) reveal(root, target);
+}
+
+/** Bring one paper into view with its abstract open, and mark it for a moment. */
+function reveal(root, id) {
+  requestAnimationFrame(() => {
+    const el = root.querySelector(`.story[data-paper="${CSS.escape(id)}"]`);
+    if (!el) return;
+    const abs = el.querySelector('.abstract[hidden]');
+    if (abs) {
+      abs.hidden = false;
+      abs.classList.add('open');
+      el.querySelector('[data-abs]')?.setAttribute('aria-expanded', 'true');
+    }
+    el.classList.add('is-target');
+    el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    setTimeout(() => el.classList.remove('is-target'), 2600);
+  });
 }
 
 const strip = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || '').replace(/<[^>]+>/g, ' '); return (d.textContent || '').replace(/\s+/g, ' ').trim(); };

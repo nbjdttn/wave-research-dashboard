@@ -554,6 +554,13 @@ button, summary, .chip, .seg, .tabbar a, .ticker a, .brand { -webkit-user-select
 .briefing li.hot .ico { background: var(--sand-soft); color: var(--sand); }
 .briefing li b { display: block; color: var(--ink); font-weight: 600; }
 .briefing li a { text-decoration: underline; text-underline-offset: 2px; }
+.briefing .brief-save { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; padding: 2px 9px 2px 7px; border: 0; border-radius: 999px; font: inherit; font-size: .75rem; font-weight: 600; line-height: 1.5; color: var(--accent-strong); background: var(--accent-soft); vertical-align: baseline; }
+.briefing li .brief-save .ico { width: 13px; height: 13px; padding: 0; border-radius: 0; background: none; color: inherit; }
+.briefing .brief-save[aria-pressed="true"] .ico { fill: currentColor; }
+.brief-save .on, .brief-save[aria-pressed="true"] .off { display: none; }
+.brief-save[aria-pressed="true"] .on { display: inline; }
+.story { scroll-margin-top: 14px; }
+.story.is-target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft), var(--shadow-sm); transition: border-color .5s, box-shadow .5s; }
 
 /* ── controls ─────────────────────────────────────────────────────────────── */
 .chip {

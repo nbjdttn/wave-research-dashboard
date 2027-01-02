@@ -1,6 +1,6 @@
 // "Today" — the front page: what is new in papers and funding since you last looked.
 import { esc, icon, longToday, daysTo, num, plural, fmtDate, safeUrl } from './util.js';
-import { storyHTML, oppRow, isLive, citationTrend } from './cards.js';
+import { storyHTML, oppRow, isLive, citationTrend, paperIndex } from './cards.js';
 import { sparkline } from './charts.js';
 import { mountWave } from './wave.js';
 
@@ -43,7 +43,7 @@ export function renderToday(root, D, ctx) {
           <a href="#funding">${next ? `<b>${nextDays === 0 ? 'Today' : `${num(nextDays)} d`}</b><span>next deadline</span>` : '<b>–</b><span>no deadline</span>'}</a>
         </nav>
       </header>
-      ${briefingHTML(D.briefing, ctx)}
+      ${briefingHTML(D.briefing, ctx, D)}
       ${recordHTML(D)}
 
       <div class="cols split">
@@ -112,19 +112,45 @@ function fundingDesk(newOpps, deadlines, prepare, opps, grants) {
 }
 
 /** What the daily agent found: a headline and a few lines, shown for four days. */
-function briefingHTML(B, ctx) {
+function briefingHTML(B, ctx, D) {
   if (!B?.items?.length || daysTo(String(B.generated_at || '').slice(0, 10)) < -4) return '';
-  const archived = (it) => { const m = /^#funding\/(.+)$/.exec(it.url || ''); return !!m && ctx.away.grants.has(decodeURIComponent(m[1])); };
-  const items = B.items.filter((it) => !archived(it));          // nothing about a call the reader has archived
+  const lines = B.items.map((it) => ({ it, paper: briefPaper(it, D, ctx) }));
+  const archived = ({ it, paper }) => {
+    if (paper) return ctx.away.papers.has(paper.id);
+    const m = /^#funding\/(.+)$/.exec(it.url || '');
+    return !!m && ctx.away.grants.has(decodeURIComponent(m[1]));
+  };
+  const items = lines.filter((l) => !archived(l));               // nothing the reader has archived
   if (!items.length) return '';
-  const headline = archived(B.items[0]) ? '' : B.headline;       // the headline speaks of the first item
+  const headline = archived(lines[0]) ? '' : B.headline;         // the headline speaks of the first item
   const ICON = { funding: 'spark', deadline: 'clock', paper: 'pdf', citation: 'quote', note: 'info' };
+  const action = ({ it, paper }) => {
+    if (paper) {                                                  // a paper opens in the app, where it can be read and kept
+      paperIndex.set(paper.id, paper);
+      const saved = ctx.papers.has(paper.id);
+      return ` <a href="#papers/${encodeURIComponent(paper.id)}">Read</a><button class="brief-save" type="button" data-save-paper="${esc(paper.id)}" aria-pressed="${saved}" aria-label="Save to reading list">${icon('save', 'xs')}<span class="off">Save</span><span class="on">Saved</span></button>`;
+    }
+    if (!it.url) return '';
+    const inApp = /^#[a-z]+(\/[\w.%-]+)?$/i.test(it.url);          // a screen of this app (#funding/<id>); safeUrl takes only https
+    return ` <a href="${inApp ? esc(it.url) : safeUrl(it.url)}"${inApp ? '' : ' target="_blank" rel="noopener"'}>Open</a>`;
+  };
   return `<section class="card briefing" aria-label="From your agent">
     <div class="record-top"><span class="kpi-label">From your agent · ${esc(fmtDate(String(B.generated_at).slice(0, 10)))}</span></div>
     ${headline ? `<h2>${esc(headline)}</h2>` : ''}
-    <ul>${items.slice(0, 5).map((it) => `<li class="${it.important ? 'hot' : ''}">${icon(ICON[it.kind] || 'info')}
-      <span><b>${esc(it.title)}</b>${esc(it.text || '')}${it.url ? ` <a href="${safeUrl(it.url)}"${/^#/.test(it.url) ? '' : ' target="_blank" rel="noopener"'}>Open</a>` : ''}</span></li>`).join('')}</ul>
+    <ul>${items.slice(0, 5).map((l) => `<li class="${l.it.important ? 'hot' : ''}">${icon(ICON[l.it.kind] || 'info')}
+      <span><b>${esc(l.it.title)}</b>${esc(l.it.text || '')}${action(l)}</span></li>`).join('')}</ul>
   </section>`;
+}
+
+/** The paper a briefing line is about: named by #papers/<id>, or found by its link or DOI. */
+function briefPaper(it, D, ctx) {
+  const m = /^#papers\/(.+)$/.exec(it.url || '');
+  if (!m && (it.kind !== 'paper' || !it.url)) return null;
+  const all = [...(D.papers?.papers || []), ...ctx.papers.all()];
+  if (m) return all.find((p) => p.id === decodeURIComponent(m[1])) || null;
+  const key = (u) => String(u || '').trim().toLowerCase().replace(/^https?:\/\/(dx\.)?(www\.)?/, '').replace(/^doi\.org\//, '').replace(/\/+$/, '');
+  const want = key(it.url);
+  return all.find((p) => [p.url, p.pdf_url, p.doi, p.arxiv && `arxiv.org/abs/${p.arxiv}`].some((u) => u && key(u) === want)) || null;
 }
 
 /** The record at a glance: citations in large figures, who cites, four small numbers. */

@@ -95,10 +95,12 @@ for reviews, money figures and paper summaries to be done in this session, not t
     "headline": "At most eight words",
     "items": [{"kind": "funding | deadline | paper", "important": true,
                "title": "At most ten words", "text": "One sentence, at most 22 words.",
-               "url": "#funding/<id>, #papers or an https link"}]}
+               "url": "#funding/<id>, #papers/<id> or an https link"}]}
    ```
 
    One to four items, most important first; if there is nothing worth saying, write an empty list.
+   Link a paper as `#papers/<id>` (its id in `data/papers.json`): it opens on its card, where it can be
+   read and saved, and the papers step keeps it in the feed while the briefing shows it.
    `important: true` only for funding that needs action within a fortnight or a new call that fits strongly.
 6. **Publish.** Commit and push. Finish with a short message whose **first line** is the one thing the
    owner should know about **funding** — a strong new call, or a deadline within fourteen days — or

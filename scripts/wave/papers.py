@@ -135,6 +135,35 @@ def _collect(cfg: dict, profile: dict, status: dict) -> dict[str, dict]:
     return pool
 
 
+def _carry(pool: dict[str, dict], prev: dict) -> int:
+    """Put back what earlier runs found and today's sources did not return. Recommendations shift from
+    day to day, so without this a paper the reader was shown (in the feed or the briefing) can vanish
+    the next morning. Carried papers are scored again like any other, so profile changes still apply;
+    they leave when they age out of the window or fall below the similarity floor."""
+    have = {q["_tk"] for q in pool.values()}
+    n = 0
+    for old in prev.get("papers", []):
+        p = {"title": old.get("title") or "", "authors": old.get("authors") or [], "venue": old.get("venue"),
+             "date": old.get("date"), "year": old.get("year"), "abstract": old.get("abstract"), "url": old.get("url"),
+             "oa_url": old.get("pdf_url"), "doi": old.get("doi"), "arxiv": old.get("arxiv")}
+        if not _valid(p):
+            continue
+        k, tk = _key(p), norm_title(p["title"])
+        if k in pool or tk in have:
+            continue
+        p.update({"_tk": tk, "sources": list(old.get("sources") or []), "_author_count": old.get("author_count")})
+        if old.get("cites"):
+            p["cites"] = list(old["cites"])
+        if old.get("rec") is not None:
+            p["_rec"] = float(old["rec"])
+        elif "Semantic Scholar" in p["sources"]:
+            p["_floor"] = (old.get("score") or 0) / 100   # from before the recommendation signal was kept
+        pool[k] = p
+        have.add(tk)
+        n += 1
+    return n
+
+
 def summarise(cfg: dict, papers: list[dict]) -> dict:
     """Bullet-point summaries for the feed. Kept between runs; Claude is asked only about papers that
     have none yet (newest first, a bounded number per run). Without an API key the cache is still used."""
@@ -178,6 +207,9 @@ def run(cfg: dict) -> dict:
         prev["sources"] = status
         write_json(DATA / "papers.json", prev)
         return prev
+    carried = _carry(pool, prev)
+    if carried:
+        log(f"  carried from earlier runs: {carried}")
 
     r = cfg["researcher"]
     me = author_key(f"{r['given_initial']} {r['family_name']}")
@@ -241,6 +273,8 @@ def run(cfg: dict) -> dict:
         score += 0.08 if p.get("cites") else 0.0
         score += min(0.22, 0.11 * watch_score)    # kept even when not yet close to past papers
         score -= min(0.40, 0.13 * avoid_score) + stray
+        if "_floor" in p:                          # carried without its recommendation rank: keep its old standing
+            score = max(score, p["_floor"] - min(0.40, 0.13 * avoid_score) - stray)
         score = max(0.0, min(1.0, score))
         if score < float(pc["min_score"]) and not p.get("cites"):
             continue
@@ -252,13 +286,14 @@ def run(cfg: dict) -> dict:
         out.append({
             "id": pid,
             "title": p["title"],
-            "authors": authors[:8], "author_count": len(authors),
+            "authors": authors[:8], "author_count": p.get("_author_count") or len(authors),
             "venue": p.get("venue"), "date": date[:10], "year": int(date[:4]),
             "abstract": (squash(p.get("abstract"))[:1400] or None),
             "url": (f"https://doi.org/{p['doi']}" if p.get("doi") else p.get("url")),
             "pdf_url": p.get("oa_url"),
             "doi": p.get("doi"), "arxiv": p.get("arxiv"),
             "sources": p["sources"],
+            "rec": round(p["_rec"], 3) if "_rec" in p else None,   # recommendation rank, kept for carrying
             "score": round(score * 100),
             "similar_to": ({"id": near["id"], "title": near["title"], "year": near["year"]} if near else None),
             "matched": list(dict.fromkeys(watch_hits + core_hits + meth_hits))[:6],
@@ -278,6 +313,11 @@ def run(cfg: dict) -> dict:
     out.sort(key=lambda p: (-p["score"], p["date"]), reverse=False)
     citing = [p for p in out if p["cites"]]
     feed = [p for p in out if not p["cites"] and p["focus"] != "adjacent"][: int(pc["max_items"])]
+    # A paper the briefing points to stays while the briefing is shown, whatever the cap.
+    pinned = {m.group(1) for it in ((read_json(DATA / "briefing.json", {}) or {}).get("items") or [])
+              if (m := re.match(r"#papers/(.+)$", str(it.get("url") or "")))}
+    chosen = {p["id"] for p in feed + citing[:80]}
+    feed += [p for p in out if p["id"] in pinned and p["id"] not in chosen]
     keep = sorted(feed + citing[:80], key=lambda p: -p["score"])
     new_cut = (today() - dt.timedelta(days=int(pc.get("new_days", 10)))).isoformat()
     for p in keep:

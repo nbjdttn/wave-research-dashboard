@@ -414,7 +414,7 @@ water_venues = ["ocean", "coastal", "marine", "offshore", "maritime", "ship", "n
 # The feed is a newspaper, not a literature review: it only carries recent work.
 window_days   = 120          # nothing older than this is kept
 new_days      = 10           # "new" = published (or first spotted) within this many days
-max_items     = 140          # papers kept in the feed
+max_items     = 200          # papers kept in the feed (earlier runs carry over, so allow room)
 min_score     = 0.30         # similarity floor (0–1)
 # Journals whose papers get a small boost (your own venues are added automatically).
 preferred_venues = [

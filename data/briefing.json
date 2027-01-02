@@ -20,13 +20,13 @@
    "kind": "paper",
    "title": "Waves imprint amplitude modulation on turbulent wind above them",
    "text": "Ren, Xuan and Shen's phase-resolved LES show the turbulence envelope follows the wave dispersion relation and leads wave-induced velocity in phase.",
-   "url": "https://doi.org/10.1017/jfm.2026.12452"
+   "url": "#papers/ed5d4495e210"
   },
   {
    "kind": "paper",
    "title": "Kalman filter reconstructs wave fields from sparse probes",
    "text": "Ten Hacken, Mohaghegh and Alam add a corrected dispersion relation to an ensemble Kalman filter, cutting high-steepness error by 26–32%.",
-   "url": "https://www.semanticscholar.org/paper/9fc9b75d15b973a3cef87f962ecd536bf69e0447"
+   "url": "#papers/c08b6c1ad997"
   }
  ]
 }

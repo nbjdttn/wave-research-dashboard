@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02T06:55:38Z",
+ "generated_at": "2027-01-02T09:30:03Z",
  "ai": {
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 130
+  "with_bullets": 171
  },
  "window_days": 120,
  "new_days": 10,
@@ -12,34 +12,34 @@
   "semantic_scholar": {
    "ok": true,
    "added": 300,
-   "checked": "2027-01-02T06:52:42Z"
+   "checked": "2027-01-02T09:27:19Z"
   },
   "arxiv": {
    "ok": true,
    "added": 392,
-   "checked": "2027-01-02T06:54:10Z"
+   "checked": "2027-01-02T09:28:38Z"
   },
   "crossref": {
    "ok": true,
    "added": 439,
-   "checked": "2027-01-02T06:55:28Z"
+   "checked": "2027-01-02T09:29:52Z"
   },
   "openalex": {
    "ok": true,
    "added": 277,
-   "checked": "2027-01-02T06:55:31Z"
+   "checked": "2027-01-02T09:29:56Z"
   },
   "citing": {
    "ok": true,
    "added": 30,
-   "checked": "2027-01-02T06:55:31Z"
+   "checked": "2027-01-02T09:29:56Z"
   }
  },
  "counts": {
-  "candidates": 1438,
-  "kept": 184,
+  "candidates": 1444,
+  "kept": 244,
   "citing": 44,
-  "new": 15
+  "new": 29
  },
  "papers": [
   {
@@ -62,6 +62,7 @@
     "Semantic Scholar",
     "Crossref"
    ],
+   "rec": 0.967,
    "score": 100,
    "similar_to": {
     "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
@@ -110,6 +111,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.977,
    "score": 99,
    "similar_to": {
     "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
@@ -158,6 +160,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.88,
    "score": 98,
    "similar_to": {
     "id": "dofRHEwAAAAJ:maZDTaKrznsC",
@@ -206,6 +209,7 @@
     "Semantic Scholar",
     "Crossref"
    ],
+   "rec": 0.97,
    "score": 95,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hMod-77fHWUC",
@@ -259,6 +263,7 @@
     "Semantic Scholar",
     "Crossref"
    ],
+   "rec": 0.813,
    "score": 94,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hMod-77fHWUC",
@@ -307,6 +312,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": 0.943,
    "score": 92,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
@@ -356,6 +362,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.99,
    "score": 92,
    "similar_to": {
     "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
@@ -403,6 +410,7 @@
     "Semantic Scholar",
     "Crossref"
    ],
+   "rec": 0.627,
    "score": 89,
    "similar_to": {
     "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
@@ -430,6 +438,53 @@
    ]
   },
   {
+   "id": "ed5d4495e210",
+   "title": "Amplitude modulation in turbulent wind over water waves",
+   "authors": [
+    "Zi-Yan Ren",
+    "A. Xuan",
+    "Lian Shen"
+   ],
+   "author_count": 3,
+   "venue": "Journal of Fluid Mechanics",
+   "date": "2026-12-28",
+   "year": 2026,
+   "abstract": "This study investigates the amplitude modulation phenomenon in wind turbulence overlying water waves, which represents a nonlinear effect of waves on the airflow. Data from wave-phase-resolved large-eddy simulations of both monochromatic wave and broadband wave field conditions are used. Triple decomposition is applied to the instantaneous airflow field to separate the mean, wave-induced and turbulence components. It is found that the envelope of the turbulence motions exhibits coherence with the wave field and the envelope structure follows the wave dispersion relation, indicating the existence of wave-induced amplitude modulation embedded in the turbulence. Our analysis shows that amplitude modulation originates from wave–turbulence triadically consistent scales, and manifests itself in the wave-phase variation in turbulence velocity variance. The modulation is further quantified by a transport-based amplitude modulation coefficient, which exhibits similar behaviour across different wave conditions and indicates a phase-leading tendency of the envelope relative to the wave-induced velocity. Our findings underscore amplitude modulation as a fundamental mechanism of wind–wave interaction, and provide a basis for investigating and modelling energetic turbulence overlying complex water waves.",
+   "url": "https://doi.org/10.1017/jfm.2026.12452",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D976C83379F4A51AABD39A68157FF914/S0022112026124525a.pdf/div-class-title-amplitude-modulation-in-turbulent-wind-over-water-waves-div.pdf",
+   "doi": "10.1017/jfm.2026.12452",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": null,
+   "score": 87,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:qjMakFHDy7sC",
+    "title": "Comparison of two versions of the MNLS with the full water wave equations",
+    "year": 2020
+   },
+   "matched": [
+    "wave turbulence",
+    "water wave",
+    "wind wave",
+    "turbulence",
+    "phase resolved",
+    "wave field"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-01",
+   "in_press": false,
+   "news_date": "2026-12-28",
+   "is_new": true,
+   "bullets": [
+    "Wave-phase-resolved LES of wind over monochromatic and broadband waves",
+    "Turbulence envelope follows the wave dispersion relation, leading wave-induced velocity in phase"
+   ]
+  },
+  {
    "id": "3d310b6ecccc",
    "title": "Mixed wave systems in the Bay of Bengal: forcing sensitivity and engineering relevance",
    "authors": [
@@ -451,6 +506,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.613,
    "score": 86,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
@@ -502,6 +558,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.8,
    "score": 85,
    "similar_to": {
     "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
@@ -550,6 +607,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.763,
    "score": 85,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hFOr9nPyWt4C",
@@ -597,6 +655,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.7,
    "score": 84,
    "similar_to": null,
    "matched": [
@@ -618,6 +677,51 @@
     "Infrared stereo cameras reconstruct 3D wave surfaces by day and night",
     "Tested in a lab, then at a Sea of Okhotsk tower",
     "Captured small waves riding a primary wave at linear-dispersion celerity"
+   ]
+  },
+  {
+   "id": "cc4224dd96db",
+   "title": "Iceberg‐Generated Waves From SWOT: Disintegration of Iceberg A‐76A in the Southern Ocean",
+   "authors": [
+    "Constance Hjort",
+    "O. Andersen",
+    "B. Nilsson"
+   ],
+   "author_count": 3,
+   "venue": "Geophysical Research Letters",
+   "date": "2026-11-03",
+   "year": 2026,
+   "abstract": "Amid rising global temperatures, icebergs are calving more often and drifting into open waters. Their disintegration processes can trigger energetic surface gravity waves that propagate away from the iceberg remain poorly documented. This study presents an analysis of 12 iceberg‐generated wave fields associated with the disintegration of iceberg A‐76A, utilizing sea surface height anomaly data from the Surface Water and Ocean Topography (SWOT) mission. We analyzed wave height, wavelength, depth regime, and Time Since Impact (TSI) using wavelet scalograms matched to dispersion curves. Waves fell within the linear intermediate‐to‐deep‐water regime, aligning with findings from Heller et al. (2019, https://doi.org/10.1038/s41598‐018‐36634‐3). Correlation found between steepness and TSI, as expected from theory. Preliminary results suggest the potential to infer calving mechanisms and direction from the scalograms. Despite SWOT's limited temporal resolution, demonstrates its unique ability to detect iceberg‐generated and novel view iceberg–ocean interactions, supporting future research with enhanced data and processing capabilities.",
+   "url": "https://doi.org/10.1029/2026gl122406",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL122406",
+   "doi": "10.1029/2026gl122406",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": null,
+   "score": 83,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:7PzlFSSx8tAC",
+    "title": "A framework for early-stage coastal and estuarine tidal and mean sea surface correction from the Surface Water Ocean Topography mission",
+    "year": 2024
+   },
+   "matched": [
+    "surface gravity wave",
+    "wave field",
+    "wave height",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-16",
+   "in_press": false,
+   "news_date": "2026-11-03",
+   "is_new": false,
+   "bullets": [
+    "SWOT sea-surface height captured 12 wave fields from iceberg A-76A's break-up",
+    "Waves were linear, intermediate-to-deep water; steepness correlated with time since impact"
    ]
   },
   {
@@ -646,6 +750,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.857,
    "score": 83,
    "similar_to": {
     "id": "dofRHEwAAAAJ:-f6ydRqryjwC",
@@ -694,6 +799,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.67,
    "score": 81,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -721,6 +827,48 @@
    ]
   },
   {
+   "id": "d4caba8355c6",
+   "title": "Merging process for capillary waves in finite systems and energy cascade",
+   "authors": [
+    "A. Korotkevich"
+   ],
+   "author_count": 1,
+   "venue": null,
+   "date": "2026-12-12",
+   "year": 2026,
+   "abstract": "We consider merging of two capillary waves into one -- one of two leading capillary waves interaction processes, which is responsible for the famous Zakharov-Filonenko direct energy cascade, special case of Kolmogorov-Zakharov wave turbulence cascade, known since middle of 1960s. On a discrete grid of wavenumbers, natural for finite laboratory basins and numerical simulations, resonant three-wave processes of nonlinear interactions -- merging of two waves into one and decay of a wave into pair of waves, are realized only due to nonlinear broadening of the resonant curve. We examine how average steepness $\\mu$ of the surface, characteristic nonlinearity measure in the system, influences the realization of these processes for the Kolmogorov-Zakharov cascade. It is shown, that the dynamic range of wavenumbers for inertial interval of the cascade is finite and scales with the steepness as $\\sim\\mu^{8/3}$.",
+   "url": "https://www.semanticscholar.org/paper/9d4f8f77cde01583b3cc410a268ab8866c66e629",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2612.19536",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": null,
+   "score": 81,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+    "year": 2021
+   },
+   "matched": [
+    "wave turbulence",
+    "turbulence",
+    "nonlinear interaction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-01",
+   "in_press": false,
+   "news_date": "2026-12-12",
+   "is_new": false,
+   "bullets": [
+    "Three-wave merging of capillary waves examined on discrete wavenumber grids",
+    "Inertial-range width of the cascade scales with steepness as μ^(8/3)"
+   ]
+  },
+  {
    "id": "cfa249873e62",
    "title": "NUMERICAL STUDY OF STATISTICS EVOLUTION FOR STRONGLY NONLINEAR WAVES OVER A SLOPING BOTTOM",
    "authors": [
@@ -744,6 +892,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": 1.0,
    "score": 81,
    "similar_to": {
     "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
@@ -795,6 +944,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": null,
    "score": 80,
    "similar_to": {
     "id": "dofRHEwAAAAJ:blknAaTinKkC",
@@ -845,6 +995,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.997,
    "score": 80,
    "similar_to": {
     "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
@@ -891,6 +1042,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.983,
    "score": 80,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
@@ -936,6 +1088,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 80,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hMod-77fHWUC",
@@ -978,6 +1131,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.853,
    "score": 80,
    "similar_to": {
     "id": "dofRHEwAAAAJ:blknAaTinKkC",
@@ -1025,6 +1179,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 80,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hqOjcs7Dif8C",
@@ -1071,6 +1226,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 79,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -1110,6 +1266,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 78,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hMod-77fHWUC",
@@ -1156,6 +1313,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.673,
    "score": 77,
    "similar_to": {
     "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
@@ -1200,6 +1358,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.427,
    "score": 77,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
@@ -1246,6 +1405,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": null,
    "score": 76,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
@@ -1296,6 +1456,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": 0.987,
    "score": 76,
    "similar_to": {
     "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
@@ -1343,6 +1504,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.883,
    "score": 76,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
@@ -1390,6 +1552,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.873,
    "score": 76,
    "similar_to": {
     "id": "dofRHEwAAAAJ:9yKSN-GCB0IC",
@@ -1439,6 +1602,7 @@
     "OpenAlex",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 76,
    "similar_to": {
     "id": "dofRHEwAAAAJ:4DMP91E08xMC",
@@ -1486,6 +1650,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 75,
    "similar_to": {
     "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
@@ -1534,6 +1699,7 @@
     "arXiv",
     "OpenAlex"
    ],
+   "rec": 0.973,
    "score": 75,
    "similar_to": {
     "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
@@ -1579,6 +1745,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 75,
    "similar_to": {
     "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
@@ -1627,6 +1794,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 74,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Zph67rFs4hoC",
@@ -1671,6 +1839,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 74,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
@@ -1716,6 +1885,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.917,
    "score": 74,
    "similar_to": {
     "id": "dofRHEwAAAAJ:blknAaTinKkC",
@@ -1763,6 +1933,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 72,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -1803,6 +1974,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.923,
    "score": 72,
    "similar_to": {
     "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
@@ -1849,6 +2021,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.533,
    "score": 72,
    "similar_to": {
     "id": "dofRHEwAAAAJ:eQOLeE2rZwMC",
@@ -1898,6 +2071,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 72,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
@@ -1941,6 +2115,7 @@
     "OpenAlex",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 72,
    "similar_to": {
     "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
@@ -1987,6 +2162,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 71,
    "similar_to": {
     "id": "dofRHEwAAAAJ:RGFaLdJalmkC",
@@ -2038,6 +2214,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 71,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -2084,6 +2261,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.243,
    "score": 71,
    "similar_to": {
     "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
@@ -2126,6 +2304,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.82,
    "score": 71,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -2169,6 +2348,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 71,
    "similar_to": {
     "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
@@ -2217,6 +2397,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.76,
    "score": 71,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
@@ -2267,6 +2448,7 @@
     "OpenAlex",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 71,
    "similar_to": {
     "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
@@ -2311,6 +2493,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.703,
    "score": 70,
    "similar_to": {
     "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
@@ -2357,6 +2540,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.523,
    "score": 70,
    "similar_to": null,
    "matched": [
@@ -2398,6 +2582,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.98,
    "score": 70,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
@@ -2443,6 +2628,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 70,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -2486,6 +2672,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 70,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -2534,6 +2721,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 69,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hMod-77fHWUC",
@@ -2581,6 +2769,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 69,
    "similar_to": {
     "id": "dofRHEwAAAAJ:d1gkVwhDpl0C",
@@ -2626,6 +2815,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.86,
    "score": 69,
    "similar_to": {
     "id": "dofRHEwAAAAJ:mVmsd5A6BfQC",
@@ -2673,6 +2863,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.797,
    "score": 69,
    "similar_to": {
     "id": "dofRHEwAAAAJ:pqnbT2bcN3wC",
@@ -2716,6 +2907,7 @@
     "Crossref",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 69,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -2760,6 +2952,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.96,
    "score": 68,
    "similar_to": {
     "id": "dofRHEwAAAAJ:pqnbT2bcN3wC",
@@ -2786,6 +2979,57 @@
    ]
   },
   {
+   "id": "97fb0c8b5a30",
+   "title": "Surf-zone vertical vorticity forcing by irregular, directionally spread wave fields",
+   "authors": [
+    "C. M. Baker",
+    "M. Moulton",
+    "C. Chickadel",
+    "E. Nuss",
+    "M. Palmsten",
+    "K. Brodie"
+   ],
+   "author_count": 6,
+   "venue": "Journal of Physical Oceanography",
+   "date": "2026-12-15",
+   "year": 2026,
+   "abstract": "Surf-zone eddies driven by breaking waves enhance mixing and transport of pollutants, bacteria, and larvae in the nearshore. Directionally spread waves break along finite regions (short-crested wave breaking), where along-crest gradients in wave energy dissipation (vorticity forcing), hypothesized to be largest near crest ends, generate vorticity in the water column. However, along-crest profiles of vorticity forcing and their dependence on wave characteristics remain poorly understood. Here, we combine remotely sensed and in situ observations from directional wave basin experiments to quantify surf-zone vorticity forcing and relate it to surf-zone eddy activity. We develop and apply an approach to estimate vorticity forcing along individual breaking crests from remotely sensed wave geometric and kinematic properties. Vorticity forcing varies significantly along individual wave crests and across the surf zone with larger magnitudes and injection length scales in the outer surf zone than in the inner surf zone. Although vorticity forcing per crest increases with the crest length, wave fields with broader directional spread, shorter wave crests, and more crest ends generally result in greater total vorticity forcing across the surf zone. Low-frequency eddy activity increases with vorticity forcing, whereas very low-frequency eddy activity, often associated with transient rip curr",
+   "url": "https://doi.org/10.1175/jpo-d-25-0258.1",
+   "pdf_url": "https://journals.ametsoc.org/previewpdf/view/journals/phoc/aop/JPO-D-25-0258.1/JPO-D-25-0258.1.xml",
+   "doi": "10.1175/jpo-d-25-0258.1",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": null,
+   "score": 68,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:4DMP91E08xMC",
+    "title": "Experimental investigation of nonlinear forces on a monopile offshore wind turbine foundation under directionally spread waves",
+    "year": 2025
+   },
+   "matched": [
+    "wave breaking",
+    "breaking wave",
+    "wave energy",
+    "wave basin",
+    "wave field",
+    "wave crest"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2026-12-30",
+   "in_press": false,
+   "news_date": "2026-12-15",
+   "is_new": false,
+   "bullets": [
+    "Basin experiments estimate vorticity forcing along individual breaking crests from imagery",
+    "Broader directional spread, with more crest ends, raises total vorticity forcing",
+    "Forcing is larger in the outer surf zone than the inner"
+   ]
+  },
+  {
    "id": "8cd63f4337ae",
    "title": "UNCERTAINTIES OF WAVE OVERTOPPING ON COMPOSITE VERTICAL BREAKWATERS",
    "authors": [
@@ -2806,6 +3050,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.817,
    "score": 68,
    "similar_to": {
     "id": "dofRHEwAAAAJ:9yKSN-GCB0IC",
@@ -2849,6 +3094,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.887,
    "score": 68,
    "similar_to": {
     "id": "dofRHEwAAAAJ:eQOLeE2rZwMC",
@@ -2899,6 +3145,7 @@
     "OpenAlex",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 68,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -2953,6 +3200,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 67,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ufrVoPGSRksC",
@@ -3002,6 +3250,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": null,
    "score": 67,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -3050,6 +3299,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 67,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qxL8FJ1GzNcC",
@@ -3094,6 +3344,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.927,
    "score": 67,
    "similar_to": {
     "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
@@ -3139,6 +3390,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.623,
    "score": 67,
    "similar_to": {
     "id": "dofRHEwAAAAJ:0EnyYjriUFMC",
@@ -3184,6 +3436,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 67,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
@@ -3204,6 +3457,51 @@
    "bullets": null
   },
   {
+   "id": "4e8a99feaf0e",
+   "title": "Hydrodynamic-power performance analysis of a floating multi-DOF integrated breakwater-wave energy converter system",
+   "authors": [
+    "Peng Jin",
+    "Bingxu Ye",
+    "Yi Xiao",
+    "Siyu Yang",
+    "Binzhen Zhou",
+    "Yifeng Yang",
+    "Yanni Li",
+    "Hengming Zhang"
+   ],
+   "author_count": 8,
+   "venue": "Energy",
+   "date": "2026-12",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.energy.2026.143405",
+   "pdf_url": null,
+   "doi": "10.1016/j.energy.2026.143405",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 66,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Peng Jin",
+   "first_seen": "2027-01-01",
+   "in_press": false,
+   "news_date": "2026-12-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
    "id": "d760b1bb9ece",
    "title": "Effective dispersion and bound-wave signatures in short-crested nonlinear seas",
    "authors": [
@@ -3221,6 +3519,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.957,
    "score": 66,
    "similar_to": {
     "id": "dofRHEwAAAAJ:pqnbT2bcN3wC",
@@ -3266,6 +3565,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.283,
    "score": 66,
    "similar_to": null,
    "matched": [
@@ -3310,6 +3610,7 @@
     "Crossref",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 66,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -3357,6 +3658,7 @@
     "Crossref",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 66,
    "similar_to": {
     "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
@@ -3401,6 +3703,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 65,
    "similar_to": {
     "id": "dofRHEwAAAAJ:blknAaTinKkC",
@@ -3447,6 +3750,7 @@
     "arXiv",
     "Crossref"
    ],
+   "rec": null,
    "score": 65,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Se3iqnhoufwC",
@@ -3491,6 +3795,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 65,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -3537,6 +3842,7 @@
     "Semantic Scholar",
     "arXiv"
    ],
+   "rec": 0.867,
    "score": 65,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -3581,6 +3887,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.877,
    "score": 65,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qjMakFHDy7sC",
@@ -3626,6 +3933,7 @@
     "arXiv",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 65,
    "similar_to": {
     "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
@@ -3676,6 +3984,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 64,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ZeXyd9-uunAC",
@@ -3727,6 +4036,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 64,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Se3iqnhoufwC",
@@ -3769,6 +4079,7 @@
     "arXiv",
     "OpenAlex"
    ],
+   "rec": 0.793,
    "score": 64,
    "similar_to": {
     "id": "dofRHEwAAAAJ:J_g5lzvAfSwC",
@@ -3813,6 +4124,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.167,
    "score": 64,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
@@ -3856,6 +4168,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.723,
    "score": 64,
    "similar_to": {
     "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
@@ -3898,6 +4211,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.63,
    "score": 64,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
@@ -3947,6 +4261,7 @@
     "Semantic Scholar",
     "Crossref"
    ],
+   "rec": 0.643,
    "score": 64,
    "similar_to": null,
    "matched": [
@@ -3989,6 +4304,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.593,
    "score": 64,
    "similar_to": {
     "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
@@ -4035,6 +4351,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.89,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:LkGwnXOMwfcC",
@@ -4060,6 +4377,49 @@
    ]
   },
   {
+   "id": "511576b223f5",
+   "title": "Modulational stability of finite-depth Stokes waves with constant vorticity",
+   "authors": [
+    "Li-Li Fan",
+    "Chang-Zhen Sun"
+   ],
+   "author_count": 2,
+   "venue": null,
+   "date": "2026-11-03",
+   "year": 2026,
+   "abstract": "We investigate the effect of constant vorticity on the modulational spectral stability of small-amplitude periodic gravity waves for the two-dimensional finite-depth water-wave system. We derive an explicit stability criterion that agrees with the prediction obtained by Thomas, Kharif and Manna [43] through a nonlinear Schr\\\"odinger approximation. For waves propagating to the right, we identify a sharp range of dimensionless positive (counterclockwise) vorticity, for which modulational instability is suppressed at every depth, while at any fixed depth sufficiently strong negative (clockwise) vorticity also restores modulational stability. We give a complete description of the spectrum near the origin and identify a figure-eight spectral curve in the unstable regime. A key distinction from the irrotational case is that the usual Hamiltonian factorization of the linearized operator fails at zero Floquet exponent on the full periodic Sobolev space. We therefore carry out a spectral reduction based on reversibility, without relying on Hamiltonian factorization.",
+   "url": "https://www.semanticscholar.org/paper/d8887dcb72e24b1b97bdc408b5237025cd5f75d5",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.05237",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": null,
+   "score": 63,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
+    "title": "The influence of finite depth on the evolution of extreme wave statistics in numerical wave tanks",
+    "year": 2021
+   },
+   "matched": [
+    "water wave",
+    "modulational instability",
+    "finite depth"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-01",
+   "in_press": false,
+   "news_date": "2026-11-03",
+   "is_new": false,
+   "bullets": [
+    "Derived explicit modulational stability criterion for finite-depth Stokes waves with vorticity",
+    "Positive vorticity range suppresses modulational instability at every depth"
+   ]
+  },
+  {
    "id": "077f0b70aeb2",
    "title": "Wave-current interactions in the northwest Atlantic Ocean during Hurricane Arthur",
    "authors": [
@@ -4080,6 +4440,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.743,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hFOr9nPyWt4C",
@@ -4130,6 +4491,7 @@
     "Semantic Scholar",
     "Crossref"
    ],
+   "rec": 0.907,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:LkGwnXOMwfcC",
@@ -4176,6 +4538,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.607,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:d1gkVwhDpl0C",
@@ -4219,6 +4582,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.833,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:maZDTaKrznsC",
@@ -4263,6 +4627,7 @@
    "sources": [
     "arXiv"
    ],
+   "rec": null,
    "score": 63,
    "similar_to": null,
    "matched": [
@@ -4303,6 +4668,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.58,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
@@ -4348,6 +4714,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": 0.55,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
@@ -4395,6 +4762,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
@@ -4434,6 +4802,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.223,
    "score": 63,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
@@ -4477,6 +4846,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 62,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
@@ -4524,6 +4894,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.537,
    "score": 62,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
@@ -4571,6 +4942,7 @@
     "arXiv",
     "OpenAlex"
    ],
+   "rec": null,
    "score": 62,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
@@ -4615,6 +4987,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 61,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Zph67rFs4hoC",
@@ -4655,6 +5028,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 61,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
@@ -4696,6 +5070,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 61,
    "similar_to": {
     "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
@@ -4740,6 +5115,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": null,
    "score": 61,
    "similar_to": {
     "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
@@ -4788,6 +5164,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 61,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ZeXyd9-uunAC",
@@ -4839,6 +5216,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 60,
    "similar_to": {
     "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
@@ -4879,6 +5257,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 60,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
@@ -4917,6 +5296,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.35,
    "score": 60,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
@@ -4961,6 +5341,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.42,
    "score": 60,
    "similar_to": {
     "id": "dofRHEwAAAAJ:LkGwnXOMwfcC",
@@ -5007,6 +5388,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 60,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -5044,6 +5426,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.823,
    "score": 60,
    "similar_to": null,
    "matched": [
@@ -5084,6 +5467,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.057,
    "score": 60,
    "similar_to": null,
    "matched": [
@@ -5129,6 +5513,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 60,
    "similar_to": {
     "id": "dofRHEwAAAAJ:isC4tDSrTZIC",
@@ -5173,6 +5558,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 59,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -5216,6 +5602,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 59,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -5263,6 +5650,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 59,
    "similar_to": null,
    "matched": [
@@ -5309,6 +5697,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 59,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Wp0gIr-vW9MC",
@@ -5359,6 +5748,7 @@
     "Semantic Scholar",
     "Crossref"
    ],
+   "rec": 0.617,
    "score": 59,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
@@ -5405,6 +5795,7 @@
     "Semantic Scholar",
     "OpenAlex"
    ],
+   "rec": 0.28,
    "score": 59,
    "similar_to": {
     "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
@@ -5450,6 +5841,7 @@
     "OpenAlex",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 59,
    "similar_to": {
     "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
@@ -5503,6 +5895,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 59,
    "similar_to": {
     "id": "dofRHEwAAAAJ:7PzlFSSx8tAC",
@@ -5543,6 +5936,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
@@ -5588,6 +5982,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
@@ -5635,6 +6030,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:lSLTfruPkqcC",
@@ -5673,6 +6069,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.727,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
@@ -5717,6 +6114,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": 0.603,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -5765,6 +6163,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.327,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
@@ -5816,6 +6215,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hMod-77fHWUC",
@@ -5865,6 +6265,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:UebtZRa9Y70C",
@@ -5903,6 +6304,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
@@ -5942,6 +6344,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.5,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -5983,6 +6386,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 58,
    "similar_to": {
     "id": "dofRHEwAAAAJ:3fE2CSJIrl8C",
@@ -6031,6 +6435,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:UebtZRa9Y70C",
@@ -6070,6 +6475,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": null,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
@@ -6116,6 +6522,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.423,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:blknAaTinKkC",
@@ -6163,6 +6570,7 @@
     "arXiv",
     "OpenAlex"
    ],
+   "rec": null,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
@@ -6208,6 +6616,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
@@ -6250,6 +6659,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
@@ -6296,6 +6706,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.477,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:9yKSN-GCB0IC",
@@ -6340,6 +6751,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -6379,6 +6791,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -6421,6 +6834,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 57,
    "similar_to": {
     "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
@@ -6471,6 +6885,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
@@ -6510,6 +6925,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
@@ -6552,6 +6968,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
@@ -6593,6 +7010,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:9ZlFYXVOiuMC",
@@ -6636,6 +7054,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:4DMP91E08xMC",
@@ -6683,6 +7102,7 @@
    "sources": [
     "arXiv"
    ],
+   "rec": null,
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:RGFaLdJalmkC",
@@ -6727,6 +7147,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_FxGoFyzp5QC",
@@ -6768,6 +7189,7 @@
     "Crossref",
     "OpenAlex"
    ],
+   "rec": null,
    "score": 56,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_FxGoFyzp5QC",
@@ -6816,6 +7238,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 55,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
@@ -6857,6 +7280,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 55,
    "similar_to": {
     "id": "dofRHEwAAAAJ:4DMP91E08xMC",
@@ -6904,6 +7328,7 @@
    "sources": [
     "Crossref"
    ],
+   "rec": null,
    "score": 55,
    "similar_to": {
     "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
@@ -6947,6 +7372,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 55,
    "similar_to": {
     "id": "dofRHEwAAAAJ:4DMP91E08xMC",
@@ -6995,6 +7421,7 @@
    "sources": [
     "OpenAlex"
    ],
+   "rec": null,
    "score": 55,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qxL8FJ1GzNcC",
@@ -7042,6 +7469,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": 0.633,
    "score": 55,
    "similar_to": {
     "id": "dofRHEwAAAAJ:IjCSPb-OGe4C",
@@ -7064,6 +7492,1215 @@
    ]
   },
   {
+   "id": "6d114104f940",
+   "title": "Energy capture performance and hydrodynamic responses of a hinged two-body wave energy converter with a novel nonlinear-stiffness PTO under spatial and stroke constraints",
+   "authors": [
+    "Sheng Xu",
+    "Qingwei Gao",
+    "Huidong Zhang",
+    "Chunyan Ji"
+   ],
+   "author_count": 4,
+   "venue": "Ocean Engineering",
+   "date": "2026-12",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129321",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129321",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 55,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "649fec1865d9",
+   "title": "Spatio-temporal characterization of wave energy resource and extreme sea states in the China Seas and adjacent waters from 2000 to 2024 for wave energy converter design",
+   "authors": [
+    "Yanbo Zuo",
+    "Bingyong Guo",
+    "Shuwen Wang",
+    "Rui Duan",
+    "Wentao Shi",
+    "Kunde Yang"
+   ],
+   "author_count": 6,
+   "venue": "Energy",
+   "date": "2026-12",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.energy.2026.142897",
+   "pdf_url": null,
+   "doi": "10.1016/j.energy.2026.142897",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 55,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "sea state"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "d34f7b23e5e0",
+   "title": "A Hamiltonian Description of Overturning Water Waves",
+   "authors": [
+    "Alan Riquier"
+   ],
+   "author_count": 1,
+   "venue": "arXiv",
+   "date": "2026-12-03",
+   "year": 2026,
+   "abstract": "This work supplements an unpublished article of Craig (2017). We propose a generalisation of the Water Waves equations (Zakharov (1968), Craig & Sulem (1993)) in any physical dimension where the fluid's free surface is represented using a parametrised surface, in lieu of the graph of some function. Thus, it describes possibly-overturning oceanic surface waves. This reformulation of the incompressible free-surface Euler equations makes use of the velocity potential and therefore presupposes that the initial condition is irrotational. The normal advection of the free surface is achieved in a Lagrangian manner while the tangential movement is prescribed but arbitrarily-chosen. A variational principle for breaking waves is introduced, wherein the tangential velocity is enforced via a constraint. It naturally leads to a non-degenerate Hamiltonian structure, i.e. describing both the normal and the tangential movements of the free surface. The link with the conventional Water Waves equations is emphasised by proving equivalence of both systems whenever no breaking happens.",
+   "url": "https://doi.org/10.48550/arxiv.2612.06441",
+   "pdf_url": "https://arxiv.org/pdf/2612.06441",
+   "doi": "10.48550/arxiv.2612.06441",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 55,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
+    "title": "Transformed-FNV: wave forces on a vertical cylinder—a free-surface formulation",
+    "year": 2024
+   },
+   "matched": [
+    "breaking wave",
+    "water wave",
+    "free surface"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-03",
+   "is_new": false,
+   "bullets": [
+    "Water-wave equations reformulated with a parametrised surface, allowing overturning",
+    "A variational principle gives a non-degenerate Hamiltonian, equivalent before breaking"
+   ]
+  },
+  {
+   "id": "656f7345c05a",
+   "title": "On the nonlinear Schr\\\"odinger equations with self-steepening effects: high-order structure-preserving algorithms and simulations of integrable turbulence and rogue waves",
+   "authors": [
+    "Meng Li",
+    "Feng Wang",
+    "Hui-Fei Wang"
+   ],
+   "author_count": 3,
+   "venue": "arXiv",
+   "date": "2026-12-30",
+   "year": 2026,
+   "abstract": "Nonlinear wave propagation in dispersive media exhibits rich dynamical behaviors, including the formation of localized coherent structures, integrable turbulence, and rogue waves. The interplay between dispersion, nonlinear interactions, and the self-steepening effect can lead to complex wave-field dynamics and pronounced amplitude fluctuations. The nonlinear Schr\\\"odinger equation with self-steepening (SSNLSE) provides a mathematical framework for investigating these phenomena. In this work, we develop high-order structure-preserving space-time finite element methods for the SSNLSE and its generalized form, achieving high-order accuracy in both space and time while simultaneously preserving mass, energy, and momentum. From a theoretical perspective, the relationship between the peak drift velocity and the self-steepening effect is established via linearized plane-wave analysis and subsequently verified numerically. Rogue waves and integrable turbulence are systematically investigated under two types of random initial data. In particular, the evolution of random wave fields, the formation and development of rogue waves, and their associated statistical and spectral properties are numerically explored. Moreover, the effects of self-steepening and other model parameters on the occurrence and statistical characteristics of extreme wave events are examined. The numerical results pr",
+   "url": "https://www.semanticscholar.org/paper/c7ae394b0bc855a6bea6362cfeef98e70098c678",
+   "pdf_url": "https://arxiv.org/pdf/2612.48832v1",
+   "doi": null,
+   "arxiv": "2612.48832",
+   "sources": [
+    "Semantic Scholar",
+    "arXiv"
+   ],
+   "rec": 0.677,
+   "score": 55,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ufrVoPGSRksC",
+    "title": "A reduced order model for space–time wave statistics using probabilistic decomposition–synthesis method",
+    "year": 2022
+   },
+   "matched": [
+    "rogue wave",
+    "extreme wave",
+    "nonlinear wave",
+    "turbulence",
+    "wave field",
+    "random wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-30",
+   "is_new": true,
+   "bullets": [
+    "Structure-preserving space-time finite elements for NLS with self-steepening",
+    "Links peak drift velocity to self-steepening; studies rogue waves from random data"
+   ]
+  },
+  {
+   "id": "97a8a85ecd62",
+   "title": "Numerical study of the nonlinear interaction and energy capture of an OWSC under multi-frequency focused freak waves using Riemann-SPH",
+   "authors": [
+    "Miaomiao Guo",
+    "Bo Zhang",
+    "Azhar Halik"
+   ],
+   "author_count": 3,
+   "venue": "Scientific Reports",
+   "date": "2026-09-05",
+   "year": 2026,
+   "abstract": "To address the survivability and energy capture efficiency of Oscillating Wave Surge Converters (OWSCs) under extreme sea states, this study develops a high-fidelity numerical model coupling Riemann-based Weakly Compressible Smoothed Particle Hydrodynamics (Riemann-based WCSPH) with multi-body dynamics. This model is employed to systematically investigate the nonlinear interaction mechanisms between multi-frequency focused freak waves and an OWSC. The numerical simulations reproduce the target multi-frequency focused waves based on the linear theoretical spectrum, with the simulated crest agreeing with the first-order target within 0.09%. However, due to the inherent limitations of the first-order wave generation boundary, the model underpredicts the extreme nonlinear crest amplification observed in the physical Baldock experiments, though it satisfactorily captures the overall phase synchronization and wave packet envelope. The results reveal that under freak wave impacts, the dynamic response of the OWSC exhibits a prominent “velocity-dominated” characteristic: while the pitch angle response shows displacement saturation, the instantaneous angular velocity surges by 71% compared to regular wave conditions, subjecting the mechanical system to substantial instantaneous power flow shocks. Furthermore, the back-regulation mechanism of Power Take-Off (PTO) damping on the flow fiel",
+   "url": "https://doi.org/10.1038/s41598-026-69055-8",
+   "pdf_url": "https://www.nature.com/articles/s41598-026-69055-8_reference.pdf",
+   "doi": "10.1038/s41598-026-69055-8",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
+    "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
+    "year": 2025
+   },
+   "matched": [
+    "freak wave",
+    "hydrodynamics",
+    "sea state",
+    "focused wave",
+    "wave impact",
+    "nonlinear interaction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-09-05",
+   "is_new": false,
+   "bullets": [
+    "Riemann-SPH with multi-body dynamics models an OWSC under focused freak waves",
+    "Freak-wave impacts raised the flap's angular velocity by 71%"
+   ]
+  },
+  {
+   "id": "55cc81aefb03",
+   "title": "Hydroelastic interactions of water waves with a Spar platform in a finite ice floe",
+   "authors": [
+    "Haojie Zheng",
+    "G. Sun",
+    "Koushik Kanti Barman",
+    "Siming Zheng"
+   ],
+   "author_count": 4,
+   "venue": "Journal of Fluids and Structures",
+   "date": "2026-09-25",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.jfluidstructs.2026.104718",
+   "pdf_url": null,
+   "doi": "10.1016/j.jfluidstructs.2026.104718",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:-f6ydRqryjwC",
+    "title": "On the probability and averaged shape of extreme water waves",
+    "year": 2020
+   },
+   "matched": [
+    "water wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-09-25",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "374df5828f21",
+   "title": "Stochastic interpretation of the Water Waves equations",
+   "authors": [
+    "Antoine Moneyron"
+   ],
+   "author_count": 1,
+   "venue": "SSRN Electronic Journal",
+   "date": "2026-11-03",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.2139/ssrn.7669429",
+   "pdf_url": "https://arxiv.org/pdf/2611.04739",
+   "doi": "10.2139/ssrn.7669429",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:qjMakFHDy7sC",
+    "title": "Comparison of two versions of the MNLS with the full water wave equations",
+    "year": 2020
+   },
+   "matched": [
+    "water wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-03",
+   "is_new": false,
+   "bullets": [
+    "Water-wave equations derived stochastically under the location-uncertainty principle",
+    "Stochastic Saint-Venant, Boussinesq and Serre–Green–Naghdi models break wave symmetry numerically"
+   ]
+  },
+  {
+   "id": "c9fe2ae06417",
+   "title": "Realistic Wind–Wave Loading Versus the Hub-Load Idealisation: Lateral Response of a Large-Diameter Offshore Wind Turbine Monopile",
+   "authors": [
+    "Waqas Ahmad",
+    "Myoung-Soo Won",
+    "Shamsher Sadiq"
+   ],
+   "author_count": 3,
+   "venue": "Preprints.org",
+   "date": "2026-11-06",
+   "year": 2026,
+   "abstract": "Offshore wind turbine monopiles are usually analysed with a single eccentric load applied above the mudline, although the real environmental action is distributed along the structure as rotor thrust, tower wind drag and hydrodynamic wave load, and the balance between them changes with the sea state. The consequences of this idealisation for the foundation response have not been systematically examined. This study compares three load cases for a 5 m diameter monopile embedded 25 m in dense sand and supporting the NREL 5 MW turbine: a conventional single hub load, rated wind with a normal sea state (NSS), and extreme wind with an extreme sea state (ESS). Their effective load heights above the mudline were 125.0, 96.1 and 26.7 m (e/D = 25.0, 19.2 and 5.3). A three-dimensional coupled finite-element model in Abaqus, validated against FAST, ADAMS and OpenSees modal frequencies and the PISA Dunkirk field test, and an independent nonlinear p–y model were used. Responses were compared at equal mudline displacements of 0.10 m and 0.50 m (0.1D). In both models, the ESS case needed 3.1–3.5 times the horizontal load of the hub-load case at the same displacement, while carrying only 67–74% of its overturning moment. ESS loading moved the rotation point and the maximum-moment location deeper, reduced the maximum bending moment by 21–25%, and reduced the normalised toe reaction to about 0.3 t",
+   "url": "https://doi.org/10.20944/preprints202611.0645.v1",
+   "pdf_url": "https://doi.org/10.20944/preprints202611.0645.v1",
+   "doi": "10.20944/preprints202611.0645.v1",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "wave load",
+    "wave loading",
+    "monopile",
+    "offshore wind",
+    "wind wave",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-06",
+   "is_new": false,
+   "bullets": [
+    "Compared hub-load idealisation with realistic wind–wave loading on 5 m monopile",
+    "Extreme sea state needed 3.1–3.5 times hub-load horizontal force",
+    "Extreme loading cut maximum bending moment by 21–25%"
+   ]
+  },
+  {
+   "id": "b5a803ea4a26",
+   "title": "Secondary Microseisms' Propagation Effects Highlighted by Joint DAS Observations and Full Waveform Modeling Offshore Sicily",
+   "authors": [
+    "Athira Vijayan",
+    "F. Le Pape",
+    "C. Bean",
+    "S. Murphy",
+    "S. Ker",
+    "P. Jousset",
+    "G. Currenti",
+    "G. Riccobene"
+   ],
+   "author_count": 12,
+   "venue": "Geophysical Research Letters",
+   "date": "2026-11-20",
+   "year": 2026,
+   "abstract": "The use of Distributed Acoustic Sensing (DAS) on submarine cables provides new opportunities to investigate the microseism wavefield generated by ocean surface gravity waves at the seafloor, but its interpretation requires understanding how signals propagate through seafloor heterogeneities to reach the cable. Here, DAS data collected on a submarine cable offshore Catania, Sicily is investigated to analyze an episode of enhanced secondary microseism activity originating in the Mediterranean Sea. Comparison with the expected microseism source region derived from ocean‐wave model reveals differences with the apparent direction of propagating microseism wavefield observed on the DAS data. Seismo‐acoustic simulations reproduce this behavior, demonstrating that continental‐shelf morphology can refract and redirect the wavefield. These results demonstrate the strong influence of bathymetry and source‐receiver geometry on microseism propagation. They provide new insights into microseism interpretations from DAS observations in morphologically complex marine environments, important to consider for offshore passive imaging applications using DAS.",
+   "url": "https://doi.org/10.1029/2026gl122150",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL122150",
+   "doi": "10.1029/2026gl122150",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.767,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:NMxIlDl6LWMC",
+    "title": "An investigation of the secondary load cycle associated with wave scattering in severe wave–cylinder interactions",
+    "year": 2025
+   },
+   "matched": [
+    "surface gravity wave",
+    "ocean wave",
+    "wave model"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-20",
+   "is_new": false,
+   "bullets": [
+    "Submarine-cable DAS off Sicily records a Mediterranean secondary microseism episode",
+    "Shelf bathymetry refracts the wavefield, shifting its apparent direction from model sources"
+   ]
+  },
+  {
+   "id": "bec115650f3d",
+   "title": "High‐Resolution Ensemble Projections of Extreme Ocean Wave Events for the Chinese Marginal Seas Under Different Global Warming Levels",
+   "authors": [
+    "Hao Liu",
+    "Delei Li",
+    "Jianlong Feng",
+    "Ga‐Yeong Seo",
+    "Seung‐Ki Min",
+    "Yuchao Zhu",
+    "Jifeng Qi",
+    "Baoshu Yin"
+   ],
+   "author_count": 8,
+   "venue": "Journal of Geophysical Research: Oceans",
+   "date": "2026-11-26",
+   "year": 2026,
+   "abstract": "High‐resolution projections of extreme ocean waves are critical for understanding future coastal vulnerability, informing resilient infrastructure design, and mitigating the escalating risks posed by climate change to coastal communities and ecosystems. In this study, we investigated the high‐resolution projections of extreme ocean waves over the Bohai Sea, Yellow Sea and East China Sea (BYE) region under 1.5°C, 2°C, 3°C and 4°C global warming levels. The wave data were generated using the WAM wave model with a resolution of 0.1° driven by high‐resolution wind field data from six regional climate model simulations. A multivariate bias‐adjustment method based on the N‐dimensional probability density function transform is used to correct the raw simulated significant wave height and mean wave period. Results show that the mean intensity of extreme wave events in the BYE region will experience a significant increasing trend under future high warming levels, especially in the East China Sea, featuring high consistency among models. In contrast, the frequency of extreme wave events shows a decreasing trend with low agreement among models. Uncertainty of the extreme wave projections in the BYE is dominated by internal variability uncertainty (20%–90% of the total), with secondary contributions from model uncertainty; emission scenario uncertainty has the smallest influence.",
+   "url": "https://doi.org/10.1029/2026jc024108",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024108",
+   "doi": "10.1029/2026jc024108",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:7PzlFSSx8tAC",
+    "title": "A framework for early-stage coastal and estuarine tidal and mean sea surface correction from the Surface Water Ocean Topography mission",
+    "year": 2024
+   },
+   "matched": [
+    "extreme wave",
+    "ocean wave",
+    "wave height",
+    "wave model"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-26",
+   "is_new": false,
+   "bullets": [
+    "WAM at 0.1° driven by six regional climate models, Chinese marginal seas",
+    "Extreme wave intensity rises under high warming, especially East China Sea",
+    "Internal variability dominates uncertainty, 20%–90% of total; frequency trends disagree"
+   ]
+  },
+  {
+   "id": "c8df46d25e6c",
+   "title": "PTO-homogeneous damping optimization of a floating two-buoy wave energy converter array",
+   "authors": [
+    "Demin Li",
+    "Xiaofan Li",
+    "Haoxiang Gong",
+    "Tianyuan Wang",
+    "Xiaochen Dong",
+    "Alistair G.L. Borthwick",
+    "Deborah Greaves",
+    "Hongda Shi"
+   ],
+   "author_count": 8,
+   "venue": "Energy",
+   "date": "2026-12",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.energy.2026.142899",
+   "pdf_url": null,
+   "doi": "10.1016/j.energy.2026.142899",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "af556ad1dbf0",
+   "title": "FROM WAVES TO BORES: A UNIVERSAL SCALING REGIME FOR NEARSHORE WAVES",
+   "authors": [
+    "Andreas Bondehagen",
+    "H. Kalisch",
+    "V. Roeber"
+   ],
+   "author_count": 3,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "In nearshore environments, long-period gravity waves may steepen and transform into trains of solitary-like undulations resembling undular bores. This transition arises from a balance between nonlinear steepening and dispersion, not from breaking or linear dispersion alone. We propose a universal scaling framework that predicts when periodic waves evolve into bore-like structures using two nondimensional quantities: the Ursell number Ur = Hlambda^2/h^3 and the wave steepness s = H/lambda. A broad parameter study with the BOSZ and FUNWAVE Boussinesq-type models explores Ur from order one to O(10^5) and s from O(10^-5) to O(10^-1). Undulations emerge once Ur >~ 32, provided s remains below a breaking threshold proportional to Ur^-1/2. The evolution is depth-invariant: after rescaling by amplitude and wavelength, profiles collapse onto universal curves. Key distances - the onset of the first undulation, the point of maximum amplification, and the onset of solitary-wave separation - follow d ~ U^-1/3 r s^-2/3 (in wavelengths) or d ~ s^-1h (dimensional). The number of undulations scales proportional to Ur^1/2, while surface amplification grows sigmoidally with log Ur and plateaus before breaking. Shoaling experiments show that long-period swell and tsunami-like waves (Tp ~ 20-50 s) readily enter the bore-forming regime over gentle reef slopes, whereas shorter wind waves do not. The ",
+   "url": "https://doi.org/10.9753/icce.v39.waves.92",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14927/14198",
+   "doi": "10.9753/icce.v39.waves.92",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.787,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
+    "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
+    "year": 2023
+   },
+   "matched": [
+    "wind wave",
+    "swell"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": false,
+   "bullets": [
+    "Boussinesq parameter study predicts when nearshore waves become undular bores",
+    "Undulations appear once Ursell number exceeds about 32, below breaking steepness",
+    "Long swell and tsunami-like waves enter bore regime over gentle reef slopes"
+   ]
+  },
+  {
+   "id": "39b2049d4a10",
+   "title": "Phase-resolved prediction of short-crested wave fields from X-band radar images using spatiotemporal feature fusion",
+   "authors": [
+    "Xuewen Ma",
+    "Tong Zhang",
+    "Shijie Wang",
+    "Jihao Fan",
+    "Limin Huang"
+   ],
+   "author_count": 5,
+   "venue": "Ocean Engineering",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129671",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129671",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "phase resolved",
+    "wave field"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2027-01-01",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "4f016ae0b63d",
+   "title": "Effect of power take-off damping on the energy capture and wave loads of a buoy wave energy converter with coupled motions",
+   "authors": [
+    "Mohammed Karkab",
+    "Abdellatif Ghennioui",
+    "Khalid Bouziane",
+    "Omar Jellouli",
+    "Mostapha Tarfaoui"
+   ],
+   "author_count": 5,
+   "venue": "Next Energy",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.nxener.2026.101312",
+   "pdf_url": null,
+   "doi": "10.1016/j.nxener.2026.101312",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave load",
+    "wave energy"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2027-01-01",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "296982b21154",
+   "title": "Three-component annular freak wave combined with Kuznetsov-Ma soliton of a partially nonlocal 3-coupled nonlinear Schrödinger model",
+   "authors": [
+    "Rumeng Zhao",
+    "Ruijie Li",
+    "Enqi Hou",
+    "Jing Yang",
+    "Yu Zhu",
+    "Jitao Li"
+   ],
+   "author_count": 6,
+   "venue": "Wave Motion",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.wavemoti.2026.103890",
+   "pdf_url": null,
+   "doi": "10.1016/j.wavemoti.2026.103890",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:UebtZRa9Y70C",
+    "title": "Quantitative prediction of the freak wave occurrence probability in co-propagating mixed waves",
+    "year": 2023
+   },
+   "matched": [
+    "freak wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinxuan Li",
+   "first_seen": "2027-01-02",
+   "in_press": true,
+   "news_date": "2027-01-02",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "dcf327fe48ca",
+   "title": "Hydrodynamic and energy capture performance of a self-propelled twin-hull backward bent duct buoy wave energy converter for up-wave navigation",
+   "authors": [
+    "Yixin Xiang",
+    "Yongliang Zhang"
+   ],
+   "author_count": 2,
+   "venue": "Energy Conversion and Management",
+   "date": "2027-02",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.enconman.2026.122486",
+   "pdf_url": null,
+   "doi": "10.1016/j.enconman.2026.122486",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 54,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": true,
+   "news_date": "2027-01-02",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "e489d32c5fd0",
+   "title": "Applications of a moving surface drag model: From Stokes waves to offshore wind farms",
+   "authors": [
+    "Manuel Ayala",
+    "Zein Sadek",
+    "Raul. B Cal",
+    "Dennice. F Gayme",
+    "Charles Meneveau"
+   ],
+   "author_count": 5,
+   "venue": "arXiv",
+   "date": "2026-09-18",
+   "year": 2026,
+   "abstract": "Offshore wind farms operate within the marine atmospheric boundary layer, where ocean waves can modify air-sea momentum transfer, turbine inflow, and wake recovery. Wave-resolved simulations can capture phase-dependent wind--wave interactions, but their computational cost and implementation complexity limit their use in large atmospheric and wind-farm domains. This study describes applications and tests of the recently proposed moving surface drag (MOSD) model, a flat-bottom wall-stress formulation for horizontally resolved moving waves, to a sequence of increasingly complex wind--wave and offshore wind-energy applications. The model is first evaluated for turbulent flow over Stokes-like waves using laboratory measurements, where it reproduces mean velocity profiles and captures the qualitative structure of wave-induced motions, although their amplitude is underpredicted. MOSD is then applied to broadband wave spectra fields and offshore wind-farm boundary layers, showing good agreement with mean velocity profiles from wave-resolved simulations across different wave ages, grid resolutions, and turbine spacings. Finally, exploratory offshore wind-farm simulations using MOSD under conventionally neutral conditions demonstrate its application at wind-farm scale. Large-scale waves leave detectable signatures in near-surface velocity spectra, but these signatures decay with height a",
+   "url": "https://arxiv.org/abs/2609.22448",
+   "pdf_url": "https://arxiv.org/pdf/2609.22448v1",
+   "doi": null,
+   "arxiv": "2609.22448",
+   "sources": [
+    "arXiv"
+   ],
+   "rec": null,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "ocean wave",
+    "offshore wind",
+    "wind wave",
+    "wave spectra",
+    "air-sea"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-09-18",
+   "is_new": false,
+   "bullets": [
+    "Moving surface drag model tested from Stokes waves to offshore wind farms",
+    "Matches wave-resolved mean velocity profiles; underpredicts wave-induced motion amplitude",
+    "Large-wave signatures in near-surface velocity spectra decay with height"
+   ]
+  },
+  {
+   "id": "164e5cd788bc",
+   "title": "Objective wave breaker type classification from flume video using 3D CNNs across multiple plane slopes",
+   "authors": [
+    "Miyoung Yun",
+    "Jinah Kim",
+    "Sungwon Shin",
+    "Kideok Do"
+   ],
+   "author_count": 4,
+   "venue": "Applied Ocean Research",
+   "date": "2026-09-30",
+   "year": 2026,
+   "abstract": "Wave breaking is a complex and energy-intensive process in coastal hydrodynamics, yet breaker type classification remains largely subjective and discontinuous. This study enables more objective and consistent classification of breaker types through the Wave Breaker Video Classifier (WaBViC), a machine-learning framework. WaBViC integrates spatiotemporal visual features with experimentally controlled parameters, enabling data-driven predictions within the experimental range covered by the dataset. A balanced dataset of breaker events obtained from controlled flume experiments with three impermeable slope configurations was used for training and validation. Results show that incorporating experimentally controlled parameters improves classification accuracy and confines errors to neighboring types, while the probabilistic output preserves the continuity of breaking transitions. Additional analyses indicated that classification reliability is affected by image quality and viewing geometry, underscoring the need for refined image rectification and parallax-robust feature extraction. Comparison with the χ- and ξ 0 -based surf-similarity frameworks demonstrated that the data-driven classifications reproduce established steepness–depth and steepness–slope relationships while suggesting that their relative weighting may require re-evaluation. These findings show that breaker type class",
+   "url": "https://doi.org/10.1016/j.apor.2026.105284",
+   "pdf_url": "https://doi.org/10.1016/j.apor.2026.105284",
+   "doi": "10.1016/j.apor.2026.105284",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
+    "title": "Data driven analysis on the extreme wave statistics over an area",
+    "year": 2021
+   },
+   "matched": [
+    "wave breaking",
+    "coastal hydrodynamics",
+    "hydrodynamics",
+    "machine learning",
+    "data-driven"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-09-30",
+   "is_new": false,
+   "bullets": [
+    "Trained 3D CNN on flume video to classify breaker types",
+    "Adding experimental parameters improved accuracy, confining errors to neighbouring types",
+    "Reproduced surf-similarity relationships, suggesting their weighting needs re-evaluation"
+   ]
+  },
+  {
+   "id": "0be00c870195",
+   "title": "Uncovering a highly multistable modular wave energy converter for marine energy harvesting",
+   "authors": [
+    "Richard Rodriguez-Feliciano",
+    "Devavrath Raghunath",
+    "K.W. Wang"
+   ],
+   "author_count": 3,
+   "venue": "Ocean Engineering",
+   "date": "2026-10",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.128013",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.128013",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "marine energy"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-10-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "4e98055643e9",
+   "title": "Impact of narrow-banded random background wave fields on Peregrine breather rogue waves",
+   "authors": [
+    "Wenhao Cheng",
+    "Zeng Liu"
+   ],
+   "author_count": 2,
+   "venue": "Journal of Fluid Mechanics",
+   "date": "2026-10-10",
+   "year": 2026,
+   "abstract": "We investigate the evolution of Peregrine breather (PB) rogue waves in narrow-banded random background wave fields using a fully nonlinear wave model. The influence of the peak wavenumber, the significant wave height, and the spectral width of the background field on the maximum crest height, the timing of rogue wave occurrence, and the spatiotemporal distribution of rogue waves is analysed. The results show that when the background peak wavenumber matches that of the PB carrier, nonlinear focusing is enhanced and the phase distribution is modified. The maximum crest height increases by 4.4 % on average, the mean time of first occurrence decreases by 15.9 %, and rogue wave activity extends over a larger spatiotemporal domain. These effects weaken as the wavenumber detuning increases. Increasing the significant wave height of the background field enhances nonlinear interactions and leads to more pronounced changes in the relative phases among wave components, resulting in broader distributions of rogue waves. Over the range considered, the ensemble-averaged maximum crest height increases by up to 5.4 %, while the mean time of first occurrence decreases by up to 40.4 %. The influence of spectral width depends on wavenumber detuning: spectral broadening has little effect when the two peak wavenumbers coincide, but gradually reduces the maximum crest height when they are separated.",
+   "url": "https://doi.org/10.1017/jfm.2026.12055",
+   "pdf_url": null,
+   "doi": "10.1017/jfm.2026.12055",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:M3ejUd6NZC8C",
+    "title": "The influence of directional spreading on rogue waves triggered by abrupt depth transitions",
+    "year": 2023
+   },
+   "matched": [
+    "rogue wave",
+    "nonlinear wave",
+    "wave field",
+    "wave height",
+    "wave impact",
+    "wave model"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-10-10",
+   "is_new": false,
+   "bullets": [
+    "Fully nonlinear simulations of Peregrine breathers in random background seas",
+    "Matched wavenumbers raise crest height 4.4%, first occurrence 15.9% earlier",
+    "Directly informs rogue-wave statistics in realistic sea states"
+   ]
+  },
+  {
+   "id": "0fe3434b7f5c",
+   "title": "Numerical modeling of oblique solitary wave propagation along slopes",
+   "authors": [
+    "Zhi-Wen Chen",
+    "V. Heller",
+    "R. Briganti"
+   ],
+   "author_count": 3,
+   "venue": "Journal of Ocean Engineering and Science",
+   "date": "2026-12-01",
+   "year": 2026,
+   "abstract": "When a solitary wave propagates obliquely along slopes, complex three-dimensional flow pattern can arise, including wave run-up, refraction and reflection. However, limited research exists on this topic, despite the interest for tsunami inundation over beaches, riverbanks and overtopping of sea walls, where large amplified waves and run-up can be observed. Oblique solitary wave propagation is studied numerically in water bodies with sloped sidewalls of different slope angles 𝜙 . The Simulating WAves till SHore (SWASH) numerical model, which solves the non-hydrostatic non-linear shallow water equations, is used. Oblique incident solitary waves with amplitudes of 0.1 times the water depth and oblique angle 𝜓 = 7 . 5 ° , 1 5 ° and 2 2 . 5 ° impact the sloped sidewalls with 𝜙 = 7 . 5 ° , 1 0 ° , 1 5 ° , 3 0 ° , 4 5 ° and 6 0 ° . The leading wave crests are analysed and they indicate that the wavefront adjacent to the sloped sidewall advances or lags behind the offshore wavefront depending on 𝜓 and 𝜙 . For a given 𝜓 , a critical value around 𝜙 = 1 5 ° exists that cause the reflected wave amplitude to reach its maximum. Run-up heights 𝑅 were influenced by both 𝜓 and 𝜙 , showing a non-monotonic relationship with 𝜙 . Specifically, 𝑅 peaked in both the reflection-dominated ( 𝜙 > 3 0 ° ) and refraction-dominated region ( 𝜙 < 1 5 ° ), with a minimum observed at intermediate 𝜙 . These find",
+   "url": "https://doi.org/10.1016/j.joes.2026.100814",
+   "pdf_url": "https://doi.org/10.1016/j.joes.2026.100814",
+   "doi": "10.1016/j.joes.2026.100814",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.47,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:LkGwnXOMwfcC",
+    "title": "On rogue waves generated by abrupt depth transitions",
+    "year": 2022
+   },
+   "matched": [
+    "wave crest",
+    "wave run-up",
+    "wave propagation"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-01",
+   "is_new": false,
+   "bullets": [
+    "SWASH simulations of oblique solitary waves running along sloped sidewalls",
+    "Reflection behaviour changes around a critical sidewall slope of about 15°"
+   ]
+  },
+  {
+   "id": "e8129396f9e0",
+   "title": "LABORATORY STUDY OF WAVE-INDUCED ALONGSHORE VELOCITIES ON SMOOTH AND ROUGH PLANAR BEACHES",
+   "authors": [
+    "Alexandra E. Schueller",
+    "K. Fall",
+    "Thomas Pendergast",
+    "Hyun-Gyu Sung",
+    "Benjamin Davidson",
+    "Dawson Ethier",
+    "J. Olsthoorn",
+    "R. Mulligan"
+   ],
+   "author_count": 10,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "*** NOTE FROM AUTHOR *** Please consider for poster only. Wave breaking in the nearshore zone generates complex flow structures that drive circulation patterns in the surf and swash zones, regions critical for coastal sediment dynamics. Although most experimental studies have addressed cross-shore processes, the influence of obliquely incident waves on alongshore flow patterns remains less understood. To investigate wave-driven currents, a series of controlled laboratory experiments was conducted in a wave basin. A fixed, impermeable beach with a 1:10 slope was constructed using smooth concrete. After initial tests, the beach surface was roughened via sandblasting, enabling a direct comparison between smooth and rough bed conditions. Regular waves with heights of 0.10 m, 0.125 m, and 0.15 m and a period of 2.0 s were generated at offshore wave angles of 0 deg, 10 deg, and 20 deg. Arrays of sensors were deployed at multiple cross-shore locations to capture high-frequency measurements of water surface elevation and velocity. Cross-shore velocities exhibited a skewed and asymmetric structure, with onshore peaks reaching up to 0.8 m/s near the breaking point. Bed roughness delayed wave breaking and reduced near-bed shear and curvature in the velocity profiles compared to the smooth bed case. Alongshore velocities consistently followed the downstream direction across all configurati",
+   "url": "https://doi.org/10.9753/icce.v39.currents.16",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14952/14223",
+   "doi": "10.9753/icce.v39.currents.16",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.56,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:Zph67rFs4hoC",
+    "title": "Recent experimental wave load study on bottom fixed vertical cylinder study at the Kelvin Hydrodynamics Laboratory",
+    "year": 2023
+   },
+   "matched": [
+    "wave breaking",
+    "wave basin",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": false,
+   "bullets": [
+    "Basin tests of oblique waves on smooth and roughened 1:10 beaches",
+    "Measures alongshore velocities at 0°, 10° and 20° wave angles"
+   ]
+  },
+  {
+   "id": "630def212707",
+   "title": "A STUDY ON NUMERICAL MODELING OF SURGE OVERFLOW, WAVE OVERTOPPING, AND TRANSIENT PROCESS",
+   "authors": [
+    "Sooyoul Kim",
+    "Jun-Beom Jo",
+    "T. Yasuda",
+    "N. Mori"
+   ],
+   "author_count": 4,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "This study investigates the dynamic processes of surge overflow, wave overtopping, and their transient interactions using both physical and numerical experiments. A fully coupled surge-wave-tide model (SuWAT) was validated against wave flume experiments conducted at Kyoto University under 324 conditions, with variations in water levels, seawall slopes (vertical, 1:1, and 1:2), wave heights, and periods. The experiments simulated time series of wave overtopping and surge overflow under rising water levels, enabling detailed comparisons between numerical and physical results. Wave overtopping was generally well reproduced by SuWAT within a 10% margin of error, especially when employing the flexible grid point method for non-breaking waves, which aligned closely with experimental timing and magnitude. In contrast, surge overflow volumes were systematically overestimated. To address this, a correction factor (=0.6) was introduced to EurOtop's surge overflow equation within IFORM, adjusting for the fore slope of the seawall. Application of this factor significantly improved agreement with laboratory data, reducing discrepancies to within 20%. The validated model successfully reproduced transient processes of overtopping and overflow in time series, capturing the shifts in dominance between mechanisms as water levels rose. Moreover, the model was applied to field conditions at Kansai",
+   "url": "https://doi.org/10.9753/icce.v39.structures.2",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/15100/14371",
+   "doi": "10.9753/icce.v39.structures.2",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.373,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:M3NEmzRMIkIC",
+    "title": "RTide: Automating the tidal response method",
+    "year": 2025
+   },
+   "matched": [
+    "breaking wave",
+    "wave height"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": false,
+   "bullets": [
+    "Coupled surge-wave-tide model checked against 324 flume tests of overtopping and overflow",
+    "Overtopping within 10%; a 0.6 factor fixes overestimated surge overflow"
+   ]
+  },
+  {
+   "id": "6b66075874b4",
+   "title": "UNDERSTANDING THE NATURE AND FORCING MECHANISMS OF SEICHE EVENTS IN A TIDALLY DOMINATED BACK BAY",
+   "authors": [
+    "Jay Merrill",
+    "D. Honegger",
+    "M. Haller"
+   ],
+   "author_count": 3,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "Seiches, or resonant water level oscillations in bays and harbors can contribute to compound flooding and damage coastal infrastructure. The present study seeks to characterize the mechanisms that force seiche events in Yaquina Bay (YB), which is a tidally-dominated, river-valley estuary located along the central coast of Oregon. A long-term tide gauge record (2008-2023) is supplemented by six additional water level sensors that span the back bay to approximately 22 km upriver. The sensors have collected data from November 2023 to April 2025 in order to analyze events within the seiche frequency band (12-50 minutes). The water level observations show a concentration of energy at the fundamental mode of the bay (~27 minutes), which decays with distance upriver. Observed resonant modes are confirmed as east-west standing wave oscillations in the main back bay through the use of a barotropic circulation model, ADCIRC. This analysis demonstrates that seiche events predominantly occur in the winter months, at high water levels, and during flood tide. Additionally, utilizing a suite of atmospheric and oceanic data collected in the region, we examine the potential forcing mechanisms of observed seiche events. The results show that both low frequency infragravity (IG, 0.005-0.01 Hz) and swell (0.03-0.14 Hz) wave energy penetration into the back bay are predominant forcing mechanisms fo",
+   "url": "https://doi.org/10.9753/icce.v39.waves.50",
+   "pdf_url": "https://icce-ojs-tamu.tdl.org/icce/article/download/14885/14156",
+   "doi": "10.9753/icce.v39.waves.50",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.11,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:maZDTaKrznsC",
+    "title": "RTide: A Python Package for the Analysis and Prediction of Compound Coastal Flooding Events",
+    "year": 2024
+   },
+   "matched": [
+    "wave energy",
+    "swell"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": false,
+   "bullets": [
+    "Gauges and ADCIRC characterise seiches in Yaquina Bay, Oregon",
+    "Fundamental mode near 27 minutes; seiches peak in winter at flood tide"
+   ]
+  },
+  {
+   "id": "7de92410df6c",
+   "title": "WAVE-MASONRY INTERACTION USING 1:6-SCALE WAVE FLUME EXPERIMENTS",
+   "authors": [
+    "Samvid Parajuli",
+    "Dimitrios Kalliontzis"
+   ],
+   "author_count": 2,
+   "venue": "Coastal Engineering Proceedings",
+   "date": "2026-12-21",
+   "year": 2026,
+   "abstract": "Masonry walls form a significant portion of the built environment in hurricane-prone coastal regions. For example, 18% of structures in Galveston, Texas are masonry according to the National Structures Inventory. Their structural performance under extreme wave loading, however, remains insufficiently understood. This study presents an experimental program designed to evaluate the out-of-plane response of scaled masonry walls subjected to wave impact forces, with the goal of generating benchmark data on hydrodynamic loading and structural behavior. A 1:6 geometric scaling ratio is employed using scaled concrete masonry units, grout, and mortar. Material properties are characterized through ASTM C1314 masonry prism tests, ASTM C140 unit compression tests, and three-point bending tests to determine the modulus of rupture. Wave conditions are obtained from the United States Army Corps of Engineers (USACE) Wave Information Study, with 100-year return period heights scaled for laboratory testing. Both regular and solitary waves are generated under varying water depths to represent dry reef and incremental inundation scenarios. Instrumentation includes miniature load cells, pressure probes, and linear variable displacement transducers to record forces, pressure-impulse profiles, and wall deflections. Comparative assessments with rigid scaled models and representative timber structures",
+   "url": "https://doi.org/10.9753/icce.v39.structures.108",
+   "pdf_url": null,
+   "doi": "10.9753/icce.v39.structures.108",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
+    "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
+    "year": 2025
+   },
+   "matched": [
+    "extreme wave",
+    "wave-structure interaction",
+    "wave loading",
+    "hydrodynamics",
+    "wave impact"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-21",
+   "is_new": false,
+   "bullets": [
+    "1:6-scale flume tests of masonry walls under regular and solitary waves",
+    "Provides benchmark wave impact loads and out-of-plane wall response data"
+   ]
+  },
+  {
+   "id": "6781906dc9ea",
+   "title": "Advances in Ocean Wave Modelling and Impact on Offshore Structural Integrity",
+   "authors": [
+    "Ashogbon Nelson Oluwole",
+    "Sidum Adumene"
+   ],
+   "author_count": 2,
+   "venue": "International Journal of Scientific Research in Science, Engineering and Technology",
+   "date": "2026-12-30",
+   "year": 2026,
+   "abstract": "The ocean’s wave climate exhibits complex spatial and temporal variability, and precisely characterizing this variability is crucial for evaluating hydrodynamic response and structural survivability. Models help quantify the interaction between waves and structures. This study used a narrative synthesis approach to examine advanced techniques in ocean wave modelling. The scope explored various approaches and their impact on system optimization and reliability. Data-driven approaches employing machine learning architectures have emerged as promising tools to address limitations in physical modelling and data sparsity. Methods such as Convolutional Neural Networks (CNNs) and Long Short-Term Memory (LSTM) networks effectively capture the spatiotemporal dynamics of wave fields, enabling the accurate forecasting of wave and current parameters. These AI-driven models offer an alternative or complementary approach to traditional physics-based models, particularly in forecasting the complexities introduced by turbulence, nonlinear wave evolution, and coupled wave-current processes. The study revealed that continued interdisciplinary collaboration, technological innovation, and data integration are essential to meet the challenges posed by the increasingly complex and changing marine environment.",
+   "url": "https://doi.org/10.32628/ijsrset2613652",
+   "pdf_url": "https://ijsrset.com/home/article/download/IJSRSET2613652/IJSRSET2613652",
+   "doi": "10.32628/ijsrset2613652",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "nonlinear wave",
+    "ocean wave",
+    "hydrodynamics",
+    "turbulence",
+    "wave field",
+    "wave modelling"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-30",
+   "is_new": true,
+   "bullets": [
+    "Narrative review of ocean wave modelling for offshore structural integrity",
+    "Covers CNN and LSTM forecasting alongside physics-based wave models"
+   ]
+  },
+  {
+   "id": "3f3f7f8b0136",
+   "title": "Do matched bulk wave parameters produce the same monopile loads? a nonhydrostatic comparison of metocean and JONSWAP spectral forcing",
+   "authors": [
+    "Seyed Taleb Hosseini",
+    "Widar Weizhi Wang",
+    "Hans Bihs",
+    "Joanna Staneva",
+    "George Lavidas"
+   ],
+   "author_count": 5,
+   "venue": "Ocean Engineering",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": "Extreme waves impose dominant hydrodynamic loads on offshore wind turbine foundations (OWTFs), yet high-fidelity simulations commonly rely on idealized parametric spectra rather than dynamically simulated metocean data. This study directly investigates how stormy sea-state representation influences phase-resolved wave–structure interaction and hydrodynamic loading on a monopile structure. A cross-scale numerical modeling framework downscales spectral waves from the regional SCHISM–WWM model into the nonhydrostatic model REEF3D::NHFLOW. Four comprehensive numerical experiments compare a dynamically simulated metocean spectrum with a JONSWAP spectrum matched in significant wave height and peak period. Results reveal that the monopile structure significantly modifies the local wave field through reflection, diffraction, and wake formation, causing a pronounced upstream–downstream asymmetry. Despite identical bulk parameters, the two spectral formulations yield substantially different loading responses. The JONSWAP spectrum generates sharper, larger peak forces, while the metocean spectrum produces a more temporally distributed response. Event-scale, full-record statistical, and wavelet analyses demonstrate that these loading differences persist throughout the entire 3-h simulation, reflecting distinct time-frequency characteristics and spectral bandwidths. Furthermore, strong tran",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129636",
+   "pdf_url": "https://doi.org/10.1016/j.oceaneng.2026.129636",
+   "doi": "10.1016/j.oceaneng.2026.129636",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 53,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:YFjsv_pBGBYC",
+    "title": "Nonlinear wave loads on monopile foundations and structural response in severe wave conditions",
+    "year": 2025
+   },
+   "matched": [
+    "extreme wave",
+    "wave-structure interaction",
+    "monopile",
+    "offshore wind",
+    "hydrodynamics",
+    "sea state"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2027-01-01",
+   "is_new": true,
+   "bullets": [
+    "SCHISM–WWM downscaled into REEF3D::NHFLOW compares metocean and JONSWAP monopile loading",
+    "Same bulk parameters, different loads: JONSWAP gives sharper, larger peak forces"
+   ]
+  },
+  {
    "id": "2bc8152f4575",
    "title": "UNIDE: Cross-PDE Learning for Noise-Robust Discovery of Governing Equations",
    "authors": [
@@ -7081,6 +8718,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 53,
    "similar_to": {
     "id": "dofRHEwAAAAJ:isC4tDSrTZIC",
@@ -7128,6 +8766,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 53,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Zph67rFs4hoC",
@@ -7145,6 +8784,576 @@
    "first_seen": "2026-11-22",
    "in_press": false,
    "news_date": "2027-01-01",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "0d4c50498493",
+   "title": "On the distortion of diffusion by non-breaking waves",
+   "authors": [
+    "Andrew T. Russell",
+    "Michelle H. DiBenedetto"
+   ],
+   "author_count": 2,
+   "venue": "Journal of Fluid Mechanics",
+   "date": "2026-09-07",
+   "year": 2026,
+   "abstract": "Scalars in the upper ocean are transported by surface gravity waves. Their net transport is often attributed to the advective Stokes drift, however, this assumption neglects potential effects of waves on diffusion. In this study, we conduct a fully Lagrangian analysis of the advection–diffusion equation to show that non-breaking waves influence diffusion in two ways: (i) the unsteady strain from the wave orbital motion causes diffusion to vary as a function of wave phase, maximising horizontal diffusion under the crests and minimising it under the troughs, and conversely for vertical diffusion, (ii) the Lagrangian mean water level induces a mean vertical strain which yields a net enhancement of the horizontal diffusion. These effects are driven by the normal strain of the wave and therefore represent a mechanism distinct from the drift-induced shear dispersion, which we refer to as ‘distortion’. This means that the net transport of diffusive scalars under surface waves differs from that under only the wave-averaged Stokes drift, and similarly that the net transport under a standing wave differs from diffusion in a quiescent fluid. Asymptotic expressions for the diffusivity distortion are derived for monochromatic progressive waves, standing waves and a wave spectrum, which are then validated with numerical simulations. Finally, we also investigate the influence of the Lagrangia",
+   "url": "https://doi.org/10.1017/jfm.2026.11976",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/44F37E7832093BD98D62484777E9111C/S0022112026119764a.pdf/div-class-title-on-the-distortion-of-diffusion-by-non-breaking-waves-div.pdf",
+   "doi": "10.1017/jfm.2026.11976",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
+    "title": "Comparison of breaking models in envelope-based surface gravity wave evolution equations",
+    "year": 2023
+   },
+   "matched": [
+    "breaking wave",
+    "surface gravity wave",
+    "wave spectrum"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-09-07",
+   "is_new": false,
+   "bullets": [
+    "Lagrangian analysis of how non-breaking waves alter scalar diffusion beneath them",
+    "Wave strain enhances net horizontal diffusion, a mechanism distinct from Stokes drift"
+   ]
+  },
+  {
+   "id": "0895967b628b",
+   "title": "Parametric wave spectrum models for prediction of Stokes drift profiles",
+   "authors": [
+    "W. Erick Rogers",
+    "Yalin Fan",
+    "Luis Zamudio",
+    "Elizabeth M. Douglass"
+   ],
+   "author_count": 4,
+   "venue": "arXiv",
+   "date": "2026-10-08",
+   "year": 2026,
+   "abstract": "In this report, 15 variants of nine parametric models for non-directional ocean wave spectra are reviewed. They are compared against observation-based spectra created by taking spectra measured by moored buoys, binning by wind speed, and averaging. Surface Stokes drift (SSD) and Stokes drift profiles are computed using the model and observation-based spectra, and these are compared. This 'parametric wave model' strategy for estimating Stokes drift is contrasted with other methods for estimating Stokes drift, such as using spectra from a dynamical wave model. Advantages and shortcomings are reviewed. One practical application for Stokes drift profiles is in ocean circulation modeling. Here, the information is used to compute wave-enhanced mixing ('Langmuir turbulence'). We present examples of such cases, in the context of a global ocean model, tested in two modes (coupled and uncoupled) and with two types of forcing (Stokes drift approximated using wind speed and Stokes drift computed using a full ocean wave model). A more comprehensive review of the uncoupled tests with the full ocean wave model can be found in a separate report, Fan et al. (2026). We evaluate simple Stokes drift models that use wind speed and/or wind stress but do not require a dynamical wave model. We find some are sufficiently accurate for routine prediction of SSD. A subset of these models can also predict ",
+   "url": "https://doi.org/10.48550/arxiv.2610.12752",
+   "pdf_url": "https://arxiv.org/pdf/2610.12752v1",
+   "doi": "10.48550/arxiv.2610.12752",
+   "arxiv": "2610.12752",
+   "sources": [
+    "arXiv",
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:hMod-77fHWUC",
+    "title": "Machine learning approximations for fast and accurate prediction of nonlinear four‐wave interactions in spectral wave models",
+    "year": 2026
+   },
+   "matched": [
+    "ocean wave",
+    "turbulence",
+    "wave spectrum",
+    "wave model",
+    "wave spectra"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-10-08",
+   "is_new": false,
+   "bullets": [
+    "Compared 15 variants of nine parametric spectra against buoy spectra",
+    "Some wind-based models accurately predict surface Stokes drift"
+   ]
+  },
+  {
+   "id": "a46f1b39686e",
+   "title": "Machine Learning-Based Classification of Kelvin Wakes and Plunging Waves from Simulated Sea Surface Data",
+   "authors": [
+    "Imran Ullah",
+    "Javeria Fiaz",
+    "Sami ud Din"
+   ],
+   "author_count": 3,
+   "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+   "date": "2026-10-16",
+   "year": 2026,
+   "abstract": "The accurate classification of ocean wave phenomena is essential for maritime surveillance, coastal engineering, and environmental monitoring applications. This study addresses the challenge of distinguishing between ship-generated Kelvin wakes and natural plunging breaking waves using machine learning techniques. A synthetic dataset consisting of 800 samples (400 per wave type) is generated under controlled simulation conditions.",
+   "url": "https://doi.org/10.38124/ijisrt/26oct657",
+   "pdf_url": "https://www.ijisrt.com/assets/upload/files/IJISRT26OCT657.pdf",
+   "doi": "10.38124/ijisrt/26oct657",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_FxGoFyzp5QC",
+    "title": "A machine learning model for wave prediction based on support vector machine",
+    "year": 2022
+   },
+   "matched": [
+    "breaking wave",
+    "ocean wave",
+    "coastal engineering",
+    "machine learning"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-10-16",
+   "is_new": false,
+   "bullets": [
+    "Machine learning separates ship Kelvin wakes from plunging breakers in simulated data",
+    "Uses 800 synthetic samples, 400 per wave type"
+   ]
+  },
+  {
+   "id": "c17e3d361ed1",
+   "title": "Velocity evolution in deep water with vorticity",
+   "authors": [
+    "Jian Li",
+    "Chengfa Wu",
+    "Shaojie Yang"
+   ],
+   "author_count": 3,
+   "venue": "Journal of Differential Equations",
+   "date": "2026-10-27",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.jde.2026.114868",
+   "pdf_url": null,
+   "doi": "10.1016/j.jde.2026.114868",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
+    "title": "Experimental investigation on the effects of abrupt wind forcing on deep water gravity waves",
+    "year": 2020
+   },
+   "matched": [
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinxuan Li",
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-10-27",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "c891238fd4d3",
+   "title": "Heaving wave energy converter–partial wave-absorbing caisson breakwater system: Frequency-dependent partitioning of incident wave energy",
+   "authors": [
+    "Yuhan Wang",
+    "Adrian Wing-Keung Law"
+   ],
+   "author_count": 2,
+   "venue": "Physics of Fluids",
+   "date": "2026-11-01",
+   "year": 2026,
+   "abstract": "The coupled hydrodynamics of an integrated system comprising a heaving wave energy converter (WEC) and a partial wave-absorbing caisson breakwater (PWCB) is systematically investigated from the perspective of incident wave-energy partitioning. A three-dimensional linear potential-flow model is developed to evaluate wave energy capture, wave reflection, perforated-wall dissipation, and wave loads acting on the WEC. Numerical convergence and wave-energy conservation are verified, and the model is further assessed through comparison with published limiting-case results. Subsequently, the proposed concept is compared with several related PWCB configurations, followed by a parametric study on the perforated curtain wall, WEC arrangement, and caisson geometry. The results show that the integrated system is governed by a frequency-dependent partition of incident wave energy among wave energy capture, wave reflection, and perforated-wall dissipation. At low frequencies, where perforated-wall dissipation remains weak, capture-reflection competition dominates, whereas dissipation becomes increasingly important at higher frequencies, leading to transitions among different energy-partition regimes. Chamber-induced wave concentration strengthens the hydrodynamic excitation of the WEC near the low-frequency capture peak, while the perforated curtain wall provides an additional dissipation pa",
+   "url": "https://doi.org/10.1063/5.0357294",
+   "pdf_url": null,
+   "doi": "10.1063/5.0357294",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave load",
+    "wave energy",
+    "hydrodynamics",
+    "wave field"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-01",
+   "is_new": false,
+   "bullets": [
+    "Modelled heaving WEC integrated with perforated caisson breakwater using potential flow",
+    "Energy partition shifts from capture-reflection competition to dissipation at higher frequencies"
+   ]
+  },
+  {
+   "id": "5e0a6d8243e2",
+   "title": "Multi-fidelity Hydrodynamic Analysis of a Floating Offshore Wind Turbine",
+   "authors": [
+    "Dimitrios Konispoliatis",
+    "Georgios Papadakis",
+    "Panagiotis Delizisis",
+    "Spyridon Mavrakos",
+    "Ioannis Chatjigeorgiou"
+   ],
+   "author_count": 5,
+   "venue": "Water Waves",
+   "date": "2026-11-10",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1007/s42286-026-00155-8",
+   "pdf_url": null,
+   "doi": "10.1007/s42286-026-00155-8",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "offshore wind",
+    "hydrodynamics",
+    "floating offshore wind"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-10",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "525308ae7a29",
+   "title": "Wave Dissipation and Directional Processes as Key Controls in XBeach Hydrodynamic Calibration",
+   "authors": [
+    "Isabella Casadei",
+    "R. Archetti"
+   ],
+   "author_count": 2,
+   "venue": "Journal of Marine Science and Engineering",
+   "date": "2026-11-14",
+   "year": 2026,
+   "abstract": "Process-based numerical models are essential for predicting nearshore hydrodynamics and supporting climate-resilient coastal management, but their reliability depends on robust site-specific calibration. This study develops and tests a systematic calibration framework for XBeach in 2DH surfbeat mode for a sandy coast in the Northern Adriatic Sea. Offshore wave conditions from a directional wave buoy were used as model forcing, while two shallow-water ADCPs provided calibration data. Three storm events, including two Bora storms and one Scirocco storm, were selected to represent contrasting hydrodynamic conditions. A structured sensitivity analysis progressively adjusted parameters controlling wave transformation, bottom friction, energy dissipation and directional propagation. Model performance was evaluated through a normalized multi-metric framework combining RMSE, bias, MAE and Pearson’s correlation coefficient for significant wave height, current intensity and current direction. The wave friction coefficient (fw) was the dominant control on wave transformation, with 0.02 performing better than the initial value of 0.2. Explicit directional propagation (single_dir = 0) slightly improved current-direction predictions, whereas wave–current interaction (wci = 1) did not improve model skill and caused a numerical breakdown. The calibrated configuration showed improved agreement ",
+   "url": "https://doi.org/10.3390/jmse14222164",
+   "pdf_url": "https://www.mdpi.com/2077-1312/14/22/2164/pdf",
+   "doi": "10.3390/jmse14222164",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar",
+    "Crossref"
+   ],
+   "rec": 0.273,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
+    "title": "Nonlinear statistical characteristics of the multi-directional waves with equivalent energy",
+    "year": 2023
+   },
+   "matched": [
+    "hydrodynamics",
+    "wave height",
+    "wave dissipation",
+    "wave-current interaction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-14",
+   "is_new": false,
+   "bullets": [
+    "Calibrated XBeach surfbeat model for three Northern Adriatic storms using ADCPs",
+    "Wave friction coefficient 0.02 dominated skill, outperforming initial 0.2",
+    "Wave–current interaction gave no improvement and caused numerical breakdown"
+   ]
+  },
+  {
+   "id": "e658bcc445da",
+   "title": "Numerical Investigation of Wave‐Structure Interaction in an Independently Moored Twin Floating‐Body System",
+   "authors": [
+    "Wei-Jie Liu",
+    "Cheng-Yee Ng",
+    "Chen-Ong Muk"
+   ],
+   "author_count": 3,
+   "venue": "Journal of Offshore Mechanics and Arctic Engineering",
+   "date": "2026-12-14",
+   "year": 2026,
+   "abstract": "This study investigates the wave‐structure interactions of two independently moored floating bodies arranged in tandem, representing modular floating units commonly adopted in offshore renewable energy systems. A two‐phase computational fluid dynamics model based on the volume‐of‐fluid method and an overset mesh technique is employed to capture free‐surface evolution and body motions. The numerical model is first validated against existing experimental and numerical data for a single floating‐body configuration in terms of surface elevation, motions, and mooring tensions. The motions and mooring tensions of the twin floating‐body system are then analyzed under two wave heights (H). At a spacing of 0.78 times the incident wavelength, the upstream body exerts hydrodynamic shielding effects on the downstream unit. The surge and heave of the downstream body vary by less than 6% under both wave conditions. The pitch increases by 8.33% at H = 0.12 m, whereas the seaward mooring tension decreases by 8.31% at H = 0.24 m. The influence of the downstream body on the upstream body is weaker but remains measurable. The surge and heave of the upstream body vary within 4%, whereas the pitch exhibits a variation of 8.6% at H = 0.12 m. Furthermore, when the wave height doubles, the peak‐to‐trough pitch amplitude and peak seaward anchor tension increase by 2.8‐fold and 3.0‐fold, respectively, e",
+   "url": "https://doi.org/10.1002/joma.70004",
+   "pdf_url": null,
+   "doi": "10.1002/joma.70004",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar",
+    "Crossref"
+   ],
+   "rec": 0.377,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:blknAaTinKkC",
+    "title": "Experimental design and analysis of the evolution of unidirectional wind wave interaction",
+    "year": 2025
+   },
+   "matched": [
+    "wave-structure interaction",
+    "offshore renewable",
+    "free surface",
+    "hydrodynamics",
+    "wave height"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-14",
+   "is_new": false,
+   "bullets": [
+    "VOF CFD of two independently moored floating bodies in tandem under waves",
+    "Upstream body shields the downstream one; its pitch rises 8%, mooring tension falls 8%"
+   ]
+  },
+  {
+   "id": "6b79a612f589",
+   "title": "Machine learning-derived surface turbulence kinetic energy flux parameterization for FVCOM–SWAVE under tropical cyclones",
+   "authors": [
+    "Ru Yao",
+    "Weizeng Shao",
+    "Lei Zhou",
+    "Song Hu"
+   ],
+   "author_count": 4,
+   "venue": "Journal of Sea Research",
+   "date": "2026-12-16",
+   "year": 2026,
+   "abstract": "The impacts of sea surface turbulent kinetic energy (TKE) on the three-dimensional ocean response to tropical cyclones (TCs) in the South China Sea (SCS) are studied through two-way coupled wave-current simulations. The wave-breaking-induced surface TKE flux is calculated from a machine learning (ML) dependent parameterization developed forthe coupled numerical model. The proposed ML-based scheme based on XGBoost learns the effects of wave breaking using the global wave spectrum data observed from Surface Wave Investigation and Monitoring (SWIM) from 2020 to 2023 and the XGBoost model. Thus, the wave contribution is included in the vertical mixing of the ocean circulation model by adding the wave-breaking effect to the Mellor-Yamada 2.5 turbulent closure scheme. The XGBoost model reproduces the reference surface TKE flux with an RMSE of 169.82 W m −2 . Simulations are assessed through the study of four TCs (2024) in SCS with a diagnostic experiment that incorporated the conventional Mellor-Blumberg (MB) and ML-based schemes, respectively. Results indicate that the maximum sea surface cooling was 1.8788 °C (MB scheme) and 1.9688 °C (ML scheme) caused by TC Yagi, corresponding to an additional cooling of 0.0900 °C in the ML scheme. Across the four TCs, however, the sea surface temperature (SST), mixed-layer depth, and upper-ocean thermal responses remain comparatively modest and ",
+   "url": "https://doi.org/10.1016/j.seares.2026.102786",
+   "pdf_url": "https://doi.org/10.1016/j.seares.2026.102786",
+   "doi": "10.1016/j.seares.2026.102786",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
+    "title": "Discovering boundary equations for wave breaking using machine learning",
+    "year": 2024
+   },
+   "matched": [
+    "wave breaking",
+    "wind wave",
+    "turbulence",
+    "wave spectrum",
+    "machine learning"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-16",
+   "is_new": false,
+   "bullets": [
+    "XGBoost parameterises wave-breaking surface TKE flux in coupled FVCOM–SWAVE",
+    "Trained on SWIM spectra; applied to four 2024 South China Sea typhoons"
+   ]
+  },
+  {
+   "id": "e08e51bceac1",
+   "title": "Breaking-induced energy dissipation of surface gravity waves at varying scales and co-flowing wind stresses",
+   "authors": [
+    "Rui Cao",
+    "Enrique M. Padilla",
+    "Xu Chen",
+    "Adrian H. Callaghan"
+   ],
+   "author_count": 4,
+   "venue": "Journal of Fluid Mechanics",
+   "date": "2026-12-22",
+   "year": 2026,
+   "abstract": "Breaking-induced energy dissipation is studied for individual unsteady breaking waves using laboratory measurements of unidirectional surface gravity wave groups across a range of underlying wave scales and wind stresses. A refined framework to estimate the breaking-induced energy dissipation normal upper Delta upper E Subscript b r Δ E b r $\\Delta E_{br}$ is first proposed, which accounts for background dissipation arising from non-breaking processes. Using this framework, we show that variations in wave scale primarily influence breaking energetics, such as the fractional energy dissipation normal upper Delta upper E Subscript b r divided by upper E 0 Δ E b r / E 0 $\\Delta E_{br}/E_0$, where upper E 0 E 0 $E_0$ is initial wave group energy and the associated dissipation rate epsilon Subscript b ϵ b $\\epsilon _b$, by modifying the breaking-onset threshold. We also show that the presence of co-flowing wind systematically reduces both normal upper Delta upper E Subscript b r divided by upper E 0 Δ E b r / E 0 $\\Delta E_{br}/E_0$ and epsilon Subscript b ϵ b $\\epsilon _b$ compared with unforced conditions without wind, as wind-forced waves break earlier and have a reduced degree of crest forward leaning. Exploiting the ability of the crest-front steepness at incipient breaking script upper S Subscript italic front Baseline left parenthesis t Subscript b Baseline right parenthesis",
+   "url": "https://doi.org/10.1017/jfm.2026.12376",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6BA64756EED13099ECFCB1406BB81337/S0022112026123763a.pdf/div-class-title-breaking-induced-energy-dissipation-of-surface-gravity-waves-at-varying-scales-and-co-flowing-wind-stresses-div.pdf",
+   "doi": "10.1017/jfm.2026.12376",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:pqnbT2bcN3wC",
+    "title": "On estimating superharmonic bound waves for unidirectional water waves",
+    "year": 2026
+   },
+   "matched": [
+    "breaking wave",
+    "surface gravity wave",
+    "wave group"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Rui Cao",
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-22",
+   "is_new": false,
+   "bullets": [
+    "Lab study of breaking energy dissipation in wave groups with co-flowing wind",
+    "Wave scale changes breaking onset; co-flowing wind reduces fractional dissipation"
+   ]
+  },
+  {
+   "id": "1c2a329b324d",
+   "title": "Nonlinear instability of finite-depth Stokes waves of arbitrary amplitude",
+   "authors": [
+    "L. Rodrigues",
+    "Chang-Zhen Sun"
+   ],
+   "author_count": 2,
+   "venue": null,
+   "date": "2026-12-30",
+   "year": 2026,
+   "abstract": "We prove that every spectrally unstable smooth finite-depth periodic gravity water wave is nonlinearly unstable under localized perturbations, with no restriction on its amplitude or the mechanism of spectral instability. Instability is understood in the space-modulated sense, that is, modulo admissible spatially varying phase shifts. Combined with our companion paper on spectral instability, this shows that, for almost every wavenumber, all but a discrete set of waves along the global bifurcation curve of Stokes waves are nonlinearly unstable. A major difficulty is that the second variation of the augmented Hamiltonian has infinitely many negative directions at each Floquet exponent, which prevents a direct application of the index theory developed by Lin and Zeng. Our key new ingredient is a high-frequency analysis of the linearized operator, which yields uniform resolvent estimates and shows that the semigroup growth bound equals the spectral bound. To implement Grenier's scheme, we establish well-posedness of the remainder equation in Sobolev spaces on the line, around a non-decaying approximate solution, up to the instability time.",
+   "url": "https://www.semanticscholar.org/paper/2235720347b6822c9a029f1c5b0839a0890672b1",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2612.48717",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.263,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:HoB7MX3m0LUC",
+    "title": "Avoiding combinatorial enumeration in the computation of higher-order finite-depth directional bound waves",
+    "year": 2026
+   },
+   "matched": [
+    "water wave",
+    "finite depth"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-30",
+   "is_new": true,
+   "bullets": [
+    "Proves spectrally unstable finite-depth Stokes waves are nonlinearly unstable, any amplitude",
+    "Almost all Stokes waves on the bifurcation curve are nonlinearly unstable"
+   ]
+  },
+  {
+   "id": "68ec0f2c9b36",
+   "title": "Uncertainties in the prediction of mean wave overtopping discharge with machine learning models",
+   "authors": [
+    "Joost P. den Bieman",
+    "Marcel R.A. van Gent"
+   ],
+   "author_count": 2,
+   "venue": "Coastal Engineering",
+   "date": "2027-03",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.coastaleng.2026.105209",
+   "pdf_url": null,
+   "doi": "10.1016/j.coastaleng.2026.105209",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_FxGoFyzp5QC",
+    "title": "A machine learning model for wave prediction based on support vector machine",
+    "year": 2022
+   },
+   "matched": [
+    "machine learning"
+   ],
+   "focus": "ai_only",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": true,
+   "news_date": "2027-01-02",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "6eddc1177c9e",
+   "title": "Dual-head physics-informed neural network method for water seepage inversion and localization in tunnel faces",
+   "authors": [
+    "Wenzhao Chen",
+    "Chenyuan Zhang",
+    "Xiqi Liu",
+    "Hanyao Cai",
+    "Lei Weng",
+    "Manqin Lin"
+   ],
+   "author_count": 6,
+   "venue": "Infrared Physics & Technology",
+   "date": "2027-05",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.infrared.2026.107134",
+   "pdf_url": "https://doi.org/10.2139/ssrn.7274798",
+   "doi": "10.1016/j.infrared.2026.107134",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 52,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "physics-informed"
+   ],
+   "focus": "ai_only",
+   "cites": [],
+   "coauthor": "Xinyu Liu",
+   "first_seen": "2027-01-02",
+   "in_press": true,
+   "news_date": "2027-01-02",
    "is_new": true,
    "bullets": null
   },
@@ -7173,6 +9382,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 52,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
@@ -7192,6 +9402,343 @@
    "in_press": true,
    "news_date": "2026-12-19",
    "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "350a7bb36646",
+   "title": "Joint Optimization for Micro-Siting and Collector System of Floating Wind and Wave Energy Considering Stochastic Displacements Under Combined Wind-Wave-Current Loads",
+   "authors": [
+    "Zhiquan Zhang",
+    "Haolong Wu",
+    "Yang Fu",
+    "Zhenkun Li"
+   ],
+   "author_count": 4,
+   "venue": "IEEE Transactions on Sustainable Energy",
+   "date": "2026-10",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1109/tste.2026.3670616",
+   "pdf_url": null,
+   "doi": "10.1109/tste.2026.3670616",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 51,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "wind wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Zitan Zhang",
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-10-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "60b093f73c83",
+   "title": "Data-driven and physics-guided hindcasting of measured wave spectra",
+   "authors": [
+    "Sander Rikka"
+   ],
+   "author_count": 1,
+   "venue": "arXiv",
+   "date": "2026-10-21",
+   "year": 2026,
+   "abstract": "Short-range hindcasts of measured wave spectra are evaluated using a recurrent model initialized by one hourly buoy spectrum and supplied with local wind, fetch and depth. Measurements from three Baltic Sea stations are combined for training in 2017--2020, validation in 2021 and testing in 2022. ERA5 reanalysis supplies winds throughout the twelve-hour prediction interval. The comparison examines supervision of spectral variance, peak frequency and peak amplitude, followed by empirical wind-sea bounds and a local relaxation constraint. Variance and peak-frequency supervision gives the lowest spectral error within the data-driven comparison, whereas additional peak-amplitude supervision gives the lowest wave-height error. In the matched physical comparison, relaxation reduces height RMSE by 5.01\\% to \\PhPtwoHs{}~cm. Extending this constraint through hours 13--24, without spectral targets at those hours, reduces primary spectral RMSE by 2.31\\% to \\PhPthreeSpec{}~$\\unitE$. Upper-bound constraints increase errors. Wind-condition comparisons show spectral gains from extended relaxation in increasing, decreasing and steady strong winds, with little change in steady weak winds. The results support modest, objective-dependent benefits from local physical guidance. Wave-height scores concern the retained frequency band, and operational forecasting and transfer to independent stations re",
+   "url": "https://arxiv.org/abs/2610.29306",
+   "pdf_url": "https://arxiv.org/pdf/2610.29306v1",
+   "doi": null,
+   "arxiv": "2610.29306",
+   "sources": [
+    "arXiv"
+   ],
+   "rec": null,
+   "score": 51,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
+    "title": "Data driven analysis on the extreme wave statistics over an area",
+    "year": 2021
+   },
+   "matched": [
+    "wave height",
+    "wind sea",
+    "wave spectra",
+    "data-driven"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-10-21",
+   "is_new": false,
+   "bullets": [
+    "Recurrent model hindcasts Baltic buoy wave spectra with physics constraints",
+    "Relaxation constraint cuts wave-height RMSE by 5.01%; upper bounds hurt"
+   ]
+  },
+  {
+   "id": "0961e9ee25f9",
+   "title": "Experimental Realization of Higher-order Topological Water Wave Crystal",
+   "authors": [
+    "Jiayin Zhao",
+    "Yifan Liu",
+    "Jidong Song",
+    "Houqi Ai",
+    "Qinhui Jiang",
+    "Manjie Li",
+    "Mengyao Li"
+   ],
+   "author_count": 7,
+   "venue": "arXiv",
+   "date": "2026-11-01",
+   "year": 2026,
+   "abstract": "Free-surface water waves provide a macroscopic platform in which topological localization can be measured through surface-elevation fields. Higher-order topological phases offer a route to localizing wave modes at structural corners, yet their experimental realization in water-wave systems remains largely unexplored. Here, we experimentally demonstrate a water-wave higher-order topological crystal, where surface waves are confined to structural corners and spectrally identified through measured free-surface responses. Bulk band analysis and finite-system simulations predict topological edge and corner states in the designed structure, while frequency-resolved surface-elevation measurements confirm the corresponding localized modes. The measured spectra and field distributions reveal pronounced in-gap corner localization consistent with the predicted higher-order topological modes. These results establish surface water waves as a directly measurable platform for higher-order topological physics, enabling spatial localization and spectral characterization of hydrodynamic wave modes.",
+   "url": "https://arxiv.org/abs/2611.01924",
+   "pdf_url": "https://arxiv.org/pdf/2611.01924v1",
+   "doi": null,
+   "arxiv": "2611.01924",
+   "sources": [
+    "arXiv"
+   ],
+   "rec": null,
+   "score": 51,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:HoB7MX3m0LUC",
+    "title": "Avoiding combinatorial enumeration in the computation of higher-order finite-depth directional bound waves",
+    "year": 2026
+   },
+   "matched": [
+    "water wave",
+    "free surface",
+    "hydrodynamics"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-01",
+   "is_new": false,
+   "bullets": [
+    "Water-wave crystal designed for higher-order topological corner states",
+    "Measured surface elevations confirm in-gap localisation at structure corners"
+   ]
+  },
+  {
+   "id": "22c621399a62",
+   "title": "On the two-component $b$-family system modeling shallow-water waves of medium amplitude",
+   "authors": [
+    "Meng-Wen Huang",
+    "Xing-Xing Liu"
+   ],
+   "author_count": 2,
+   "venue": null,
+   "date": "2026-11-10",
+   "year": 2026,
+   "abstract": "We formally derive a two-component $b$-family system from the full governing equations for two-dimensional water waves in the medium-amplitude regime. The system contains higher-order nonlinearities and includes a two-component Camassa-Holm type system for equatorial shallow-water waves with the Coriolis effect as a special case. We establish the local well-posedness of the Cauchy problem in $B^{s-1}_{p,r}\\times B^s_{p,r}$ with $s>\\max\\{1+\\frac1p,\\frac32\\}$. Using Littlewood-Paley theory and Osgood's lemma, we also prove local well-posedness in the critical Besov space $B^{\\frac12}_{2,1}\\times B^{\\frac32}_{2,1}$. Furthermore, we derive a blow-up criterion for strong solutions. For a special choice of the parameters, we prove finite-time blow-up for a class of initial data and provide an upper bound for the maximal existence time.",
+   "url": "https://www.semanticscholar.org/paper/d1dd1107ce3fa79edf39d1e11d0b311f9990e7db",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.13493",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.473,
+   "score": 51,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:iH-uZ7U-co4C",
+    "title": "Phase manipulation to analyse different types of non-linearity using water waves as a case study",
+    "year": 2025
+   },
+   "matched": [
+    "water wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Xinyu Liu",
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-10",
+   "is_new": false,
+   "bullets": [
+    "Derived two-component b-family system for medium-amplitude shallow-water waves",
+    "Proved local well-posedness, including in critical Besov space",
+    "Gave blow-up criterion and finite-time blow-up for certain initial data"
+   ]
+  },
+  {
+   "id": "dcafc4bb22bb",
+   "title": "Weakly Nonlinear Whitham Modulation and Dispersive Shock Waves in the Modified Gardner Equation",
+   "authors": [
+    "Nese Ozdemir",
+    "A. Demirci",
+    "A. P. Dobie"
+   ],
+   "author_count": 3,
+   "venue": null,
+   "date": "2026-11-23",
+   "year": 2026,
+   "abstract": "We investigate weakly nonlinear Whitham modulation and dispersive shock waves (DSWs) in a modified Gardner equation. A three-equation modulation system is derived through a Stokes expansion and averaged conservation laws. Perturbative analysis of its characteristic structure provides explicit conditions for hyperbolicity and genuine nonlinearity, and identifies a wavenumber-dependent transition between real and complex characteristic splitting. The dispersive resolution of compressive Riemann data is examined using DSW fitting, yielding analytical predictions for the harmonic- and solitary-wave edge velocities. The solitary-wave prediction is further supported by a traveling-wave energy analysis. Numerical continuation of the modulation characteristics identifies the limitations of the weakly nonlinear approximation, while direct numerical simulations using a Fourier pseudospectral method confirm close agreement with the predicted leading-edge velocity and the leading solitary-wave amplitude for the resolved cases. These results clarify the weakly nonlinear characteristic structure and the edge dynamics of dispersive shocks for the modified Gardner equation.",
+   "url": "https://www.semanticscholar.org/paper/0b525c359a14a454289db9209fc8653ff60fa828",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.30484",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.71,
+   "score": 51,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:r0BpntZqJG4C",
+    "title": "Solitary wave interactions modelled using conserved and empirically conserved quantities discovered with machine learning",
+    "year": 2025
+   },
+   "matched": [
+    "wave energy",
+    "wave prediction"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-23",
+   "is_new": false,
+   "bullets": [
+    "Derives weakly nonlinear Whitham modulation equations for the modified Gardner equation",
+    "DSW fitting predicts edge speeds; pseudospectral simulations confirm leading solitary amplitude"
+   ]
+  },
+  {
+   "id": "90fe28ee2dec",
+   "title": "Modeling of blade fracture and progressive collapse for monopile-supported offshore wind turbines under extreme loads",
+   "authors": [
+    "Qiang Hu",
+    "Ying Wang"
+   ],
+   "author_count": 2,
+   "venue": "Ocean Engineering",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129387",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129387",
+   "arxiv": null,
+   "sources": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 51,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:_Qo2XoVZTnwC",
+    "title": "Influence of non-linear wave load models on monopile supported offshore wind turbines for extreme conditions",
+    "year": 2025
+   },
+   "matched": [
+    "monopile",
+    "offshore wind"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2027-01-01",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "81181f05c7fd",
+   "title": "A digital-twin-oriented multi-objective optimization framework for offshore wind farm power and fatigue life under wake redirection control",
+   "authors": [
+    "Zhenqing Liu",
+    "Zhengqi Zhang",
+    "Zhaoming Li",
+    "Tong Zhou"
+   ],
+   "author_count": 4,
+   "venue": "Ocean Engineering",
+   "date": "2027-01",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129584",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129584",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 51,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "offshore wind",
+    "digital twin"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": "Zitan Zhang",
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2027-01-01",
+   "is_new": true,
+   "bullets": null
+  },
+  {
+   "id": "9138c250025a",
+   "title": "Data-Driven harmonic forecasting in wave energy conversion systems using machine and deep learning",
+   "authors": [
+    "Alp Karadeniz"
+   ],
+   "author_count": 1,
+   "venue": "Electric Power Systems Research",
+   "date": "2027-04",
+   "year": 2027,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.epsr.2026.113920",
+   "pdf_url": null,
+   "doi": "10.1016/j.epsr.2026.113920",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 51,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
+    "title": "Data driven analysis on the extreme wave statistics over an area",
+    "year": 2021
+   },
+   "matched": [
+    "wave energy",
+    "deep learning",
+    "data-driven"
+   ],
+   "focus": "domain_ai",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": true,
+   "news_date": "2027-01-02",
+   "is_new": true,
    "bullets": null
   },
   {
@@ -7216,6 +9763,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 51,
    "similar_to": {
     "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
@@ -7265,6 +9813,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 51,
    "similar_to": {
     "id": "dofRHEwAAAAJ:5nxA0vEk-isC",
@@ -7284,6 +9833,279 @@
    "news_date": "2026-12-01",
    "is_new": false,
    "bullets": null
+  },
+  {
+   "id": "2acd699f46f8",
+   "title": "Geometry of Breaking Waves Under Natural Sea Conditions",
+   "authors": [
+    "Pedro Veras Guimarães",
+    "Caio Eadi Stringari",
+    "J.-F Filipot",
+    "Fabien Leckler",
+    "Alvise Benetazzo",
+    "Bertrand Chapron"
+   ],
+   "author_count": 6,
+   "venue": "Geophysical Research Letters",
+   "date": "2026-09-16",
+   "year": 2026,
+   "abstract": "Wave breaking geometry is critical for understanding air‐sea interactions, yet its characterization in the field remains limited. This study analyzes the geometry of 16,369 active breaking waves, measured via stereo imagery in the Black Sea under diverse conditions. We investigate statistical relationships between key geometric properties, including breaking length, height, and speed. Our results reveal that geometric scaling is not constant but varies with the sea state, challenging established empirical models. The data indicate a weak relationship between breaking speed and wave geometry, while internal geometric properties show stronger linear relations. A subsequent test of self‐similarity, based on a heavy‐tailed log‐normal distribution, confirmed its rarity ( of events). This comprehensive geometric description underscores that wave breaking properties are sea‐state‐dependent.",
+   "url": "https://doi.org/10.1029/2026gl122293",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL122293",
+   "doi": "10.1029/2026gl122293",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 50,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
+    "title": "Discovering equations that govern wave breaking evolution using scientific machine learning",
+    "year": 2024
+   },
+   "matched": [
+    "wave breaking",
+    "breaking wave",
+    "sea state",
+    "air-sea"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-09-16",
+   "is_new": false,
+   "bullets": [
+    "Stereo imagery measures geometry of 16,369 breaking waves in the Black Sea",
+    "Geometric scaling varies with sea state; self-similar breaking is rare"
+   ]
+  },
+  {
+   "id": "888a4ddf3a27",
+   "title": "Modeling wave attenuation by depth-induced breaking in a pseudo-spectral model",
+   "authors": [
+    "Xianlong Lin",
+    "Jinghua Wang",
+    "Chenhao Gao",
+    "Qianyue Chen",
+    "Songye Zhu",
+    "Yongping Chen"
+   ],
+   "author_count": 6,
+   "venue": "Physics of Fluids",
+   "date": "2026-11-01",
+   "year": 2026,
+   "abstract": "Climate change and the increasing frequency of extreme weather events pose significant threats to coastal infrastructure, necessitating accurate numerical tools for simulating coastal wave dynamics. Pseudo-spectral models based on the fully nonlinear potential flow theory offer high physical fidelity and computational efficiency for this purpose. However, their application is limited by the occurrence of depth-induced wave breaking. This study proposes an improved pseudo-spectral model to simulate wave energy attenuation caused by depth-induced breaking, utilizing a literature-derived kinematic onset threshold based on the ratio of the horizontal particle velocity at the crest to the crest phase speed and an energy dissipation scheme based on the hydraulic jump analogy. The Spatial Hilbert Transform Method is adopted for the efficient evaluation of local phase speed, which leverages the inherent advantages of pseudo-spectral methods via Fast Fourier Transforms. The model is extensively validated against benchmark laboratory experiments involving regular and irregular waves over various two-dimensional and three-dimensional topographies, including steep slopes, submerged bars, and underwater lenses. The simulations reproduce the main free-surface and statistical trends across the spilling and plunging cases, with accuracy quantified for each case. The results support the use of ",
+   "url": "https://doi.org/10.1063/5.0344335",
+   "pdf_url": null,
+   "doi": "10.1063/5.0344335",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 50,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:roLk4NBRz8UC",
+    "title": "Wave loads on ocean infrastructure increase as a result of waves passing over abrupt depth transitions",
+    "year": 2023
+   },
+   "matched": [
+    "wave breaking",
+    "wave energy",
+    "free surface",
+    "irregular wave"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": "Jinghua Wang",
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-01",
+   "is_new": false,
+   "bullets": [
+    "Added depth-induced breaking onset and dissipation to pseudo-spectral potential-flow model",
+    "Validated against regular and irregular waves over 2D and 3D bathymetries"
+   ]
+  },
+  {
+   "id": "cba8b84779a0",
+   "title": "Hydrodynamic interactions in mono and mixed wave energy arrays in deep water: q-factor matrices and a neural network surrogate",
+   "authors": [
+    "Vaibhav Raghavan",
+    "Alfred Cotten",
+    "George Lavidas"
+   ],
+   "author_count": 3,
+   "venue": "Ocean Engineering",
+   "date": "2026-11-16",
+   "year": 2026,
+   "abstract": "Wave energy arrays are usually built from identical devices, yet combining converter types with complementary hydrodynamics within one farm can improve both performance and robustness. This work analyses mono and mixed arrays of heaving point absorbers (PAs) and two-body attenuators in deep water, for a wave climate off the west coast of Ireland, using the weakly non-linear frequency-domain multi-body solver HAMS-MREL over 84 array configurations and 12 incident directions in irregular seas. The two devices are spectrally and directionally complementary, and this shapes the array hydrodynamics: mono PA arrays are mildly destructive at all headings (mean q -factor 0.94), mono attenuator arrays are strongly directional (directional mean q between 0.61 and 1.17), and mixed arrays raise the minimum of the q -factor from 0.61 to 0.82 while reaching 1.34 at oblique headings, where the wave field radiated by the attenuators reinforces the response of the PAs. Interaction effects depend only weakly on farm size, spacing and layout, because spectral averaging in irregular seas smooths the spacing resonances of regular waves. To carry these effects into resource assessment, the q -factor matrix is introduced: interaction factors tabulated over significant wave height and peak period bins in the format of a power matrix, so that array power matrices and annual energy follow by cell-wise m",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129278",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0029801826051127/pdf",
+   "doi": "10.1016/j.oceaneng.2026.129278",
+   "arxiv": null,
+   "sources": [
+    "OpenAlex"
+   ],
+   "rec": null,
+   "score": 50,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
+    "title": "Performance study and multi-objective optimization of 3D cylindrical oscillating water column wave energy converter: balancing efficiency and structural cost",
+    "year": 2026
+   },
+   "matched": [
+    "wave energy",
+    "hydrodynamics",
+    "sea state",
+    "wave field",
+    "wave height",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-16",
+   "is_new": false,
+   "bullets": [
+    "HAMS-MREL analysis of mono and mixed wave energy arrays off Ireland",
+    "Mixed arrays raise minimum q-factor from 0.61 to 0.82, peaking at 1.34"
+   ]
+  },
+  {
+   "id": "96cd578d54e1",
+   "title": "Modulational instability of Wilton ripples in deep water",
+   "authors": [
+    "Ting-Yang Hsiao",
+    "A. Maspero",
+    "S. Pasquali",
+    "Chang-Zhen Sun"
+   ],
+   "author_count": 4,
+   "venue": null,
+   "date": "2026-11-30",
+   "year": 2026,
+   "abstract": "We investigate the modulational instability of small-amplitude Wilton ripples for the two-dimensional gravity--capillary water-wave equations in infinite depth. We consider the two branches of $2\\pi$-periodic traveling waves arising from the second-order harmonic resonance, corresponding to the surface tension $\\kappa=1/2$. On the positive branch, we provide a complete description of the six eigenvalues of the linearized water-wave operator near the origin, for Floquet exponents in a parabolic neighborhood of $\\mu=\\frac98\\epsilon^2$, where $\\epsilon$ denotes the wave amplitude. In particular we prove the existence of two disjoint instability intervals, separated by order $\\epsilon^3$ and each with width of $\\epsilon^{9/2}$. As the Floquet exponent varies in these intervals, the unstable eigenvalues trace two distinct, strictly convex spectral isolas in the complex plane, with maximal growth rate of order $\\epsilon^{7/2}$. On the negative branch, all six eigenvalues near the origin remain purely imaginary throughout the interval $\\e^2\\leq\\mu\\leq 2\\e^2$ for all sufficiently small $\\e>0$. The proof of the instability result relies on an exact symplectic decomposition of the six-dimensional spectral problem into three two-dimensional Hamiltonian blocks, two of which generate the unstable isolas, while the third has purely imaginary eigenvalues. In contrast with the classical Benjam",
+   "url": "https://www.semanticscholar.org/paper/8dff7145105f18d4709eb24370ccfe89898a78d6",
+   "pdf_url": null,
+   "doi": null,
+   "arxiv": "2611.41814",
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.127,
+   "score": 50,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:hC7cP41nSMkC",
+    "title": "Experimental investigation on the effects of abrupt wind forcing on deep water gravity waves",
+    "year": 2020
+   },
+   "matched": [
+    "water wave",
+    "modulational instability",
+    "deep water"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-11-30",
+   "is_new": false,
+   "bullets": [
+    "Modulational instability of small-amplitude Wilton ripples in deep water analysed rigorously",
+    "Proves two disjoint instability regions on the positive branch"
+   ]
+  },
+  {
+   "id": "3a70ed667096",
+   "title": "A low-fidelity-supervised physics-informed neural operator warm-start framework for accelerating hydrofoil URANS simulations",
+   "authors": [
+    "Huacheng Mei",
+    "Yuhuan Ma",
+    "Yuchen Ding",
+    "Cong Wang"
+   ],
+   "author_count": 4,
+   "venue": "Ocean Engineering",
+   "date": "2026-12",
+   "year": 2026,
+   "abstract": null,
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.129199",
+   "pdf_url": null,
+   "doi": "10.1016/j.oceaneng.2026.129199",
+   "arxiv": null,
+   "sources": [
+    "Crossref"
+   ],
+   "rec": null,
+   "score": 50,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:e5wmG9Sq2KIC",
+    "title": "Physics-informed neural networks for phase-resolved data assimilation and prediction of nonlinear ocean waves",
+    "year": 2025
+   },
+   "matched": [
+    "physics-informed",
+    "neural operator"
+   ],
+   "focus": "ai_only",
+   "cites": [],
+   "coauthor": "Yuxiang Ma",
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-01",
+   "is_new": false,
+   "bullets": null
+  },
+  {
+   "id": "20a4867a7326",
+   "title": "Focusing of Nonlinear Wave Groups in the Modular Schamel Equation",
+   "authors": [
+    "M. Flamarion",
+    "E. Pelinovsky"
+   ],
+   "author_count": 2,
+   "venue": "JETP Letters : Journal of Experimental And Theoretical Physics Letters",
+   "date": "2026-12-03",
+   "year": 2026,
+   "abstract": "The Schamel equation, originally introduced in plasma physics, has been extensively studied in connection with solitary waves, their interactions, and soliton-gas dynamics. Recently, a generalized nonlinear Schrödinger equation with a square-root nonlinearity was derived to describe its weakly nonlinear wave packets. In this work, we investigate the competition between dispersive focusing of phase-modulated wave groups and modulational instability. An exact self-similar solution is obtained, and numerical simulations show that strong phase modulation produces higher extreme waves in a shorter time, whereas modulational instability dominates for weak modulation. The critical chirp length, which characterizes the spatial variation of the imposed phase, scales as the inverse fourth root of the wave amplitude, rather than its inverse in the cubic nonlinear Schrödinger equation. Consequently, modulational instability dominates down to much smaller amplitudes. After the first focusing event, the group breaks into interacting packets that continue to generate extreme waves without regular recurrence over the simulated interval.",
+   "url": "https://doi.org/10.1134/s0021364026609759",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1134/S0021364026609759.pdf",
+   "doi": "10.1134/s0021364026609759",
+   "arxiv": null,
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "rec": 0.78,
+   "score": 50,
+   "similar_to": {
+    "id": "dofRHEwAAAAJ:0EnyYjriUFMC",
+    "title": "Experimental study on the interactions between wave groups in double-wave-group focusing",
+    "year": 2023
+   },
+   "matched": [
+    "extreme wave",
+    "nonlinear wave",
+    "wave group",
+    "modulational instability"
+   ],
+   "focus": "domain",
+   "cites": [],
+   "coauthor": null,
+   "first_seen": "2027-01-02",
+   "in_press": false,
+   "news_date": "2026-12-03",
+   "is_new": false,
+   "bullets": [
+    "Studies dispersive focusing versus modulational instability in the modular Schamel equation",
+    "Critical chirp length scales as amplitude to the minus one-quarter"
+   ]
   },
   {
    "id": "dc0ca861e1ed",
@@ -7306,6 +10128,7 @@
     "OpenAlex",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 49,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Zph67rFs4hoC",
@@ -7348,6 +10171,7 @@
     "Crossref",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 49,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Zph67rFs4hoC",
@@ -7391,6 +10215,7 @@
     "OpenAlex",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 47,
    "similar_to": {
     "id": "dofRHEwAAAAJ:aqlVkmm33-oC",
@@ -7433,6 +10258,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 45,
    "similar_to": {
     "id": "dofRHEwAAAAJ:eQOLeE2rZwMC",
@@ -7473,6 +10299,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 45,
    "similar_to": {
     "id": "dofRHEwAAAAJ:_kc_bZDykSQC",
@@ -7516,6 +10343,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 44,
    "similar_to": {
     "id": "dofRHEwAAAAJ:8k81kl-MbHgC",
@@ -7555,6 +10383,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 43,
    "similar_to": {
     "id": "dofRHEwAAAAJ:IWHjjKOFINEC",
@@ -7597,6 +10426,7 @@
     "arXiv",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 43,
    "similar_to": {
     "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
@@ -7644,6 +10474,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 40,
    "similar_to": {
     "id": "dofRHEwAAAAJ:ns9cj8rnVeAC",
@@ -7684,6 +10515,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 33,
    "similar_to": null,
    "matched": [],
@@ -7717,6 +10549,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 31,
    "similar_to": {
     "id": "dofRHEwAAAAJ:Zph67rFs4hoC",
@@ -7755,6 +10588,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 30,
    "similar_to": {
     "id": "dofRHEwAAAAJ:qUcmZB5y_30C",
@@ -7795,6 +10629,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 29,
    "similar_to": {
     "id": "dofRHEwAAAAJ:5nxA0vEk-isC",
@@ -7835,6 +10670,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 25,
    "similar_to": {
     "id": "dofRHEwAAAAJ:R3hNpaxXUhUC",
@@ -7873,6 +10709,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 24,
    "similar_to": null,
    "matched": [
@@ -7908,6 +10745,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 24,
    "similar_to": {
     "id": "dofRHEwAAAAJ:J_g5lzvAfSwC",
@@ -7948,6 +10786,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 23,
    "similar_to": {
     "id": "dofRHEwAAAAJ:RHpTSmoSYBkC",
@@ -7987,6 +10826,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 22,
    "similar_to": {
     "id": "dofRHEwAAAAJ:QIV2ME_5wuYC",
@@ -8025,6 +10865,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 20,
    "similar_to": null,
    "matched": [],
@@ -8060,6 +10901,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 13,
    "similar_to": {
     "id": "dofRHEwAAAAJ:YsMSGLbcyi4C",
@@ -8101,6 +10943,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 9,
    "similar_to": {
     "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
@@ -8144,6 +10987,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 7,
    "similar_to": {
     "id": "dofRHEwAAAAJ:zYLM7Y9cAGgC",
@@ -8189,6 +11033,7 @@
    "sources": [
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 4,
    "similar_to": null,
    "matched": [],
@@ -8228,6 +11073,7 @@
     "Crossref",
     "Semantic Scholar"
    ],
+   "rec": null,
    "score": 2,
    "similar_to": null,
    "matched": [
