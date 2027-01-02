@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T06:52:38Z",
- "checked_at": "2027-01-02T06:52:38Z",
+ "generated_at": "2027-01-02T06:57:53Z",
+ "checked_at": "2027-01-02T06:57:53Z",
  "researcher": {
   "name": "Tim (Tianning) Tang",
   "short_name": "Tim Tang",
@@ -62,8 +62,8 @@
   "open_access": 49,
   "with_doi": 56,
   "source": "Google Scholar",
-  "as_of": "2027-01-01",
-  "scholar_live": false,
+  "as_of": "2027-01-02",
+  "scholar_live": true,
   "openalex": {
    "works_count": 85,
    "cited_by_count": 649,
@@ -148,7 +148,7 @@
     "count": 296
    }
   ],
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "interests": [
    "Ocean Engineering",
    "Rogue wave",
@@ -4313,35 +4313,35 @@
    "h_index": 16,
    "i10_index": 30,
    "outputs": 78,
-   "scholar": false,
+   "scholar": true,
    "oa_citations": 649,
    "oa_h_index": 15
   }
  ],
  "sources": {
   "scholar": {
-   "ok": false,
-   "checked": "2027-01-02T06:52:38Z",
-   "note": "scholar.google.com: HTTP 403 for https://scholar.google.com/citations",
-   "last_success": "2027-01-01T13:38:02Z"
+   "ok": true,
+   "checked": "2027-01-02T06:57:53Z",
+   "note": "79 items",
+   "last_success": "2027-01-02T06:57:53Z"
   },
   "orcid": {
    "ok": true,
-   "checked": "2027-01-02T06:52:38Z",
+   "checked": "2027-01-02T06:57:53Z",
    "note": "46 works",
-   "last_success": "2027-01-02T06:52:38Z"
+   "last_success": "2027-01-02T06:57:53Z"
   },
   "openalex": {
    "ok": true,
-   "checked": "2027-01-02T06:52:38Z",
+   "checked": "2027-01-02T06:57:53Z",
    "note": "",
-   "last_success": "2027-01-02T06:52:38Z"
+   "last_success": "2027-01-02T06:57:53Z"
   },
   "crossref": {
    "ok": true,
-   "checked": "2027-01-02T06:52:38Z",
+   "checked": "2027-01-02T06:57:53Z",
    "note": "57 records cached",
-   "last_success": "2027-01-02T06:52:38Z"
+   "last_success": "2027-01-02T06:57:53Z"
   }
  }
 }

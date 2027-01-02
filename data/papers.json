@@ -4,7 +4,7 @@
   "calls": 0,
   "estimated_cost_usd": 0.0,
   "added": 0,
-  "with_bullets": 125
+  "with_bullets": 130
  },
  "window_days": 120,
  "new_days": 10,
@@ -3874,7 +3874,10 @@
    "in_press": false,
    "news_date": "2026-12-17",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Boundary element model of waves scattered by two docks over seabed steps",
+    "Step height and dock size control reflection and transmission coefficients"
+   ]
   },
   {
    "id": "c3938aa20f28",
@@ -3915,7 +3918,10 @@
    "in_press": false,
    "news_date": "2026-12-19",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "FFT analysis of Egina FPSO surge, heave and pitch against RAO predictions",
+    "Rayleigh maxima within 7%; simulated standard deviations 2.2–3.1 times RAO forecasts"
+   ]
   },
   {
    "id": "4e613a7c8f43",
@@ -4582,7 +4588,10 @@
    "in_press": false,
    "news_date": "2026-12-30",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "PINN whose auxiliary network learns equation-wise residual weights near discontinuities",
+    "Tested on shallow-water, Burgers and Euler problems, including Woodward–Colella blast waves"
+   ]
   },
   {
    "id": "b9ce18f62b69",
@@ -4970,7 +4979,10 @@
    "in_press": false,
    "news_date": "2026-12-07",
    "is_new": false,
-   "bullets": null
+   "bullets": [
+    "Semi-analytical mild-slope model of a submerged porous plate near a wall",
+    "Deeper downstream water shifts reflection minima to lower wavenumbers"
+   ]
   },
   {
    "id": "56eabdae9490",
@@ -5947,7 +5959,10 @@
    "in_press": true,
    "news_date": "2027-01-02",
    "is_new": true,
-   "bullets": null
+   "bullets": [
+    "3D finite-element modal model for coastal waves without prescribed vertical structure",
+    "Outperforms shallow-water modal solvers where frequency dispersion matters, e.g. landslide tsunamis"
+   ]
   },
   {
    "id": "e636863bc059",

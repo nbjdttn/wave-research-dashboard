@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T07:25:00Z",
+ "generated_at": "2027-01-02T07:15:00Z",
  "by": "Claude (agent pass)",
- "headline": "Leverhulme fellowships open today",
+ "headline": "Leverhulme fellowships now open",
  "items": [
   {
    "kind": "deadline",
    "important": true,
-   "title": "Leverhulme Early Career Fellowships open today",
+   "title": "Leverhulme Early Career Fellowships now open",
    "text": "As host, note Manchester's internal deadline falls several weeks before the Trust's 18 February closing; ask your department now.",
    "url": "#funding/scheme-leverhulme-early-career-fellowships"
   },
@@ -24,9 +24,9 @@
   },
   {
    "kind": "paper",
-   "title": "Plunging breakers drive peak Eddystone Lighthouse accelerations",
-   "text": "Banfi and colleagues analyse 3,085 storm responses from geophones and video; plunging waves breaking at the tower gave accelerations up to 0.1g.",
-   "url": "https://doi.org/10.1680/jmaen.26.00025"
+   "title": "Kalman filter reconstructs wave fields from sparse probes",
+   "text": "Ten Hacken, Mohaghegh and Alam add a corrected dispersion relation to an ensemble Kalman filter, cutting high-steepness error by 26–32%.",
+   "url": "https://www.semanticscholar.org/paper/9fc9b75d15b973a3cef87f962ecd536bf69e0447"
   }
  ]
 }
